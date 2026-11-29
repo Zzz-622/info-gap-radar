@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#c96845">
+<link rel="manifest" href="../manifest.json">
+<link rel="icon" href="../icon.svg">
+<title>radar-2026-11-29-picks · 信息差雷达</title>
+<style>
+:root{
+  color-scheme:light;
+  --paper:#f7f4ef;
+  --paper-deep:#eee9e1;
+  --surface:#fffdfa;
+  --surface-soft:#fbf8f3;
+  --ink:#2f2a26;
+  --ink-soft:#766d65;
+  --line:#e6dfd6;
+  --line-strong:#d8cec3;
+  --accent:#c96845;
+  --accent-deep:#a94f32;
+  --accent-soft:#f5e5dc;
+  --shadow:0 18px 50px rgba(72,53,39,.08),0 2px 8px rgba(72,53,39,.04);
+}
+*{box-sizing:border-box}
+html{background:var(--paper);scroll-behavior:smooth}
+body{
+  max-width:1080px;
+  margin:0 auto;
+  padding:28px clamp(18px,4vw,56px) 52px;
+  background:var(--paper);
+  color:var(--ink);
+  font-family:Inter,ui-sans-serif,system-ui,-apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  font-size:16px;
+  line-height:1.78;
+  word-break:break-word;
+  -webkit-font-smoothing:antialiased;
+}
+header{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:20px;
+  margin-bottom:30px;
+}
+header h1{
+  margin:0;
+  color:var(--ink);
+  font-size:1.05rem;
+  font-weight:700;
+  letter-spacing:.01em;
+  line-height:1.3;
+}
+nav{
+  display:flex;
+  flex-wrap:wrap;
+  gap:4px;
+  margin:0;
+  padding:4px;
+  background:rgba(255,253,250,.72);
+  border:1px solid var(--line);
+  border-radius:999px;
+  box-shadow:0 2px 7px rgba(72,53,39,.04);
+}
+nav a{
+  padding:5px 15px;
+  border:1px solid transparent;
+  border-radius:999px;
+  color:var(--ink-soft);
+  font-size:.88rem;
+  font-weight:600;
+  line-height:1.25;
+  text-decoration:none;
+  transition:background .18s ease,color .18s ease,border-color .18s ease;
+}
+nav a:hover{color:var(--accent-deep);background:var(--accent-soft)}
+nav a.on{background:var(--accent);border-color:var(--accent);color:#fffaf6}
+main{
+  min-height:360px;
+  padding:clamp(24px,5vw,58px);
+  background:var(--surface);
+  border:1px solid rgba(216,206,195,.72);
+  border-radius:24px;
+  box-shadow:var(--shadow);
+}
+h1,h2,h3{color:var(--ink);text-wrap:balance}
+main h1{
+  margin:0 0 1.35rem;
+  font-family:Georgia,"Songti SC","Noto Serif CJK SC",serif;
+  font-size:clamp(1.8rem,3vw,2.45rem);
+  font-weight:600;
+  letter-spacing:-.025em;
+  line-height:1.28;
+}
+h2{
+  display:flex;
+  align-items:center;
+  gap:11px;
+  margin:2.35rem 0 .9rem;
+  padding-bottom:.62rem;
+  border-bottom:1px solid var(--line);
+  font-size:1.16rem;
+  font-weight:700;
+  letter-spacing:-.01em;
+  line-height:1.4;
+}
+h2::before{
+  width:5px;
+  height:1.05em;
+  flex:0 0 5px;
+  border-radius:999px;
+  background:var(--accent);
+  content:"";
+}
+h3{
+  margin:1.5rem 0 .45rem;
+  font-size:1rem;
+  font-weight:700;
+  line-height:1.55;
+}
+p{margin:.72rem 0}
+a{color:var(--accent-deep);text-decoration-thickness:1px;text-underline-offset:3px}
+a:hover{color:var(--accent);text-decoration-thickness:2px}
+blockquote{
+  margin:0 0 1.8rem;
+  padding:12px 16px;
+  background:var(--accent-soft);
+  border:1px solid #edcfc1;
+  border-left:4px solid var(--accent);
+  border-radius:0 12px 12px 0;
+  color:#70574c;
+  font-size:.93rem;
+}
+li{margin:7px 0;padding-left:3px}
+li::marker{color:var(--accent);font-weight:700}
+ul,ol{padding-left:24px}
+strong{color:var(--ink);font-weight:750}
+code{
+  padding:.14em .42em;
+  background:var(--paper-deep);
+  border:1px solid var(--line);
+  border-radius:5px;
+  color:var(--accent-deep);
+  font-size:.9em;
+}
+hr{margin:2.2rem 0;border:0;border-top:1px solid var(--line)}
+footer{
+  margin:24px 6px 0;
+  padding-top:16px;
+  color:var(--ink-soft);
+  border-top:1px solid var(--line-strong);
+  font-size:.78rem;
+  letter-spacing:.01em;
+  text-align:center;
+}
+.meta{margin:-.55rem 0 2rem;color:var(--ink-soft);font-size:.85rem}
+.cover{
+  overflow:hidden;
+  margin:0 0 22px;
+  background:var(--surface);
+  border:1px solid rgba(216,206,195,.72);
+  border-radius:24px;
+  box-shadow:var(--shadow);
+}
+.cover img{
+  display:block;
+  width:100%;
+  aspect-ratio:16/9;
+  object-fit:cover;
+}
+@media (max-width:700px){
+  body{padding:18px 12px 32px;font-size:15px}
+  header{align-items:flex-start;flex-direction:column;gap:12px;margin:0 4px 18px}
+  nav{width:100%}
+  nav a{flex:1;text-align:center}
+  .cover{margin-bottom:14px;border-radius:18px}
+  main{padding:24px 20px;border-radius:18px}
+  main h1{font-size:1.8rem}
+  h2{margin-top:2rem}
+}
+</style></head>
+<body>
+<header><h1>📡 信息差雷达</h1><nav><a href="../index.html">今日</a><a href="../archive.html" class=on>归档</a></nav></header>
+
+<main><h1>今日精选 · 2026-11-29</h1>
+<blockquote>私人编辑 · 画像: 职业与工作/学习成长/投资理财 · 模式: LLM 精选 · 数据时间: 2026-11-29T05:04:09</blockquote>
+<h2>🎯 值得你看的 10 条</h2>
+<h3>1. [AI前沿] 刚刚，8192张昇腾训出285B大模型！权重开源，32页训练手册全公开</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: 国产算力训练大模型的全流程开源手册，对AI开发者和算力投资判断都是高信息差的一手材料。</li>
+<li><strong>可行动作</strong>: 收藏训练手册，评估昇腾集群方案是否适用于自己的项目或持仓逻辑</li>
+<li><strong>来源</strong>: 量子位 · <a href="https://www.qbitai.com/2026/11/513535.html" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h3>2. [技术趋势] 七家中国 AI 公司被控「蒸馏」Claude：模型蒸馏的原理、攻防与争议全解（附一手资料截图）</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: 系统讲清模型蒸馏的技术原理与合规风险，直接影响AI从业者的技术选型和公司风险评估。</li>
+<li><strong>可行动作</strong>: 读完原理部分，检查自己团队/关注公司的模型训练合规边界</li>
+<li><strong>来源</strong>: 掘金热文 · <a href="https://juejin.cn/post/7710853195052990499" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h3>3. [科技商业] 奥特曼宣布：OpenAI推出隐私推理，GPT-6.2修正额度错误，开发者却怒了</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: OpenAI产品与定价策略变化直接影响开发者成本与工具选型，且开发者反弹是值得注意的信号。</li>
+<li><strong>可行动作</strong>: 核对GPT-6.2额度政策对自己API成本的影响</li>
+<li><strong>来源</strong>: 36氪24h热榜 · <a href="https://www.36kr.com/p/4088907395070594" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h3>4. [财经] AI ARR 增速平缓的背后：Token 量价的拆解与未来推演</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: 从Token量价拆解AI商业化真实增速，是判断AI板块估值是否透支的少有关键视角。</li>
+<li><strong>可行动作</strong>: 对照自己关注的AI标的，检验其收入增长假设是否成立</li>
+<li><strong>来源</strong>: 雪球热帖 · <a href="http://www.xueqiu.com/4945521207/418847800" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h3>5. [财经] 从租金松动谈谈AI算力的利润验证</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: 用算力租赁价格这一先行指标验证AI算力利润，比看概念炒作更有投资决策价值。</li>
+<li><strong>可行动作</strong>: 跟踪算力租赁价格走势，作为算力股持仓的验证指标</li>
+<li><strong>来源</strong>: 雪球热帖 · <a href="http://www.xueqiu.com/5332385101/418838954" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h3>6. [科技商业] 机构预判：2030 年中国 AI 加速器出货量超 1000 万颗 寒武纪、壁仞处于第一梯队</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: 国产AI芯片出货量预测与梯队格局，对芯片板块投资和行业判断有直接参考价值。</li>
+<li><strong>可行动作</strong>: 仅观察，留意寒武纪等标的后续财报验证</li>
+<li><strong>来源</strong>: Readhub · <a href="https://news.mydrivers.com/1/1169/1169380.htm" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h3>7. [科技·海外] Nvidia hits pause on chip shipments to Southeast Asia</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: 英伟达暂停东南亚出货是算力供应链的重要信号，可能影响芯片与算力相关投资判断。</li>
+<li><strong>可行动作</strong>: 关注后续官方说明，评估对算力供应链标的的影响</li>
+<li><strong>来源</strong>: TechCrunch · <a href="https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h3>8. [学术前沿] How Much Do Coding Agents Over-Edit, and Why? An Empirical Study of Unneeded Edits in Repository-Level Agent Patches</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: 实证研究编码Agent的过度编辑问题，对使用AI编程工具的开发者有直接优化价值。</li>
+<li><strong>可行动作</strong>: 读摘要，调整自己使用编码Agent的review流程</li>
+<li><strong>来源</strong>: arXiv cs.AI · <a href="http://arxiv.org/abs/2611.34875v1" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h3>9. [技术趋势] AI 写代码越来越快，程序员为什么反而更累了</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: 讨论AI提效背后的开发者真实负担，对职业规划和工作方式调整有参考意义。</li>
+<li><strong>可行动作</strong>: 仅观察，反思自己团队AI工具引入后的实际效率变化</li>
+<li><strong>来源</strong>: 掘金热文 · <a href="https://juejin.cn/post/7710966014792810515" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h3>10. [财经·海外] AI data center boom strains construction labor across the U.S.</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: AI数据中心建设的人力瓶颈是算力扩张的隐性约束，对算力投资长期判断有用。</li>
+<li><strong>可行动作</strong>: 仅观察，作为算力供给端风险的跟踪项</li>
+<li><strong>来源</strong>: CNBC Markets · <a href="https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h2>📉 排除说明</h2>
+<p>排除了电视开机广告、国考、明星八卦、体育赛事等纯流量话题，以及雪球上大量无信息量的个人投资随想和B站AI创作赛娱乐视频。</p>
+<h2>📖 深读摘要</h2>
+<h3>1. 刚刚，8192张昇腾训出285B大模型！权重开源，32页训练手册全公开</h3>
+<h3>摘要</h3>
+<p>中国电信发布千亿级开源模型Xing4.1-Preview，总参数2850亿、单token激活170亿，主打代码与长程Agent任务，完全基于8192张昇腾910C和昇思MindSpore训练。配套公开32页技术报告，详细披露模型架构、八千卡集群训练系统与Agent后训练方案。模型在SuperCLUE智能体与代码场景均列第三，权重已开源并提供PyTorch格式。团队还透露正在昇腾平台上训练万亿参数模型。</p>
+<h3>为什么重要</h3>
+<p>对关注AI技术落地的学习者和投资者，这是国产算力从“能跑通”走向“可复现施工”的标志性案例，训练效率与集群可用率数据可作为判断国产AI基础设施成熟度的参考。</p>
+<h3>值得记住</h3>
+<p>训练效率从开箱时约为英伟达同等算力的60%提升至93%，集群可用率做到96%以上，故障恢复从3小时压缩到分钟级——国产万卡集群的工程成熟度已接近国际主流水平。</p>
+<hr>
+<h3>2. 七家中国 AI 公司被控「蒸馏」Claude：模型蒸馏的原理、攻防与争议全解（附一手资料截图）</h3>
+<h3>摘要</h3>
+<p>2026年，Anthropic 连续发布三份报告，指控 DeepSeek、月之暗面、MiniMax、阿里、智谱、小米、商汤等七家中国 AI 实验室通过欺诈账号大规模调用 Claude，非法“蒸馏”其能力，对话量从 1600 万次升级到近 2 亿次。文章梳理了事件时间线与各方回应，并解释模型蒸馏的技术原理：从 Hinton 的软标签白盒蒸馏，到闭源 API 下的响应蒸馏、思维链蒸馏、偏好蒸馏和模型提取攻击四条黑盒路径。作者强调所有指控数字均来自 Anthropic 单方归因、证据未公开，被指控方多否认或沉默，争议目前停留在舆论与政策层面，尚无司法诉讼。</p>
+<h3>为什么重要</h3>
+<p>对关注 AI 行业与投资的人来说，这是理解中美 AI 竞争“技术—法律—舆论”三重博弈的典型案例：蒸馏本身合法，但“非法蒸馏”的边界模糊，可能影响中国模型公司的合规成本与估值叙事。对技术从业者，文章清晰区分了白盒/黑盒蒸馏路径，是理解模型能力迁移与安全护栏不同步的实用科普。</p>
+<h3>值得记住</h3>
+<p>关键反常识点：蒸馏能迁移能力，但<strong>安全护栏不会随之复制</strong>——教师模型的拒答策略和价值观对齐不会完整传递给学生模型，这正是监管方担忧的核心风险之一。</p>
+<hr>
+<h3>3. 奥特曼宣布：OpenAI推出隐私推理，GPT-6.2修正额度错误，开发者却怒了</h3>
+<h3>摘要</h3>
+<p>36氪转载新智元报道称，OpenAI CEO奥特曼宣布推出“隐私推理模式”，主打更强隐私保护与零数据保留（ZDR）机制，面向对数据安全敏感的高价值客户。与此同时，OpenAI承认GPT-6.2 Astra和Sol的用量被错误计算，但“修复”后的结果是同样工作消耗更多流量、额度耗尽速度加快约40%，引发开发者与用户强烈不满。报道将这两件事解读为OpenAI“拥抱B端大客户、收割C端散户”的策略转向。不过原文在关键处截断，隐私推理的具体定价、技术细节及开发者反应全貌均未展开。</p>
+<h3>为什么重要</h3>
+<p>对关注AI工具的学习成长者与开发者而言，这提示API/订阅额度规则可能随时变动，成本预算需留冗余；对投资理财视角，则反映OpenAI正把商业化重心从C端订阅转向高毛利的企业级隐私服务，值得跟踪其收入结构变化。</p>
+<h3>值得记住</h3>
+<p>反常识点：官方承认“额度计算错误”后，修复方式不是让用户更省，而是同样任务消耗更多流量、额度达上限速度加快40%——纠错反而加重了用户成本。</p></main>
+<footer>自动生成 · 数据来自公开信息源 · 仅供个人学习研究，不构成投资建议</footer>
+</body></html>
