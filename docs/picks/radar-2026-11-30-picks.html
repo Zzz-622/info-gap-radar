@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#c96845">
+<link rel="manifest" href="../manifest.json">
+<link rel="icon" href="../icon.svg">
+<title>radar-2026-11-30-picks · 信息差雷达</title>
+<style>
+:root{
+  color-scheme:light;
+  --paper:#f7f4ef;
+  --paper-deep:#eee9e1;
+  --surface:#fffdfa;
+  --surface-soft:#fbf8f3;
+  --ink:#2f2a26;
+  --ink-soft:#766d65;
+  --line:#e6dfd6;
+  --line-strong:#d8cec3;
+  --accent:#c96845;
+  --accent-deep:#a94f32;
+  --accent-soft:#f5e5dc;
+  --shadow:0 18px 50px rgba(72,53,39,.08),0 2px 8px rgba(72,53,39,.04);
+}
+*{box-sizing:border-box}
+html{background:var(--paper);scroll-behavior:smooth}
+body{
+  max-width:1080px;
+  margin:0 auto;
+  padding:28px clamp(18px,4vw,56px) 52px;
+  background:var(--paper);
+  color:var(--ink);
+  font-family:Inter,ui-sans-serif,system-ui,-apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  font-size:16px;
+  line-height:1.78;
+  word-break:break-word;
+  -webkit-font-smoothing:antialiased;
+}
+header{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:20px;
+  margin-bottom:30px;
+}
+header h1{
+  margin:0;
+  color:var(--ink);
+  font-size:1.05rem;
+  font-weight:700;
+  letter-spacing:.01em;
+  line-height:1.3;
+}
+nav{
+  display:flex;
+  flex-wrap:wrap;
+  gap:4px;
+  margin:0;
+  padding:4px;
+  background:rgba(255,253,250,.72);
+  border:1px solid var(--line);
+  border-radius:999px;
+  box-shadow:0 2px 7px rgba(72,53,39,.04);
+}
+nav a{
+  padding:5px 15px;
+  border:1px solid transparent;
+  border-radius:999px;
+  color:var(--ink-soft);
+  font-size:.88rem;
+  font-weight:600;
+  line-height:1.25;
+  text-decoration:none;
+  transition:background .18s ease,color .18s ease,border-color .18s ease;
+}
+nav a:hover{color:var(--accent-deep);background:var(--accent-soft)}
+nav a.on{background:var(--accent);border-color:var(--accent);color:#fffaf6}
+main{
+  min-height:360px;
+  padding:clamp(24px,5vw,58px);
+  background:var(--surface);
+  border:1px solid rgba(216,206,195,.72);
+  border-radius:24px;
+  box-shadow:var(--shadow);
+}
+h1,h2,h3{color:var(--ink);text-wrap:balance}
+main h1{
+  margin:0 0 1.35rem;
+  font-family:Georgia,"Songti SC","Noto Serif CJK SC",serif;
+  font-size:clamp(1.8rem,3vw,2.45rem);
+  font-weight:600;
+  letter-spacing:-.025em;
+  line-height:1.28;
+}
+h2{
+  display:flex;
+  align-items:center;
+  gap:11px;
+  margin:2.35rem 0 .9rem;
+  padding-bottom:.62rem;
+  border-bottom:1px solid var(--line);
+  font-size:1.16rem;
+  font-weight:700;
+  letter-spacing:-.01em;
+  line-height:1.4;
+}
+h2::before{
+  width:5px;
+  height:1.05em;
+  flex:0 0 5px;
+  border-radius:999px;
+  background:var(--accent);
+  content:"";
+}
+h3{
+  margin:1.5rem 0 .45rem;
+  font-size:1rem;
+  font-weight:700;
+  line-height:1.55;
+}
+p{margin:.72rem 0}
+a{color:var(--accent-deep);text-decoration-thickness:1px;text-underline-offset:3px}
+a:hover{color:var(--accent);text-decoration-thickness:2px}
+blockquote{
+  margin:0 0 1.8rem;
+  padding:12px 16px;
+  background:var(--accent-soft);
+  border:1px solid #edcfc1;
+  border-left:4px solid var(--accent);
+  border-radius:0 12px 12px 0;
+  color:#70574c;
+  font-size:.93rem;
+}
+li{margin:7px 0;padding-left:3px}
+li::marker{color:var(--accent);font-weight:700}
+ul,ol{padding-left:24px}
+strong{color:var(--ink);font-weight:750}
+code{
+  padding:.14em .42em;
+  background:var(--paper-deep);
+  border:1px solid var(--line);
+  border-radius:5px;
+  color:var(--accent-deep);
+  font-size:.9em;
+}
+hr{margin:2.2rem 0;border:0;border-top:1px solid var(--line)}
+footer{
+  margin:24px 6px 0;
+  padding-top:16px;
+  color:var(--ink-soft);
+  border-top:1px solid var(--line-strong);
+  font-size:.78rem;
+  letter-spacing:.01em;
+  text-align:center;
+}
+.meta{margin:-.55rem 0 2rem;color:var(--ink-soft);font-size:.85rem}
+.cover{
+  overflow:hidden;
+  margin:0 0 22px;
+  background:var(--surface);
+  border:1px solid rgba(216,206,195,.72);
+  border-radius:24px;
+  box-shadow:var(--shadow);
+}
+.cover img{
+  display:block;
+  width:100%;
+  aspect-ratio:16/9;
+  object-fit:cover;
+}
+@media (max-width:700px){
+  body{padding:18px 12px 32px;font-size:15px}
+  header{align-items:flex-start;flex-direction:column;gap:12px;margin:0 4px 18px}
+  nav{width:100%}
+  nav a{flex:1;text-align:center}
+  .cover{margin-bottom:14px;border-radius:18px}
+  main{padding:24px 20px;border-radius:18px}
+  main h1{font-size:1.8rem}
+  h2{margin-top:2rem}
+}
+</style></head>
+<body>
+<header><h1>📡 信息差雷达</h1><nav><a href="../index.html">今日</a><a href="../archive.html" class=on>归档</a></nav></header>
+
+<main><h1>今日精选 · 2026-11-30</h1>
+<blockquote>私人编辑 · 画像: 职业与工作/学习成长/投资理财 · 模式: LLM 精选 · 数据时间: 2026-11-30T05:44:11</blockquote>
+<h2>🎯 值得你看的 10 条</h2>
+<h3>1. [新闻时政] AI或已攻破密码学核心难题，专家警告全球金融与政府加密体系或面临冲击</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: 若属实，将直接冲击金融与政府加密体系，属于影响投资与职业判断的底层技术变量，且目前关注度远低于其潜在影响。</li>
+<li><strong>可行动作</strong>: 追踪原始论文与专家辟谣或确认，评估对加密资产、网络安全板块的持仓影响</li>
+<li><strong>来源</strong>: 澎湃热榜 · <a href="https://www.thepaper.cn/newsDetail_forward_34588503" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h3>2. [财经·海外] China-U.S. AI gap could widen as Washington cracks down on chip access</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: 芯片管制升级直接决定中美AI算力供给与国产替代节奏，是算力、芯片、AI应用投资的核心变量。</li>
+<li><strong>可行动作</strong>: 梳理受管制环节与国产替代受益标的，更新算力链持仓假设</li>
+<li><strong>来源</strong>: CNBC Markets · <a href="https://www.cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h3>3. [财经] 三条算力链，家家都有本难念的经</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: 把算力产业链三条主线的问题一次讲清，比单点新闻更适合作为投资框架输入。</li>
+<li><strong>可行动作</strong>: 对照自身算力相关持仓，检查各链条瓶颈假设是否成立</li>
+<li><strong>来源</strong>: 雪球热帖 · <a href="http://www.xueqiu.com/5672579962/419098683" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h3>4. [技术趋势] 阿里开源的AI代码审查工具，GitHub 52.1K+ star，阿里内部用了两年</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: 可直接落地的开源AI工程工具，命中编程、开源、效率三重兴趣，看完即可试用。</li>
+<li><strong>可行动作</strong>: 本地部署试用，评估接入团队CI流程的可行性</li>
+<li><strong>来源</strong>: 掘金热文 · <a href="https://juejin.cn/post/7711283330075377698" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h3>5. [技术趋势] 写 UI 自动化的同学，这个 2.3万 Star 的自动化Agent 让浏览器自己测试！</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: Agent+浏览器自动化的成熟开源方案，对开发效率与技能升级都有直接价值。</li>
+<li><strong>可行动作</strong>: 跑通demo，对比现有UI测试方案的成本收益</li>
+<li><strong>来源</strong>: 掘金热文 · <a href="https://juejin.cn/post/7711658681012174883" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h3>6. [AI前沿] 范式智能开源Phai-A1/Phai-M1：权重上线Hugging Face与ModelScope</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: 国产开源大模型权重落地双平台，可直接下载评测，属于少有人跟进但可立即行动的信号。</li>
+<li><strong>可行动作</strong>: 下载权重做小规模评测，判断是否可用于自身业务场景</li>
+<li><strong>来源</strong>: 量子位 · <a href="https://www.qbitai.com/2026/11/513820.html" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h3>7. [科技商业] 腾讯 AI 生产力补上语音入口，AI 原生语音助手 Chatterfly 正式发布</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: 大厂AI生产力工具新增语音入口，影响工具选型与产品竞争格局判断。</li>
+<li><strong>可行动作</strong>: 试用并对比现有语音/效率工具，观察是否纳入日常工作流</li>
+<li><strong>来源</strong>: Readhub · <a href="https://www.aibase.com/zh/news/32598" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h3>8. [科技商业] Anthropic将成全球最赚钱公司，25岁AI股神167页绝密信刷屏</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: 与量子位同题交叉出现属强信号，涉及AI公司盈利模式与投资叙事，需辨别信息含金量。</li>
+<li><strong>可行动作</strong>: 仅观察，重点看其盈利结构与估值逻辑而非情绪化结论</li>
+<li><strong>来源</strong>: 36氪24h热榜 · <a href="https://www.36kr.com/p/4090203030649479" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h3>9. [财经·海外] Bank of Japan flags monthly core inflation could exceed 3% in 2027</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: 日本通胀与加息路径是全球资金成本的关键变量，影响债券与权益配置。</li>
+<li><strong>可行动作</strong>: 关注日元与日债收益率变化，评估对全球流动性假设的影响</li>
+<li><strong>来源</strong>: CNBC Markets · <a href="https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h3>10. [科技商业] 教育部发布中小学生 AI 素养框架：四个维度 12 项指标，分小学初中高中三学段培养</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: AI素养进入国家教育框架，是长期人才结构与技能需求变化的先行指标。</li>
+<li><strong>可行动作</strong>: 仅观察，作为AI技能普及长期趋势的参考</li>
+<li><strong>来源</strong>: Readhub · <a href="https://www.aibase.com/zh/news/32595" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h2>📉 排除说明</h2>
+<p>排除了微博、抖音、百度等平台上的娱乐八卦、体育赛事、社会琐事和标题党式AI话题，以及雪球上缺乏信息量的行情喊单和同主题重复的AI股神报道。</p>
+<h2>📖 深读摘要</h2>
+<h3>1. AI或已攻破密码学核心难题，专家警告全球金融与政府加密体系或面临冲击</h3>
+<h3>摘要</h3>
+<p>多名国际顶尖计算机科学家与数学家近日发出警示，前沿AI实验室可能已在长期悬而未决的密码学核心数学难题上取得突破性进展，相关成果被低调持有、尚未公开。若属实，全球银行系统、政府机构及机密通信所依赖的加密安全基石可能在未来数月到一两年内受到冲击。专家指出，这一风险的时间尺度远快于此前主要防范的量子计算威胁，打乱了全球加密标准升级的节奏。英国央行行长已公开表达对金融加密技术承压的担忧，并呼吁AI领军企业审慎发布更强模型。不过也有学者强调，理论突破到大规模实际攻击之间仍存在核验与技术壁垒。</p>
+<h3>为什么重要</h3>
+<p>对金融与投资领域而言，这直接关系到支付清算、账户安全与机构风控的底层假设，加密迁移的紧迫性可能被显著低估；对个人学习与职业发展来说，理解“AI+密码学”这一交叉风险，有助于提前判断技术趋势与行业合规要求的变化。</p>
+<h3>值得记住</h3>
+<p>全球此前抵御新一代解密威胁的加密标准升级目标时间约为2032年，而AI带来的潜在冲击可能在几个月到一两年内出现——防御节奏被彻底打乱，反应敏捷的机构才能过关。</p>
+<hr>
+<h3>2. China-U.S. AI gap could widen as Washington cracks down on chip access</h3>
+<h3>摘要</h3>
+<p>原文仅抓取到 CNBC 的页面导航与标题，正文内容缺失，无法确认报道的具体论点、数据与信源。从标题可推测文章讨论美国收紧芯片出口管制可能扩大中美 AI 差距，但这只是标题层面的推断，不能当作已读到的正文结论。建议补充正文后再做摘要。</p>
+<h3>为什么重要</h3>
+<p>对你的投资理财而言，芯片管制与 AI 竞争格局是科技股和半导体板块的重要变量；但本文正文缺失，暂无法据此形成任何判断，不宜作为决策依据。</p>
+<h3>值得记住</h3>
+<p>无特别值得记的（原文正文未获取，禁止编造）。</p>
+<hr>
+<h3>3. 三条算力链，家家都有本难念的经</h3>
+<h3>摘要</h3>
+<p>无法生成摘要。抓取到的页面并非文章正文，而是雪球网站的“访问触发保护，请完成人机验证”提示页，内容为验证码说明与恢复访问步骤。原文标题《三条算力链，家家都有本难念的经》对应的正文未获取到，因此无法判断文章主线与论点。</p>
+<h3>为什么重要</h3>
+<p>无。由于正文缺失，无法评估其对职业与工作、学习成长或投资理财的相关性；强行解读会构成编造。</p>
+<h3>值得记住</h3>
+<p>无特别值得记的。建议更换可访问来源或提供正文后再做摘要。</p></main>
+<footer>自动生成 · 数据来自公开信息源 · 仅供个人学习研究，不构成投资建议</footer>
+</body></html>
