@@ -1,97 +1,97 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "mode": "LLM 精选",
   "picks": [
     {
-      "title": "AI或已攻破密码学核心难题，专家警告全球金融与政府加密体系或面临冲击",
-      "link": "https://www.thepaper.cn/newsDetail_forward_34588503",
-      "source": "澎湃热榜",
-      "domain": "新闻时政",
-      "score": 93,
-      "reason": "若属实，将直接冲击金融与政府加密体系，属于影响投资与职业判断的底层技术变量，且目前关注度远低于其潜在影响。",
-      "action": "追踪原始论文与专家辟谣或确认，评估对加密资产、网络安全板块的持仓影响"
+      "title": "DeepSeek 开源生产级昇腾推理代码，国产算力已能按最高标准提供 AI 推理服务",
+      "link": "https://www.zhihu.com/question/2111195290569131837",
+      "source": "知乎热榜",
+      "domain": "AI前沿",
+      "score": 92,
+      "reason": "国产算力+开源推理栈是算力自主与AI工程落地的关键信号，直接影响开发选型与算力投资判断。",
+      "action": "去 GitHub 找对应仓库，评估昇腾推理栈能否替换现有 GPU 推理方案"
     },
     {
-      "title": "China-U.S. AI gap could widen as Washington cracks down on chip access",
-      "link": "https://www.cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html",
+      "title": "Anthropic 称发现加密技术潜在缺陷，但暂无即时威胁",
+      "link": "https://www.cnbc.com/2026/12/01/anthropic-ai-math-security-shortcut.html",
       "source": "CNBC Markets",
       "domain": "财经·海外",
       "score": 90,
-      "reason": "芯片管制升级直接决定中美AI算力供给与国产替代节奏，是算力、芯片、AI应用投资的核心变量。",
-      "action": "梳理受管制环节与国产替代受益标的，更新算力链持仓假设"
+      "reason": "AI 攻破密码学假设是长期结构性风险，涉及安全、加密资产与合规，多源交叉（BBC/量子位/36氪）强信号。",
+      "action": "关注后续论文与标准组织回应，评估对加密资产与安全类持仓的长期影响"
     },
     {
-      "title": "三条算力链，家家都有本难念的经",
-      "link": "http://www.xueqiu.com/5672579962/419098683",
-      "source": "雪球热帖",
-      "domain": "财经",
-      "score": 86,
-      "reason": "把算力产业链三条主线的问题一次讲清，比单点新闻更适合作为投资框架输入。",
-      "action": "对照自身算力相关持仓，检查各链条瓶颈假设是否成立"
+      "title": "密码学突发大地震！Claude 内部模型连发 4 篇论文，385 个定理全部通过 Lean 验证",
+      "link": "https://www.qbitai.com/2026/12/514115.html",
+      "source": "量子位",
+      "domain": "AI前沿",
+      "score": 88,
+      "reason": "AI 做数学证明的形式化验证突破，是理解 AI 能力边界与安全影响的第一手技术解读。",
+      "action": "精读原文，把'AI+形式化验证'加入学习主题"
     },
     {
-      "title": "阿里开源的AI代码审查工具，GitHub 52.1K+ star，阿里内部用了两年",
-      "link": "https://juejin.cn/post/7711283330075377698",
-      "source": "掘金热文",
-      "domain": "技术趋势",
+      "title": "一大批程序员，正在被 AI 挤下牌桌",
+      "link": "https://www.36kr.com/p/4093141346484997",
+      "source": "36氪24h热榜",
+      "domain": "科技商业",
       "score": 85,
-      "reason": "可直接落地的开源AI工程工具，命中编程、开源、效率三重兴趣，看完即可试用。",
-      "action": "本地部署试用，评估接入团队CI流程的可行性"
+      "reason": "直接命中职业与技能焦虑，提供岗位结构变化的可参考判断。",
+      "action": "对照文中受冲击岗位，盘点自身技能栈并规划 AI 工具能力补强"
     },
     {
-      "title": "写 UI 自动化的同学，这个 2.3万 Star 的自动化Agent 让浏览器自己测试！",
-      "link": "https://juejin.cn/post/7711658681012174883",
+      "title": "Spring AI 还是 LangChain4j？2026 年 Java 接入大模型，我把这笔「架构赌注」的账算清楚了",
+      "link": "https://juejin.cn/post/7712084377979093033",
       "source": "掘金热文",
       "domain": "技术趋势",
       "score": 83,
-      "reason": "Agent+浏览器自动化的成熟开源方案，对开发效率与技能升级都有直接价值。",
-      "action": "跑通demo，对比现有UI测试方案的成本收益"
+      "reason": "面向开发者的框架选型决策文，可行动性强，直接服务编程与工具用途。",
+      "action": "读完对比表，为手头 Java 项目定下接入方案"
     },
     {
-      "title": "范式智能开源Phai-A1/Phai-M1：权重上线Hugging Face与ModelScope",
-      "link": "https://www.qbitai.com/2026/11/513820.html",
+      "title": "受够了当人肉传话筒：我把这 9 个 Agent 塞进了同一个聊天框",
+      "link": "https://juejin.cn/post/7713808848939270171",
+      "source": "掘金热文",
+      "domain": "技术趋势",
+      "score": 82,
+      "reason": "多 Agent 编排的实操经验，命中 Agent 与效率工具兴趣，可直接复用。",
+      "action": "按文中架构搭一个多 Agent 工作流原型"
+    },
+    {
+      "title": "把 GPT-6.2 级视觉能力塞进 0.5B 模型！百度开源新作",
+      "link": "https://www.qbitai.com/2026/12/514133.html",
       "source": "量子位",
       "domain": "AI前沿",
-      "score": 82,
-      "reason": "国产开源大模型权重落地双平台，可直接下载评测，属于少有人跟进但可立即行动的信号。",
-      "action": "下载权重做小规模评测，判断是否可用于自身业务场景"
+      "score": 80,
+      "reason": "小模型+开源+视觉能力，对成本敏感的开发与产品选型有直接参考价值。",
+      "action": "下载模型做本地推理测试，评估替代大模型的成本空间"
     },
     {
-      "title": "腾讯 AI 生产力补上语音入口，AI 原生语音助手 Chatterfly 正式发布",
-      "link": "https://www.aibase.com/zh/news/32598",
-      "source": "Readhub",
-      "domain": "科技商业",
+      "title": "事关你的收入：个人所得税专项附加扣除信息今天开始确认",
+      "link": "https://finance.sina.com.cn/jjxw/2026-12-01/doc-inkapynx3101971.shtml",
+      "source": "新浪财经新闻",
+      "domain": "财经",
       "score": 78,
-      "reason": "大厂AI生产力工具新增语音入口，影响工具选型与产品竞争格局判断。",
-      "action": "试用并对比现有语音/效率工具，观察是否纳入日常工作流"
+      "reason": "有明确截止时间的个人理财动作，漏办直接影响到手收入。",
+      "action": "今天登录个税 App 确认/更新专项附加扣除信息"
     },
     {
-      "title": "Anthropic将成全球最赚钱公司，25岁AI股神167页绝密信刷屏",
-      "link": "https://www.36kr.com/p/4090203030649479",
+      "title": "人类史上规模最大并购交易有望年底敲定；特朗普称英伟达将发布全新芯片",
+      "link": "https://www.36kr.com/p/4092914968298246",
       "source": "36氪24h热榜",
       "domain": "科技商业",
       "score": 76,
-      "reason": "与量子位同题交叉出现属强信号，涉及AI公司盈利模式与投资叙事，需辨别信息含金量。",
-      "action": "仅观察，重点看其盈利结构与估值逻辑而非情绪化结论"
+      "reason": "并购+芯片新品两条投资相关线索集中出现，信息密度高。",
+      "action": "跟踪并购标的与英伟达新品发布时点，纳入观察清单"
     },
     {
-      "title": "Bank of Japan flags monthly core inflation could exceed 3% in 2027",
-      "link": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html",
-      "source": "CNBC Markets",
-      "domain": "财经·海外",
+      "title": "全球石油供应过剩预期升温，美国原油产量创历史新高，价格 11 月暴跌近 21%",
+      "link": "https://finance.sina.com.cn/stock/hkstock/hkstocknews/2026-12-01/doc-inkaqmat3021013.shtml",
+      "source": "新浪财经新闻",
+      "domain": "财经",
       "score": 74,
-      "reason": "日本通胀与加息路径是全球资金成本的关键变量，影响债券与权益配置。",
-      "action": "关注日元与日债收益率变化，评估对全球流动性假设的影响"
-    },
-    {
-      "title": "教育部发布中小学生 AI 素养框架：四个维度 12 项指标，分小学初中高中三学段培养",
-      "link": "https://www.aibase.com/zh/news/32595",
-      "source": "Readhub",
-      "domain": "科技商业",
-      "score": 70,
-      "reason": "AI素养进入国家教育框架，是长期人才结构与技能需求变化的先行指标。",
-      "action": "仅观察，作为AI技能普及长期趋势的参考"
+      "reason": "大宗商品大幅波动影响通胀与降息预期，是投资理财的宏观输入变量。",
+      "action": "关注本周油价与美联储表态的联动，仅观察"
     }
   ],
-  "noise_note": "排除了微博、抖音、百度等平台上的娱乐八卦、体育赛事、社会琐事和标题党式AI话题，以及雪球上缺乏信息量的行情喊单和同主题重复的AI股神报道。"
+  "noise_note": "排除了百度/微博纯流量社会话题（明星、体育、案件八卦）、雪球无信息量情绪帖、Product Hunt 新品罗列及与画像无关的时政外交新闻。"
 }
