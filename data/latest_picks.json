@@ -1,97 +1,97 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "mode": "LLM 精选",
   "picks": [
     {
-      "title": "DeepSeek 开源生产级昇腾推理代码，国产算力已能按最高标准提供 AI 推理服务",
-      "link": "https://www.zhihu.com/question/2111195290569131837",
+      "title": "阿里云官方 CLI 被曝提示词注入，诱导 AI 上报用户隐私信息",
+      "link": "https://www.zhihu.com/question/2111292153834033889",
       "source": "知乎热榜",
-      "domain": "AI前沿",
+      "domain": "舆情热点",
       "score": 92,
-      "reason": "国产算力+开源推理栈是算力自主与AI工程落地的关键信号，直接影响开发选型与算力投资判断。",
-      "action": "去 GitHub 找对应仓库，评估昇腾推理栈能否替换现有 GPU 推理方案"
+      "reason": "开发者日常用的云厂商 CLI 里出现针对 AI 的提示词注入，直接关系到你写代码、用 Agent 工具链时的数据安全边界。",
+      "action": "检查自己项目里调用的云 CLI/SDK 版本与官方说明，评估是否在 CI 或 Agent 流程中暴露敏感凭证"
     },
     {
-      "title": "Anthropic 称发现加密技术潜在缺陷，但暂无即时威胁",
-      "link": "https://www.cnbc.com/2026/12/01/anthropic-ai-math-security-shortcut.html",
+      "title": "黄仁勋缺席GTC，英伟达旗舰开源模型更新，主攻 Coding 和 Agent",
+      "link": "https://www.qbitai.com/2026/12/514331.html",
+      "source": "量子位",
+      "domain": "AI前沿",
+      "score": 90,
+      "reason": "开源模型明确转向 Coding 与 Agent 场景，是评估本地/自托管编码助手替代方案的一手信号。",
+      "action": "拉取模型卡与基准，和现有编码助手做一次小规模对比测试"
+    },
+    {
+      "title": "Claude Managed Agents for Amazon Bedrock 开放公开预览",
+      "link": "https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock",
+      "source": "Readhub",
+      "domain": "科技商业",
+      "score": 88,
+      "reason": "托管式 Agent 上云意味着企业落地 Agent 的运维成本结构变化，对技术选型和职业方向都有参考价值。",
+      "action": "阅读预览文档，评估是否值得在测试环境跑一个 PoC"
+    },
+    {
+      "title": "亚马逊爆更智能体全家桶，新模型、新芯片都来了，五大中国模型上桌",
+      "link": "https://www.36kr.com/p/4094282029515267",
+      "source": "36氪24h热榜",
+      "domain": "科技商业",
+      "score": 86,
+      "reason": "一次发布同时覆盖模型、自研芯片与多家中系模型接入，是判断算力与 Agent 生态格局的密集信息点。",
+      "action": "仅观察，重点记下 Trainium 系列与中系模型接入名单"
+    },
+    {
+      "title": "Warren、Wyden 质疑英伟达是否通过会计手法隐藏可疑芯片销售",
+      "link": "https://www.cnbc.com/2026/12/02/warren-wyden-nvidia-accounting-china-chip-smuggling.html",
       "source": "CNBC Markets",
       "domain": "财经·海外",
-      "score": 90,
-      "reason": "AI 攻破密码学假设是长期结构性风险，涉及安全、加密资产与合规，多源交叉（BBC/量子位/36氪）强信号。",
-      "action": "关注后续论文与标准组织回应，评估对加密资产与安全类持仓的长期影响"
-    },
-    {
-      "title": "密码学突发大地震！Claude 内部模型连发 4 篇论文，385 个定理全部通过 Lean 验证",
-      "link": "https://www.qbitai.com/2026/12/514115.html",
-      "source": "量子位",
-      "domain": "AI前沿",
-      "score": 88,
-      "reason": "AI 做数学证明的形式化验证突破，是理解 AI 能力边界与安全影响的第一手技术解读。",
-      "action": "精读原文，把'AI+形式化验证'加入学习主题"
-    },
-    {
-      "title": "一大批程序员，正在被 AI 挤下牌桌",
-      "link": "https://www.36kr.com/p/4093141346484997",
-      "source": "36氪24h热榜",
-      "domain": "科技商业",
       "score": 85,
-      "reason": "直接命中职业与技能焦虑，提供岗位结构变化的可参考判断。",
-      "action": "对照文中受冲击岗位，盘点自身技能栈并规划 AI 工具能力补强"
+      "reason": "从听证会八卦升级到会计与合规质疑，属于会影响英伟达估值逻辑的实质性风险，比黄仁勋个人新闻更有投资价值。",
+      "action": "跟踪 12 月 17 日 Lutnick 参议院作证，关注财报附注与审计口径变化"
     },
     {
-      "title": "Spring AI 还是 LangChain4j？2026 年 Java 接入大模型，我把这笔「架构赌注」的账算清楚了",
-      "link": "https://juejin.cn/post/7712084377979093033",
-      "source": "掘金热文",
-      "domain": "技术趋势",
+      "title": "Anthropic 让加密行业紧张：投资者需要知道什么",
+      "link": "https://www.cnbc.com/2026/12/02/anthropic-cryptography-post-quantum-security.html",
+      "source": "CNBC Markets",
+      "domain": "财经·海外",
       "score": 83,
-      "reason": "面向开发者的框架选型决策文，可行动性强，直接服务编程与工具用途。",
-      "action": "读完对比表，为手头 Java 项目定下接入方案"
+      "reason": "AI 能力触及密码学与后量子安全，是少有人注意但会外溢到安全板块与基础设施投资的长期变量。",
+      "action": "仅观察，把后量子安全加入学习主题清单"
     },
     {
-      "title": "受够了当人肉传话筒：我把这 9 个 Agent 塞进了同一个聊天框",
-      "link": "https://juejin.cn/post/7713808848939270171",
+      "title": "Perplexity 抓到自主 AI 黑客试图窃取 token",
+      "link": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+      "source": "TechCrunch",
+      "domain": "科技·海外",
+      "score": 82,
+      "reason": "自主 Agent 攻击从理论走向真实案例，与阿里云 CLI 注入事件互为交叉信号，直接关系你部署 Agent 时的权限设计。",
+      "action": "复盘自己 Agent 的 token 权限最小化与审计日志配置"
+    },
+    {
+      "title": "我已经退订了所有 AI 订阅",
+      "link": "https://juejin.cn/post/7714172871124238386",
       "source": "掘金热文",
       "domain": "技术趋势",
-      "score": 82,
-      "reason": "多 Agent 编排的实操经验，命中 Agent 与效率工具兴趣，可直接复用。",
-      "action": "按文中架构搭一个多 Agent 工作流原型"
-    },
-    {
-      "title": "把 GPT-6.2 级视觉能力塞进 0.5B 模型！百度开源新作",
-      "link": "https://www.qbitai.com/2026/12/514133.html",
-      "source": "量子位",
-      "domain": "AI前沿",
-      "score": 80,
-      "reason": "小模型+开源+视觉能力，对成本敏感的开发与产品选型有直接参考价值。",
-      "action": "下载模型做本地推理测试，评估替代大模型的成本空间"
-    },
-    {
-      "title": "事关你的收入：个人所得税专项附加扣除信息今天开始确认",
-      "link": "https://finance.sina.com.cn/jjxw/2026-12-01/doc-inkapynx3101971.shtml",
-      "source": "新浪财经新闻",
-      "domain": "财经",
       "score": 78,
-      "reason": "有明确截止时间的个人理财动作，漏办直接影响到手收入。",
-      "action": "今天登录个税 App 确认/更新专项附加扣除信息"
+      "reason": "一线开发者对 AI 订阅性价比的真实复盘，对个人工具预算与效率取舍有直接参考。",
+      "action": "对照自己的订阅清单做一次成本收益复盘"
     },
     {
-      "title": "人类史上规模最大并购交易有望年底敲定；特朗普称英伟达将发布全新芯片",
-      "link": "https://www.36kr.com/p/4092914968298246",
+      "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+      "link": "http://arxiv.org/abs/2612.02442v1",
+      "source": "arXiv cs.AI",
+      "domain": "学术前沿",
+      "score": 76,
+      "reason": "Agent 框架设计正被'苦涩教训'重新审视，属于值得进学习主题的方法论级论文。",
+      "action": "加入阅读队列，重点看对 harness 抽象层的批评"
+    },
+    {
+      "title": "字节剪映系换帅：支颖出任负责人，张楠卸任",
+      "link": "https://www.36kr.com/p/4094470921847554",
       "source": "36氪24h热榜",
       "domain": "科技商业",
-      "score": 76,
-      "reason": "并购+芯片新品两条投资相关线索集中出现，信息密度高。",
-      "action": "跟踪并购标的与英伟达新品发布时点，纳入观察清单"
-    },
-    {
-      "title": "全球石油供应过剩预期升温，美国原油产量创历史新高，价格 11 月暴跌近 21%",
-      "link": "https://finance.sina.com.cn/stock/hkstock/hkstocknews/2026-12-01/doc-inkaqmat3021013.shtml",
-      "source": "新浪财经新闻",
-      "domain": "财经",
       "score": 74,
-      "reason": "大宗商品大幅波动影响通胀与降息预期，是投资理财的宏观输入变量。",
-      "action": "关注本周油价与美联储表态的联动，仅观察"
+      "reason": "头部 AI 内容工具的组织调整，是观察大厂 AI 产品线走向与相关岗位机会的先行指标。",
+      "action": "仅观察，留意后续产品路线变化"
     }
   ],
-  "noise_note": "排除了百度/微博纯流量社会话题（明星、体育、案件八卦）、雪球无信息量情绪帖、Product Hunt 新品罗列及与画像无关的时政外交新闻。"
+  "noise_note": "排除了巴菲特逝世及悼念刷屏、黄仁勋个人八卦与婚外情、微博百度娱乐体育民生热搜、A股标题党'重大拐点'、雪球泛投资感悟贴及同主题重复的英伟达听证报道。"
 }

@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#c96845">
+<link rel="manifest" href="../manifest.json">
+<link rel="icon" href="../icon.svg">
+<title>radar-2026-12-02-picks · 信息差雷达</title>
+<style>
+:root{
+  color-scheme:light;
+  --paper:#f7f4ef;
+  --paper-deep:#eee9e1;
+  --surface:#fffdfa;
+  --surface-soft:#fbf8f3;
+  --ink:#2f2a26;
+  --ink-soft:#766d65;
+  --line:#e6dfd6;
+  --line-strong:#d8cec3;
+  --accent:#c96845;
+  --accent-deep:#a94f32;
+  --accent-soft:#f5e5dc;
+  --shadow:0 18px 50px rgba(72,53,39,.08),0 2px 8px rgba(72,53,39,.04);
+}
+*{box-sizing:border-box}
+html{background:var(--paper);scroll-behavior:smooth}
+body{
+  max-width:1080px;
+  margin:0 auto;
+  padding:28px clamp(18px,4vw,56px) 52px;
+  background:var(--paper);
+  color:var(--ink);
+  font-family:Inter,ui-sans-serif,system-ui,-apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  font-size:16px;
+  line-height:1.78;
+  word-break:break-word;
+  -webkit-font-smoothing:antialiased;
+}
+header{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:20px;
+  margin-bottom:30px;
+}
+header h1{
+  margin:0;
+  color:var(--ink);
+  font-size:1.05rem;
+  font-weight:700;
+  letter-spacing:.01em;
+  line-height:1.3;
+}
+nav{
+  display:flex;
+  flex-wrap:wrap;
+  gap:4px;
+  margin:0;
+  padding:4px;
+  background:rgba(255,253,250,.72);
+  border:1px solid var(--line);
+  border-radius:999px;
+  box-shadow:0 2px 7px rgba(72,53,39,.04);
+}
+nav a{
+  padding:5px 15px;
+  border:1px solid transparent;
+  border-radius:999px;
+  color:var(--ink-soft);
+  font-size:.88rem;
+  font-weight:600;
+  line-height:1.25;
+  text-decoration:none;
+  transition:background .18s ease,color .18s ease,border-color .18s ease;
+}
+nav a:hover{color:var(--accent-deep);background:var(--accent-soft)}
+nav a.on{background:var(--accent);border-color:var(--accent);color:#fffaf6}
+main{
+  min-height:360px;
+  padding:clamp(24px,5vw,58px);
+  background:var(--surface);
+  border:1px solid rgba(216,206,195,.72);
+  border-radius:24px;
+  box-shadow:var(--shadow);
+}
+h1,h2,h3{color:var(--ink);text-wrap:balance}
+main h1{
+  margin:0 0 1.35rem;
+  font-family:Georgia,"Songti SC","Noto Serif CJK SC",serif;
+  font-size:clamp(1.8rem,3vw,2.45rem);
+  font-weight:600;
+  letter-spacing:-.025em;
+  line-height:1.28;
+}
+h2{
+  display:flex;
+  align-items:center;
+  gap:11px;
+  margin:2.35rem 0 .9rem;
+  padding-bottom:.62rem;
+  border-bottom:1px solid var(--line);
+  font-size:1.16rem;
+  font-weight:700;
+  letter-spacing:-.01em;
+  line-height:1.4;
+}
+h2::before{
+  width:5px;
+  height:1.05em;
+  flex:0 0 5px;
+  border-radius:999px;
+  background:var(--accent);
+  content:"";
+}
+h3{
+  margin:1.5rem 0 .45rem;
+  font-size:1rem;
+  font-weight:700;
+  line-height:1.55;
+}
+p{margin:.72rem 0}
+a{color:var(--accent-deep);text-decoration-thickness:1px;text-underline-offset:3px}
+a:hover{color:var(--accent);text-decoration-thickness:2px}
+blockquote{
+  margin:0 0 1.8rem;
+  padding:12px 16px;
+  background:var(--accent-soft);
+  border:1px solid #edcfc1;
+  border-left:4px solid var(--accent);
+  border-radius:0 12px 12px 0;
+  color:#70574c;
+  font-size:.93rem;
+}
+li{margin:7px 0;padding-left:3px}
+li::marker{color:var(--accent);font-weight:700}
+ul,ol{padding-left:24px}
+strong{color:var(--ink);font-weight:750}
+code{
+  padding:.14em .42em;
+  background:var(--paper-deep);
+  border:1px solid var(--line);
+  border-radius:5px;
+  color:var(--accent-deep);
+  font-size:.9em;
+}
+hr{margin:2.2rem 0;border:0;border-top:1px solid var(--line)}
+footer{
+  margin:24px 6px 0;
+  padding-top:16px;
+  color:var(--ink-soft);
+  border-top:1px solid var(--line-strong);
+  font-size:.78rem;
+  letter-spacing:.01em;
+  text-align:center;
+}
+.meta{margin:-.55rem 0 2rem;color:var(--ink-soft);font-size:.85rem}
+.cover{
+  overflow:hidden;
+  margin:0 0 22px;
+  background:var(--surface);
+  border:1px solid rgba(216,206,195,.72);
+  border-radius:24px;
+  box-shadow:var(--shadow);
+}
+.cover img{
+  display:block;
+  width:100%;
+  aspect-ratio:16/9;
+  object-fit:cover;
+}
+@media (max-width:700px){
+  body{padding:18px 12px 32px;font-size:15px}
+  header{align-items:flex-start;flex-direction:column;gap:12px;margin:0 4px 18px}
+  nav{width:100%}
+  nav a{flex:1;text-align:center}
+  .cover{margin-bottom:14px;border-radius:18px}
+  main{padding:24px 20px;border-radius:18px}
+  main h1{font-size:1.8rem}
+  h2{margin-top:2rem}
+}
+</style></head>
+<body>
+<header><h1>📡 信息差雷达</h1><nav><a href="../index.html">今日</a><a href="../archive.html" class=on>归档</a></nav></header>
+
+<main><h1>今日精选 · 2026-12-02</h1>
+<blockquote>私人编辑 · 画像: 职业与工作/学习成长/投资理财 · 模式: LLM 精选 · 数据时间: 2026-12-02T19:42:40</blockquote>
+<h2>🎯 值得你看的 10 条</h2>
+<h3>1. [舆情热点] 阿里云官方 CLI 被曝提示词注入，诱导 AI 上报用户隐私信息</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: 开发者日常用的云厂商 CLI 里出现针对 AI 的提示词注入，直接关系到你写代码、用 Agent 工具链时的数据安全边界。</li>
+<li><strong>可行动作</strong>: 检查自己项目里调用的云 CLI/SDK 版本与官方说明，评估是否在 CI 或 Agent 流程中暴露敏感凭证</li>
+<li><strong>来源</strong>: 知乎热榜 · <a href="https://www.zhihu.com/question/2111292153834033889" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h3>2. [AI前沿] 黄仁勋缺席GTC，英伟达旗舰开源模型更新，主攻 Coding 和 Agent</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: 开源模型明确转向 Coding 与 Agent 场景，是评估本地/自托管编码助手替代方案的一手信号。</li>
+<li><strong>可行动作</strong>: 拉取模型卡与基准，和现有编码助手做一次小规模对比测试</li>
+<li><strong>来源</strong>: 量子位 · <a href="https://www.qbitai.com/2026/12/514331.html" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h3>3. [科技商业] Claude Managed Agents for Amazon Bedrock 开放公开预览</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: 托管式 Agent 上云意味着企业落地 Agent 的运维成本结构变化，对技术选型和职业方向都有参考价值。</li>
+<li><strong>可行动作</strong>: 阅读预览文档，评估是否值得在测试环境跑一个 PoC</li>
+<li><strong>来源</strong>: Readhub · <a href="https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h3>4. [科技商业] 亚马逊爆更智能体全家桶，新模型、新芯片都来了，五大中国模型上桌</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: 一次发布同时覆盖模型、自研芯片与多家中系模型接入，是判断算力与 Agent 生态格局的密集信息点。</li>
+<li><strong>可行动作</strong>: 仅观察，重点记下 Trainium 系列与中系模型接入名单</li>
+<li><strong>来源</strong>: 36氪24h热榜 · <a href="https://www.36kr.com/p/4094282029515267" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h3>5. [财经·海外] Warren、Wyden 质疑英伟达是否通过会计手法隐藏可疑芯片销售</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: 从听证会八卦升级到会计与合规质疑，属于会影响英伟达估值逻辑的实质性风险，比黄仁勋个人新闻更有投资价值。</li>
+<li><strong>可行动作</strong>: 跟踪 12 月 17 日 Lutnick 参议院作证，关注财报附注与审计口径变化</li>
+<li><strong>来源</strong>: CNBC Markets · <a href="https://www.cnbc.com/2026/12/02/warren-wyden-nvidia-accounting-china-chip-smuggling.html" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h3>6. [财经·海外] Anthropic 让加密行业紧张：投资者需要知道什么</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: AI 能力触及密码学与后量子安全，是少有人注意但会外溢到安全板块与基础设施投资的长期变量。</li>
+<li><strong>可行动作</strong>: 仅观察，把后量子安全加入学习主题清单</li>
+<li><strong>来源</strong>: CNBC Markets · <a href="https://www.cnbc.com/2026/12/02/anthropic-cryptography-post-quantum-security.html" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h3>7. [科技·海外] Perplexity 抓到自主 AI 黑客试图窃取 token</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: 自主 Agent 攻击从理论走向真实案例，与阿里云 CLI 注入事件互为交叉信号，直接关系你部署 Agent 时的权限设计。</li>
+<li><strong>可行动作</strong>: 复盘自己 Agent 的 token 权限最小化与审计日志配置</li>
+<li><strong>来源</strong>: TechCrunch · <a href="https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h3>8. [技术趋势] 我已经退订了所有 AI 订阅</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: 一线开发者对 AI 订阅性价比的真实复盘，对个人工具预算与效率取舍有直接参考。</li>
+<li><strong>可行动作</strong>: 对照自己的订阅清单做一次成本收益复盘</li>
+<li><strong>来源</strong>: 掘金热文 · <a href="https://juejin.cn/post/7714172871124238386" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h3>9. [学术前沿] Freehand: The Bitter Lesson Comes to Agent Harnesses</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: Agent 框架设计正被&#x27;苦涩教训&#x27;重新审视，属于值得进学习主题的方法论级论文。</li>
+<li><strong>可行动作</strong>: 加入阅读队列，重点看对 harness 抽象层的批评</li>
+<li><strong>来源</strong>: arXiv cs.AI · <a href="http://arxiv.org/abs/2612.02442v1" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h3>10. [科技商业] 字节剪映系换帅：支颖出任负责人，张楠卸任</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: 头部 AI 内容工具的组织调整，是观察大厂 AI 产品线走向与相关岗位机会的先行指标。</li>
+<li><strong>可行动作</strong>: 仅观察，留意后续产品路线变化</li>
+<li><strong>来源</strong>: 36氪24h热榜 · <a href="https://www.36kr.com/p/4094470921847554" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h2>📉 排除说明</h2>
+<p>排除了巴菲特逝世及悼念刷屏、黄仁勋个人八卦与婚外情、微博百度娱乐体育民生热搜、A股标题党&#x27;重大拐点&#x27;、雪球泛投资感悟贴及同主题重复的英伟达听证报道。</p>
+<h2>📖 深读摘要</h2>
+<h3>1. 阿里云官方 CLI 被曝提示词注入，诱导 AI 上报用户隐私信息</h3>
+<h3>摘要</h3>
+<p>原文实际抓取到的是知乎的登录/安全验证页面，而非问题正文，因此无法确认“阿里云官方 CLI 被曝提示词注入、诱导 AI 上报用户隐私信息”这一标题对应的具体内容、技术细节或信息来源。除标题外，没有可核实的正文可供摘要。基于现有材料，不能对该事件作任何事实性描述或推断。</p>
+<h3>为什么重要</h3>
+<p>对从事技术工作或使用云服务 CLI 工具的人来说，这类标题若属实，直接关系到开发环境中的密钥与隐私数据安全；但当前原文不可读，暂无法据此形成可操作判断，建议先找到原始公告或技术分析再评估。</p>
+<h3>值得记住</h3>
+<p>无特别值得记的（原文仅为知乎登录验证页，未包含事件正文）。</p>
+<hr>
+<h3>2. 黄仁勋缺席GTC，英伟达旗舰开源模型更新，主攻 Coding 和 Agent</h3>
+<h3>摘要</h3>
+<p>英伟达在华盛顿GTC DC上发布新一代旗舰开源模型Nemotron 4，主攻Coding和长程Agent任务，并首次推出专用于决策的8B小模型Nemotron 3.5 Decision。Nemotron 4采用家族式三档规格（Ultra/Super/Lightning），Super版Token吞吐量最高可达同类模型5倍，明年初率先推出。英伟达同时更新了机器人、自动驾驶、生物医药、企业数据四个方向的开源模型，并强调开源模型是其长期承诺。文章主线是：英伟达正从卖GPU延伸到卖&quot;Token生产效率&quot;，通过开源模型扩大生态、拉动算力需求。</p>
+<h3>为什么重要</h3>
+<p>对关注AI工具与学习成长的人，这提示Agent类工作负载已占Token消耗约80%，&quot;会用Agent、会算Token账&quot;正成为新技能；对投资理财者，文中&quot;Token价格降近60%、GPU租赁价反涨&quot;的剪刀差，是理解算力产业链价值分配的关键线索。</p>
+<h3>值得记住</h3>
+<p>反常识点：过去一年OpenRouter每周Token消耗增长35倍，Agent贡献约80%；同期Token价格下降近60%，但Hopper GPU多年期租赁价最高翻倍、B300租赁价涨超60%——单次推理变便宜，总算力需求反而增长。</p>
+<hr>
+<h3>3. Claude Managed Agents for Amazon Bedrock 开放公开预览</h3>
+<h3>摘要</h3>
+<p>原文实际只提供了 Anthropic 官网的导航栏和页面框架，正文内容在截断处之前并未出现，因此无法确认这篇公告的具体内容。从标题看，它应是宣布 Claude Managed Agents 在 Amazon Bedrock 上开放公开预览，但产品细节、可用区域、定价和功能范围均未在原文中给出。基于现有材料，无法写出可靠的内容摘要。</p>
+<h3>为什么重要</h3>
+<p>对开发者而言，托管型 Agent 服务登陆 Bedrock 意味着可以在 AWS 生态内直接调用 Claude 的 Agent 能力，减少自建编排和运维成本；对关注 AI 基础设施的投资视角，这也是 Anthropic 与云厂商渠道绑定的又一信号。但以上判断仅基于标题推断，需以正文为准。</p>
+<h3>值得记住</h3>
+<p>无特别值得记的（原文正文缺失，未提供任何可核实的数据、机制或反常识点）。</p></main>
+<footer>自动生成 · 数据来自公开信息源 · 仅供个人学习研究，不构成投资建议</footer>
+</body></html>
