@@ -1,2001 +1,2001 @@
 {
-  "ts": 1796240546,
-  "time": "2026-12-02T19:42:40",
+  "ts": 1796339828,
+  "time": "2026-12-03T23:17:18",
   "counts": {
-    "new": 524,
+    "new": 547,
     "updated": 60,
-    "alerts": 222
+    "alerts": 219
   },
   "new": [
     {
-      "id": "7a159f57569e9d11fb7f4f89",
+      "id": "bd23b2d6f5b64ac1e7d3a2b8",
       "source": "微博热搜榜",
       "domain": "舆情热点",
-      "title": "张雪峰公司现状曝光",
-      "link": "https://s.weibo.com/weibo?q=%E5%BC%A0%E9%9B%AA%E5%B3%B0%E5%85%AC%E5%8F%B8%E7%8E%B0%E7%8A%B6%E6%9B%9D%E5%85%89",
+      "title": "红楼梦的小戏骨们就这样暴力长开",
+      "link": "https://s.weibo.com/weibo?q=%E7%BA%A2%E6%A5%BC%E6%A2%A6%E7%9A%84%E5%B0%8F%E6%88%8F%E9%AA%A8%E4%BB%AC%E5%B0%B1%E8%BF%99%E6%A0%B7%E6%9A%B4%E5%8A%9B%E9%95%BF%E5%BC%80",
       "extra": {
-        "hot": "14万",
-        "hot_num": 140000.0
+        "hot": "57万",
+        "hot_num": 570000.0
       }
     },
     {
-      "id": "115a81ee0f3c32aa423f19de",
+      "id": "e44300976a3e856f6bae6d44",
       "source": "微博热搜榜",
       "domain": "舆情热点",
-      "title": "华为6万员工工资升一等",
-      "link": "https://s.weibo.com/weibo?q=%E5%8D%8E%E4%B8%BA6%E4%B8%87%E5%91%98%E5%B7%A5%E5%B7%A5%E8%B5%84%E5%8D%87%E4%B8%80%E7%AD%89",
+      "title": "英伟达市值一夜蒸发7900亿元",
+      "link": "https://s.weibo.com/weibo?q=%E8%8B%B1%E4%BC%9F%E8%BE%BE%E5%B8%82%E5%80%BC%E4%B8%80%E5%A4%9C%E8%92%B8%E5%8F%917900%E4%BA%BF%E5%85%83",
+      "extra": {
+        "hot": "40万",
+        "hot_num": 400000.0
+      }
+    },
+    {
+      "id": "57f592b7d7356e235c5e9e31",
+      "source": "微博热搜榜",
+      "domain": "舆情热点",
+      "title": "2026网络执法成效主题宣传",
+      "link": "https://s.weibo.com/weibo?q=2026%E7%BD%91%E7%BB%9C%E6%89%A7%E6%B3%95%E6%88%90%E6%95%88%E4%B8%BB%E9%A2%98%E5%AE%A3%E4%BC%A0",
+      "extra": {
+        "hot": "33万",
+        "hot_num": 330000.0
+      }
+    },
+    {
+      "id": "36af6a18759af3114b31a664",
+      "source": "微博热搜榜",
+      "domain": "舆情热点",
+      "title": "霸王茶姬逆水寒联名",
+      "link": "https://s.weibo.com/weibo?q=%E9%9C%B8%E7%8E%8B%E8%8C%B6%E5%A7%AC%E9%80%86%E6%B0%B4%E5%AF%92%E8%81%94%E5%90%8D",
+      "extra": {
+        "hot": "24万",
+        "hot_num": 240000.0
+      }
+    },
+    {
+      "id": "a35594b9b981b53500e20f61",
+      "source": "微博热搜榜",
+      "domain": "舆情热点",
+      "title": "我国癌症从感染型向生活型转变",
+      "link": "https://s.weibo.com/weibo?q=%E6%88%91%E5%9B%BD%E7%99%8C%E7%97%87%E4%BB%8E%E6%84%9F%E6%9F%93%E5%9E%8B%E5%90%91%E7%94%9F%E6%B4%BB%E5%9E%8B%E8%BD%AC%E5%8F%98",
+      "extra": {
+        "hot": "13万",
+        "hot_num": 130000.0
+      }
+    },
+    {
+      "id": "d2f9b2ce73d698e7710065e4",
+      "source": "微博热搜榜",
+      "domain": "舆情热点",
+      "title": "睡前9分钟修复皮质醇快速入睡",
+      "link": "https://s.weibo.com/weibo?q=%E7%9D%A1%E5%89%8D9%E5%88%86%E9%92%9F%E4%BF%AE%E5%A4%8D%E7%9A%AE%E8%B4%A8%E9%86%87%E5%BF%AB%E9%80%9F%E5%85%A5%E7%9D%A1",
       "extra": {
         "hot": "11万",
         "hot_num": 110000.0
       }
     },
     {
-      "id": "edb3a26367888c28ccc1588d",
+      "id": "41c8b973bf42568ef93ea410",
       "source": "微博热搜榜",
       "domain": "舆情热点",
-      "title": "从世界范围和历史纵深看中国经济",
-      "link": "https://s.weibo.com/weibo?q=%E4%BB%8E%E4%B8%96%E7%95%8C%E8%8C%83%E5%9B%B4%E5%92%8C%E5%8E%86%E5%8F%B2%E7%BA%B5%E6%B7%B1%E7%9C%8B%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E",
+      "title": "中戏演员说600一天没法接",
+      "link": "https://s.weibo.com/weibo?q=%E4%B8%AD%E6%88%8F%E6%BC%94%E5%91%98%E8%AF%B4600%E4%B8%80%E5%A4%A9%E6%B2%A1%E6%B3%95%E6%8E%A5",
+      "extra": {
+        "hot": "11万",
+        "hot_num": 110000.0
+      }
+    },
+    {
+      "id": "e64047bcfdfa7d8c783625b9",
+      "source": "微博热搜榜",
+      "domain": "舆情热点",
+      "title": "晒太阳补充维D的常见误区",
+      "link": "https://s.weibo.com/weibo?q=%E6%99%92%E5%A4%AA%E9%98%B3%E8%A1%A5%E5%85%85%E7%BB%B4D%E7%9A%84%E5%B8%B8%E8%A7%81%E8%AF%AF%E5%8C%BA",
+      "extra": {
+        "hot": "11万",
+        "hot_num": 110000.0
+      }
+    },
+    {
+      "id": "bc196f4217190bea73610925",
+      "source": "微博热搜榜",
+      "domain": "舆情热点",
+      "title": "世界泳联回应张展硕夺冠",
+      "link": "https://s.weibo.com/weibo?q=%E4%B8%96%E7%95%8C%E6%B3%B3%E8%81%94%E5%9B%9E%E5%BA%94%E5%BC%A0%E5%B1%95%E7%A1%95%E5%A4%BA%E5%86%A0",
+      "extra": {
+        "hot": "11万",
+        "hot_num": 110000.0
+      }
+    },
+    {
+      "id": "1467e6c0c6a7475a2d2a73c6",
+      "source": "微博热搜榜",
+      "domain": "舆情热点",
+      "title": "后会友期 变质",
+      "link": "https://s.weibo.com/weibo?q=%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F+%E5%8F%98%E8%B4%A8",
+      "extra": {
+        "hot": "10万",
+        "hot_num": 100000.0
+      }
+    },
+    {
+      "id": "ddb81be2b969004c42f9f1cf",
+      "source": "微博热搜榜",
+      "domain": "舆情热点",
+      "title": "日右翼去中国使馆闹事东京难辞其咎",
+      "link": "https://s.weibo.com/weibo?q=%E6%97%A5%E5%8F%B3%E7%BF%BC%E5%8E%BB%E4%B8%AD%E5%9B%BD%E4%BD%BF%E9%A6%86%E9%97%B9%E4%BA%8B%E4%B8%9C%E4%BA%AC%E9%9A%BE%E8%BE%9E%E5%85%B6%E5%92%8E",
       "extra": {
         "hot": "7万",
         "hot_num": 70000.0
       }
     },
     {
-      "id": "031f7776ea02cea2adfd2e10",
+      "id": "5a2236e51214f8a28f837216",
       "source": "微博热搜榜",
       "domain": "舆情热点",
-      "title": "无痕",
-      "link": "https://s.weibo.com/weibo?q=%E6%97%A0%E7%97%95",
-      "extra": {
-        "hot": "7万",
-        "hot_num": 70000.0
-      }
-    },
-    {
-      "id": "162a87cd307fff017e982598",
-      "source": "微博热搜榜",
-      "domain": "舆情热点",
-      "title": "巩俐张艺谋被指忘了初心",
-      "link": "https://s.weibo.com/weibo?q=%E5%B7%A9%E4%BF%90%E5%BC%A0%E8%89%BA%E8%B0%8B%E8%A2%AB%E6%8C%87%E5%BF%98%E4%BA%86%E5%88%9D%E5%BF%83",
-      "extra": {
-        "hot": "7万",
-        "hot_num": 70000.0
-      }
-    },
-    {
-      "id": "c8bb4f015045f092a6577327",
-      "source": "微博热搜榜",
-      "domain": "舆情热点",
-      "title": "谢娜全平台删除争议AI图",
-      "link": "https://s.weibo.com/weibo?q=%E8%B0%A2%E5%A8%9C%E5%85%A8%E5%B9%B3%E5%8F%B0%E5%88%A0%E9%99%A4%E4%BA%89%E8%AE%AEAI%E5%9B%BE",
-      "extra": {
-        "hot": "7万",
-        "hot_num": 70000.0
-      }
-    },
-    {
-      "id": "0c9f7fe965ee5fbf6e44ea49",
-      "source": "微博热搜榜",
-      "domain": "舆情热点",
-      "title": "云南白药守护每一份热爱",
-      "link": "https://s.weibo.com/weibo?q=%E4%BA%91%E5%8D%97%E7%99%BD%E8%8D%AF%E5%AE%88%E6%8A%A4%E6%AF%8F%E4%B8%80%E4%BB%BD%E7%83%AD%E7%88%B1",
-      "extra": {
-        "hot": "7万",
-        "hot_num": 70000.0
-      }
-    },
-    {
-      "id": "725f5e8d7987e7d028f15304",
-      "source": "微博热搜榜",
-      "domain": "舆情热点",
-      "title": "任正非 特朗普",
-      "link": "https://s.weibo.com/weibo?q=%E4%BB%BB%E6%AD%A3%E9%9D%9E+%E7%89%B9%E6%9C%97%E6%99%AE",
-      "extra": {
-        "hot": "7万",
-        "hot_num": 70000.0
-      }
-    },
-    {
-      "id": "054967857c83572efa33e845",
-      "source": "微博热搜榜",
-      "domain": "舆情热点",
-      "title": "杨超越直播唱歌掉在线人数",
-      "link": "https://s.weibo.com/weibo?q=%E6%9D%A8%E8%B6%85%E8%B6%8A%E7%9B%B4%E6%92%AD%E5%94%B1%E6%AD%8C%E6%8E%89%E5%9C%A8%E7%BA%BF%E4%BA%BA%E6%95%B0",
-      "extra": {
-        "hot": "7万",
-        "hot_num": 70000.0
-      }
-    },
-    {
-      "id": "418f28d0bdcb207ae9c67829",
-      "source": "微博热搜榜",
-      "domain": "舆情热点",
-      "title": "孙颖莎发球挑战30.28度失败",
-      "link": "https://s.weibo.com/weibo?q=%E5%AD%99%E9%A2%96%E8%8E%8E%E5%8F%91%E7%90%83%E6%8C%91%E6%88%9830.28%E5%BA%A6%E5%A4%B1%E8%B4%A5",
-      "extra": {
-        "hot": "7万",
-        "hot_num": 70000.0
-      }
-    },
-    {
-      "id": "6fe11ab41fc4a77ac9c9d517",
-      "source": "微博热搜榜",
-      "domain": "舆情热点",
-      "title": "飞学",
-      "link": "https://s.weibo.com/weibo?q=%E9%A3%9E%E5%AD%A6",
-      "extra": {
-        "hot": "7万",
-        "hot_num": 70000.0
-      }
-    },
-    {
-      "id": "a3e6af30389a8ea592df722f",
-      "source": "微博热搜榜",
-      "domain": "舆情热点",
-      "title": "吃席遇到的帅哥不是正缘",
-      "link": "https://s.weibo.com/weibo?q=%E5%90%83%E5%B8%AD%E9%81%87%E5%88%B0%E7%9A%84%E5%B8%85%E5%93%A5%E4%B8%8D%E6%98%AF%E6%AD%A3%E7%BC%98",
-      "extra": {
-        "hot": "7万",
-        "hot_num": 70000.0
-      }
-    },
-    {
-      "id": "35c7b7bbf77405fc7c011af2",
-      "source": "微博热搜榜",
-      "domain": "舆情热点",
-      "title": "郑渊洁为许飞发声",
-      "link": "https://s.weibo.com/weibo?q=%E9%83%91%E6%B8%8A%E6%B4%81%E4%B8%BA%E8%AE%B8%E9%A3%9E%E5%8F%91%E5%A3%B0",
-      "extra": {
-        "hot": "7万",
-        "hot_num": 70000.0
-      }
-    },
-    {
-      "id": "e4a537b9553b7eaa3ea3b4bc",
-      "source": "微博热搜榜",
-      "domain": "舆情热点",
-      "title": "谁选郭士强当男篮主帅",
-      "link": "https://s.weibo.com/weibo?q=%E8%B0%81%E9%80%89%E9%83%AD%E5%A3%AB%E5%BC%BA%E5%BD%93%E7%94%B7%E7%AF%AE%E4%B8%BB%E5%B8%85",
+      "title": "奶茶大战又要来了吗",
+      "link": "https://s.weibo.com/weibo?q=%E5%A5%B6%E8%8C%B6%E5%A4%A7%E6%88%98%E5%8F%88%E8%A6%81%E6%9D%A5%E4%BA%86%E5%90%97",
       "extra": {
         "hot": "6万",
         "hot_num": 60000.0
       }
     },
     {
-      "id": "2a9825ed46c96c63bac60217",
+      "id": "a26906c490f9498dca10870f",
       "source": "微博热搜榜",
       "domain": "舆情热点",
-      "title": "青稚念完QZZ的刀锋下颌线就下播",
-      "link": "https://s.weibo.com/weibo?q=%E9%9D%92%E7%A8%9A%E5%BF%B5%E5%AE%8CQZZ%E7%9A%84%E5%88%80%E9%94%8B%E4%B8%8B%E9%A2%8C%E7%BA%BF%E5%B0%B1%E4%B8%8B%E6%92%AD",
+      "title": "那威去世",
+      "link": "https://s.weibo.com/weibo?q=%E9%82%A3%E5%A8%81%E5%8E%BB%E4%B8%96",
       "extra": {
         "hot": "6万",
         "hot_num": 60000.0
       }
     },
     {
-      "id": "39b7dafd7c9e3540cdc821c5",
+      "id": "a936b91d82d6cda8581febbc",
+      "source": "微博热搜榜",
+      "domain": "舆情热点",
+      "title": "在日推人致死男子与母通话内容曝光",
+      "link": "https://s.weibo.com/weibo?q=%E5%9C%A8%E6%97%A5%E6%8E%A8%E4%BA%BA%E8%87%B4%E6%AD%BB%E7%94%B7%E5%AD%90%E4%B8%8E%E6%AF%8D%E9%80%9A%E8%AF%9D%E5%86%85%E5%AE%B9%E6%9B%9D%E5%85%89",
+      "extra": {
+        "hot": "6万",
+        "hot_num": 60000.0
+      }
+    },
+    {
+      "id": "254be074fc939d97fdd49adc",
+      "source": "微博热搜榜",
+      "domain": "舆情热点",
+      "title": "杨洋拍完吻戏为啥擦嘴",
+      "link": "https://s.weibo.com/weibo?q=%E6%9D%A8%E6%B4%8B%E6%8B%8D%E5%AE%8C%E5%90%BB%E6%88%8F%E4%B8%BA%E5%95%A5%E6%93%A6%E5%98%B4",
+      "extra": {
+        "hot": "6万",
+        "hot_num": 60000.0
+      }
+    },
+    {
+      "id": "bccaa1f5dee8b1b7bc0f9a81",
       "source": "澎湃热榜",
       "domain": "新闻时政",
-      "title": "“股神”沃伦·巴菲特去世，终年96岁",
-      "link": "https://www.thepaper.cn/newsDetail_forward_34605872",
+      "title": "机构：重点城市二手住宅11月成交同比增17%，港澳居民赴大湾区购房需求升温",
+      "link": "https://www.thepaper.cn/newsDetail_forward_34613455",
       "extra": {
         "hot": "1.",
         "hot_num": 1.0
       }
     },
     {
-      "id": "b79e82ac35d4f7854fa2d528",
+      "id": "5bfdde8d40b6d891b0dd7518",
       "source": "澎湃热榜",
       "domain": "新闻时政",
-      "title": "十四届全国人大社会建设委员会副主任委员沈晓明被查",
-      "link": "https://www.thepaper.cn/newsDetail_forward_34609434",
+      "title": "大学应有的模样｜不必怀旧，要重塑未来的大学",
+      "link": "https://www.thepaper.cn/newsDetail_forward_34592548",
       "extra": {
         "hot": "2.",
         "hot_num": 2.0
       }
     },
     {
-      "id": "8181256c6e1286b00a10ac81",
+      "id": "e72604547b0c72886aae081f",
       "source": "澎湃热榜",
       "domain": "新闻时政",
-      "title": "马斯克谈外星人：他们或许曾路过地球，但觉没必要和人类交流",
-      "link": "https://www.thepaper.cn/newsDetail_forward_34608325",
+      "title": "城事｜十二月短袖返场！南方暖热再破纪录，中东部雨雪将至",
+      "link": "https://www.thepaper.cn/newsDetail_forward_34607879",
       "extra": {
         "hot": "3.",
         "hot_num": 3.0
       }
     },
     {
-      "id": "a8359b86c8b2f7223691e38d",
+      "id": "0058fa3f2884d31f6894ff02",
       "source": "澎湃热榜",
       "domain": "新闻时政",
-      "title": "体育总局：分类推进足篮排管理体制机制改革，积极调动社会力量参与“三大球”发展",
-      "link": "https://www.thepaper.cn/newsDetail_forward_34606924",
+      "title": "再创新高！腾讯混元Hy4系列模型单日Tokens调用量突破100万亿，跻身最强开源模型之列",
+      "link": "https://www.thepaper.cn/newsDetail_forward_34615244",
       "extra": {
         "hot": "4.",
         "hot_num": 4.0
       }
     },
     {
-      "id": "76b9f9a178a6df3d74d059fd",
+      "id": "10c35076e0d19e9032014ffe",
       "source": "澎湃热榜",
       "domain": "新闻时政",
-      "title": "习近平和彭丽媛同金正恩夫妇茶叙",
-      "link": "https://www.thepaper.cn/newsDetail_forward_34607132",
+      "title": "女子称妇科手术后体内发现一只手套：院方质疑女子自行塞入，云南卫健部门已介入处理",
+      "link": "https://www.thepaper.cn/newsDetail_forward_34609402",
       "extra": {
         "hot": "5.",
         "hot_num": 5.0
       }
     },
     {
-      "id": "7f98c9aa1c2b33628918efe2",
+      "id": "d0e7ef5162696dbb1e84c12a",
       "source": "澎湃热榜",
       "domain": "新闻时政",
-      "title": "深一度｜他们哭着告别世少赛，却让世界记住了名字",
-      "link": "https://www.thepaper.cn/newsDetail_forward_34605004",
+      "title": "湖南益阳一女子未戴头盔骑电动车闯红灯被撞，交警认定其负全责",
+      "link": "https://www.thepaper.cn/newsDetail_forward_34613581",
       "extra": {
         "hot": "6.",
         "hot_num": 6.0
       }
     },
     {
-      "id": "558598114b0720ab2cf29ead",
+      "id": "b662f4624d7bf74b277c2a35",
       "source": "澎湃热榜",
       "domain": "新闻时政",
-      "title": "中办、国办关于深入推进基础教育高质量发展的意见",
-      "link": "https://www.thepaper.cn/newsDetail_forward_34608352",
+      "title": "华中师范大学：全天候禁止携带犬只进入，将协同公安机关依法依规处置无主犬、流浪犬",
+      "link": "https://www.thepaper.cn/newsDetail_forward_34614668",
       "extra": {
         "hot": "7.",
         "hot_num": 7.0
       }
     },
     {
-      "id": "1f9c623882af6f7b4d42386a",
+      "id": "ccae2b054d5b3730865acb71",
       "source": "澎湃热榜",
       "domain": "新闻时政",
-      "title": "甘肃甘州通报风电项目影响兔狲调查结果",
-      "link": "https://www.thepaper.cn/newsDetail_forward_34610369",
+      "title": "超强厄尔尼诺这次有多强?30°C的冬日意味着什么?",
+      "link": "https://www.thepaper.cn/newsDetail_forward_34606965",
       "extra": {
         "hot": "8.",
         "hot_num": 8.0
       }
     },
     {
-      "id": "302e582a9a45dfe78fc10177",
+      "id": "b1b802dc389724da866f8e03",
       "source": "澎湃热榜",
       "domain": "新闻时政",
-      "title": "旁白｜充个电差点投了份保险，商业套路不能凌驾于用户便利之上",
-      "link": "https://www.thepaper.cn/newsDetail_forward_34607850",
+      "title": "沈晓明被查，湖南省委常委会召开会议：坚决拥护党中央决定",
+      "link": "https://www.thepaper.cn/newsDetail_forward_34613593",
       "extra": {
         "hot": "9.",
         "hot_num": 9.0
       }
     },
     {
-      "id": "5fd10c4e7e796256457ed7d4",
+      "id": "4fcde28372919ac7ef7c85b0",
       "source": "澎湃热榜",
       "domain": "新闻时政",
-      "title": "大学应有的模样｜AI不会取代人类数学家",
-      "link": "https://www.thepaper.cn/newsDetail_forward_34592865",
+      "title": "铁路客运价格新规月底施行，有哪些新变化？",
+      "link": "https://www.thepaper.cn/newsDetail_forward_34615253",
       "extra": {
         "hot": "10.",
         "hot_num": 10.0
       }
     },
     {
-      "id": "e9bcff991a14e4f0f3f79692",
+      "id": "bccfe73f1b700d118ace1148",
       "source": "澎湃热榜",
       "domain": "新闻时政",
-      "title": "非法收受财物1.44亿余元，王莉霞一审被判无期",
-      "link": "https://www.thepaper.cn/newsDetail_forward_34608184",
+      "title": "王虹向学生索要钱财？北京国际数学研究中心：非本人，谨防上当受骗",
+      "link": "https://www.thepaper.cn/newsDetail_forward_34617935",
       "extra": {
         "hot": "11.",
         "hot_num": 11.0
       }
     },
     {
-      "id": "a041fb3840f30947e4c1be1e",
+      "id": "38f381f575bd44db564d0d11",
       "source": "澎湃热榜",
       "domain": "新闻时政",
-      "title": "马上测丨充个电差点“被”投保险？我们实测多地11个电动自行车充电桩",
-      "link": "https://www.thepaper.cn/newsDetail_forward_34606768",
+      "title": "宏亮瞻局｜“三十而立”，中国航展的腾飞之路（上）",
+      "link": "https://www.thepaper.cn/newsDetail_forward_34616142",
       "extra": {
         "hot": "12.",
         "hot_num": 12.0
       }
     },
     {
-      "id": "966826ffd3bc939237f67c94",
+      "id": "3c4f5a5e23f70def59e5771c",
       "source": "澎湃热榜",
       "domain": "新闻时政",
-      "title": "“狗试穿婴儿衣服后退货”上热搜，商家回应",
-      "link": "https://www.thepaper.cn/newsDetail_forward_34605377",
+      "title": "AI攻破了加密市场的心理防线？比特币跌超13%，近26万人爆仓",
+      "link": "https://www.thepaper.cn/newsDetail_forward_34618476",
       "extra": {
         "hot": "13.",
         "hot_num": 13.0
       }
     },
     {
-      "id": "2cc775787d77b8c6980eea67",
+      "id": "e356704c1dd214701ea76e5e",
       "source": "澎湃热榜",
       "domain": "新闻时政",
-      "title": "新闻蒸馏器｜四党协议敲定，内塔尼亚胡濒临下台，会急着打伊朗吗？",
-      "link": "https://www.thepaper.cn/newsDetail_forward_34606051",
+      "title": "现货黄金价格强势拉升，站上3760美元",
+      "link": "https://www.thepaper.cn/newsDetail_forward_34618507",
       "extra": {
         "hot": "14.",
         "hot_num": 14.0
       }
     },
     {
-      "id": "904942810b00f53f1c527f06",
+      "id": "f6c58726aaba99a0c2f31778",
       "source": "澎湃热榜",
       "domain": "新闻时政",
-      "title": "农村饮水工程成摆设，工人日报：民生基建不能“纸上完工”",
-      "link": "https://www.thepaper.cn/newsDetail_forward_34605752",
+      "title": "一夜易主：新央企中国特种化工集团同日收编两家A股，双双涨停",
+      "link": "https://www.thepaper.cn/newsDetail_forward_34615981",
       "extra": {
         "hot": "15.",
         "hot_num": 15.0
       }
     },
     {
-      "id": "2630eb16bea7703e3905feb1",
+      "id": "8227e80ff0e8b70a4e88657a",
       "source": "新浪财经新闻",
       "domain": "财经",
-      "title": "十四届全国人大社会建设委员会副主任委员沈晓明被查",
-      "link": "https://finance.sina.com.cn/jjxw/2026-12-02/doc-inkauaaw6787681.shtml",
+      "title": "新央企来了 中国特种化工集团组建 “落子”两家A股公司",
+      "link": "https://finance.sina.com.cn/stock/relnews/cn/2026-12-03/doc-inkausyx0646617.shtml",
       "extra": {
-        "hot": "3,643",
-        "hot_num": 3643.0
+        "hot": "25,922",
+        "hot_num": 25922.0
       }
     },
     {
-      "id": "fb4a0a9ba3ff2898bb1fcd29",
+      "id": "6703fd39c43eaea0c49ffbf4",
       "source": "新浪财经新闻",
       "domain": "财经",
-      "title": "黄仁勋被“拷问”、特朗普喊话国会：快让他回归工作，干预英伟达“阻止了市场崩盘”",
-      "link": "https://finance.sina.com.cn/roll/2026-12-02/doc-inkasuir2692997.shtml",
+      "title": "百年历史戛然而止：福特将关停德国工厂",
+      "link": "https://finance.sina.com.cn/roll/2026-12-03/doc-inkauxhr2353014.shtml",
       "extra": {
-        "hot": "3,149",
-        "hot_num": 3149.0
+        "hot": "19,921",
+        "hot_num": 19921.0
       }
     },
     {
-      "id": "421d4f05c35ff410d6d8074c",
+      "id": "82c6a46ce4937af224c7a693",
       "source": "新浪财经新闻",
       "domain": "财经",
-      "title": "关键时刻，两个大利好落地，A股临近重大拐点！",
-      "link": "https://finance.sina.com.cn/stock/roll/2026-12-02/doc-inkatrpf2579988.shtml",
+      "title": "重要指数调整！兆易创新等被剔除 此次调整将于12月18日收盘后生效",
+      "link": "https://finance.sina.com.cn/stock/bxjj/2026-12-03/doc-inkauxhr2340301.shtml",
       "extra": {
-        "hot": "2,862",
-        "hot_num": 2862.0
+        "hot": "15,151",
+        "hot_num": 15151.0
       }
     },
     {
-      "id": "035810e99d4d960f419f164b",
+      "id": "9091fe8944416b86473bf0fe",
       "source": "新浪财经新闻",
       "domain": "财经",
-      "title": "又一龙头，今日申购",
-      "link": "https://finance.sina.com.cn/stock/marketresearch/2026-12-02/doc-inkasyrk6968722.shtml",
+      "title": "快评 | 巩俐张艺谋“忘了初心”？别把创作画地为牢",
+      "link": "https://finance.sina.com.cn/jjxw/2026-12-03/doc-inkavqek9059939.shtml",
       "extra": {
-        "hot": "2,843",
-        "hot_num": 2843.0
+        "hot": "10,870",
+        "hot_num": 10870.0
       }
     },
     {
-      "id": "b03f96f10b0492c6bb2206cd",
+      "id": "9b1f531dba66b39daff90e73",
       "source": "新浪财经新闻",
       "domain": "财经",
-      "title": "李强同主要国际经济组织负责人举行“1+10”对话会",
-      "link": "https://finance.sina.com.cn/roll/2026-12-02/doc-inkatmfk9382123.shtml",
+      "title": "美方将就永久禁止中国汽车输美投票 外交部回应",
+      "link": "https://finance.sina.com.cn/china/2026-12-03/doc-inkavuna6353393.shtml",
       "extra": {
-        "hot": "2,823",
-        "hot_num": 2823.0
+        "hot": "8,991",
+        "hot_num": 8991.0
       }
     },
     {
-      "id": "2996bfa5476c91336ff59721",
+      "id": "26b865a2898647f0c598a990",
       "source": "新浪财经新闻",
       "domain": "财经",
-      "title": "外交部：当前中卢关系发展势头良好",
-      "link": "https://finance.sina.com.cn/china/2026-12-02/doc-inkatrpa6870362.shtml",
+      "title": "巴菲特与中国：两笔经典投资，四场天价午餐",
+      "link": "https://finance.sina.com.cn/jjxw/2026-12-03/doc-inkaunss6698787.shtml",
       "extra": {
-        "hot": "2,748",
-        "hot_num": 2748.0
+        "hot": "8,572",
+        "hot_num": 8572.0
       }
     },
     {
-      "id": "59431a539487539e3814dff3",
+      "id": "cc3620b0d5060227dbaa12fd",
       "source": "新浪财经新闻",
       "domain": "财经",
-      "title": "特朗普：已无意与伊朗达成协议",
-      "link": "https://finance.sina.com.cn/wm/2026-12-02/doc-inkasuir2671410.shtml",
+      "title": "美国议员称黄仁勋承认部分英伟达芯片被运到中国，外交部回应",
+      "link": "https://finance.sina.com.cn/roll/2026-12-03/doc-inkavuna6359676.shtml",
       "extra": {
-        "hot": "2,737",
-        "hot_num": 2737.0
+        "hot": "8,414",
+        "hot_num": 8414.0
       }
     },
     {
-      "id": "5483fc1cb78a1ad06397c29b",
+      "id": "50c002a4988f0f22b496fc37",
       "source": "新浪财经新闻",
       "domain": "财经",
-      "title": "股海导航_2026年12月2日_沪深股市公告与交易提示",
-      "link": "https://finance.sina.com.cn/stock/s/2026-12-02/doc-inkasuis9453782.shtml",
+      "title": "操盘必读：影响股市利好或利空消息_2026年12月3日_财经新闻",
+      "link": "https://finance.sina.com.cn/stock/cpbd/2026-12-03/doc-inkavcqq9033510.shtml",
       "extra": {
-        "hot": "2,597",
-        "hot_num": 2597.0
+        "hot": "7,696",
+        "hot_num": 7696.0
       }
     },
     {
-      "id": "4ffc7bbf6ee5e0fcb0da98a1",
+      "id": "b724c05240608d9d1b6a65bb",
       "source": "新浪财经新闻",
       "domain": "财经",
-      "title": "国务院国资委：组建中国特种化工集团有限公司",
-      "link": "https://finance.sina.com.cn/roll/2026-12-02/doc-inkatrpk9516596.shtml",
+      "title": "DeepSeek开源国产算力推理代码为什么重要？",
+      "link": "https://finance.sina.com.cn/roll/2026-12-03/doc-inkauxhr2314811.shtml",
       "extra": {
-        "hot": "2,375",
-        "hot_num": 2375.0
+        "hot": "7,520",
+        "hot_num": 7520.0
       }
     },
     {
-      "id": "c80274d62a457be923ea9592",
+      "id": "be73ece77e77b36da1fd2a00",
       "source": "新浪财经新闻",
       "domain": "财经",
-      "title": "苹果执行董事长库克悼念巴菲特：在其他人不看好苹果时，他选择相信苹果",
-      "link": "https://finance.sina.com.cn/roll/2026-12-02/doc-inkasyrs9625068.shtml",
+      "title": "中俄美是否有可能在美国举行三方会晤？外交部：没有可提供的信息",
+      "link": "https://finance.sina.com.cn/china/2026-12-03/doc-inkavunm0430936.shtml",
       "extra": {
-        "hot": "2,350",
-        "hot_num": 2350.0
+        "hot": "5,167",
+        "hot_num": 5167.0
       }
     },
     {
-      "id": "33c24ae36299f7f6f21f99bf",
+      "id": "f1d134bbe31bdd66d5b620ed",
       "source": "雪球热帖",
       "domain": "财经",
-      "title": "那个教我们“买股票就是买公司”的人，走了",
-      "link": "http://xueqiu.com/1565084460/419455266",
+      "title": "红利低波100指数2026年样本调整方案分析",
+      "link": "http://www.xueqiu.com/6828304753/419628579",
       "extra": {
         "hot": "1.",
         "hot_num": 1.0
       }
     },
     {
-      "id": "c40f782c448e0c8eb6fcbe65",
+      "id": "83509c9791c2a8c445725943",
       "source": "雪球热帖",
       "domain": "财经",
-      "title": "“商业模式”是价值投资的唯一解吗？",
-      "link": "http://www.xueqiu.com/7368170779/419501779",
+      "title": "随想402 美股交易结构的调整",
+      "link": "http://www.xueqiu.com/1438190065/419630202",
       "extra": {
         "hot": "2.",
         "hot_num": 2.0
       }
     },
     {
-      "id": "d8c5774177976536306d3a07",
+      "id": "2a4bcec8d85dccb99c0376f3",
       "source": "雪球热帖",
       "domain": "财经",
-      "title": "红利全家桶——等仓持有15只红利类基金，我到底买了什么？",
-      "link": "http://www.xueqiu.com/7734995747/419486470",
+      "title": "内外宏观显著波动，黄金＞铜资产震荡为主",
+      "link": "http://www.xueqiu.com/1881623904/419670297",
       "extra": {
         "hot": "3.",
         "hot_num": 3.0
       }
     },
     {
-      "id": "20ac0b23ba7a17c532bd91e4",
+      "id": "d4ec175e7df18311dc175dc5",
       "source": "雪球热帖",
       "domain": "财经",
-      "title": "从英伟达GTC与Cerebras联手谈谈算力生态扩张",
-      "link": "http://www.xueqiu.com/5332385101/419464926",
+      "title": "黄金五十年四次大崩盘复盘：当美联储按下同一个按钮",
+      "link": "http://www.xueqiu.com/5798578993/419644278",
       "extra": {
         "hot": "4.",
         "hot_num": 4.0
       }
     },
     {
-      "id": "0ba59dca36be6ea0f614c3fc",
+      "id": "899a03904e2d05b5eb2bedc9",
       "source": "雪球热帖",
       "domain": "财经",
-      "title": "我对投资底层逻辑的一些理解",
-      "link": "http://www.xueqiu.com/5385800475/419492211",
+      "title": "6万倍的复利答卷：重温巴菲特的9条原则（12.3）",
+      "link": "http://www.xueqiu.com/9391624441/419653790",
       "extra": {
         "hot": "5.",
         "hot_num": 5.0
       }
     },
     {
-      "id": "093dde36758e4838c35336d3",
+      "id": "d6c0c1ffb26e45c85261f53e",
       "source": "36氪24h热榜",
       "domain": "科技商业",
-      "title": "8点1氪丨沃伦·巴菲特去世，享年96岁；英伟达正考虑撤换现任董事；2026年十大流行语公布",
-      "link": "https://www.36kr.com/p/4094325003567625",
+      "title": "8点1氪丨可口可乐发文悼念巴菲特，股神曾自曝每天喝5听可乐；2027年电脑数码国补将取消？多平台客服回应；字节剪映系换帅：支颖任负责人",
+      "link": "https://www.36kr.com/p/4095726358807297",
       "extra": {
         "hot": "1.",
         "hot_num": 1.0
       }
     },
     {
-      "id": "8a5ec0844fb65b8cb1c04bba",
+      "id": "eac825da754a8193f92781f8",
       "source": "36氪24h热榜",
       "domain": "科技商业",
-      "title": "巴菲特逝世，两万字长文深度回顾股神的传奇人生",
-      "link": "https://www.36kr.com/p/4094321027351299",
+      "title": "把全人类做成卡牌，AI抽卡游戏爆火，脑洞全面起飞了？",
+      "link": "https://www.36kr.com/p/4095140744042118",
       "extra": {
         "hot": "2.",
         "hot_num": 2.0
       }
     },
     {
-      "id": "b2866e9f672693e9eb0d0d6e",
+      "id": "7f60fe68f9c0455eb3568216",
       "source": "36氪24h热榜",
       "domain": "科技商业",
-      "title": "独家｜字节剪映系换帅：支颖出任负责人，张楠卸任",
-      "link": "https://www.36kr.com/p/4094470921847554",
+      "title": "刚刚，OpenAI、Anthropic罕见联手，八大巨头紧急呼吁升级密码体系",
+      "link": "https://www.36kr.com/p/4096251977827075",
       "extra": {
         "hot": "3.",
         "hot_num": 3.0
       }
     },
     {
-      "id": "61a29d8c2243a0eb2c5a415e",
+      "id": "747b7a893d5f5498009acf99",
       "source": "36氪24h热榜",
       "domain": "科技商业",
-      "title": "亚马逊爆更智能体全家桶，新模型、新芯片都来了，五大中国模型上桌",
-      "link": "https://www.36kr.com/p/4094282029515267",
+      "title": "「NOWWA挪瓦咖啡」完成近亿元新一轮融资，现磨咖啡卖到3.9元｜独家",
+      "link": "https://www.36kr.com/p/4094970390545160",
       "extra": {
         "hot": "4.",
         "hot_num": 4.0
       }
     },
     {
-      "id": "b248369c27f9f09a2595f070",
+      "id": "5a42898f3f8bd9af87a9e5d2",
       "source": "36氪24h热榜",
       "domain": "科技商业",
-      "title": "刚刚，OpenAI全新GPT-6.2登场",
-      "link": "https://www.36kr.com/p/4094426618839554",
+      "title": "全球前七，唯一中国面孔，神秘「扫地僧」模型终结美系AI半年垄断",
+      "link": "https://www.36kr.com/p/4095872020300552",
       "extra": {
         "hot": "5.",
         "hot_num": 5.0
       }
     },
     {
-      "id": "94e29eff2f48cde02fdc8c59",
+      "id": "fcecd8de37af2509081ba8c3",
       "source": "36氪24h热榜",
       "domain": "科技商业",
-      "title": "首位破解iPhone的那个黑客：梁文锋这样的人，会是这个时代的英雄",
-      "link": "https://www.36kr.com/p/4094580094468614",
+      "title": "千问办公，超过WorkBuddy了？",
+      "link": "https://www.36kr.com/p/4095809976910600",
       "extra": {
         "hot": "6.",
         "hot_num": 6.0
       }
     },
     {
-      "id": "d007ad1bb81878565c387cbb",
+      "id": "ad85c1869dd5e5c0c4f793cb",
       "source": "36氪24h热榜",
       "domain": "科技商业",
-      "title": "张楠退场，字节“换血”抗焦虑",
-      "link": "https://www.36kr.com/p/4094560308740871",
+      "title": "299美元，Meta发布Muse Charm：这小玩意是AI硬件的第二条命？",
+      "link": "https://www.36kr.com/p/4095215006750341",
       "extra": {
         "hot": "7.",
         "hot_num": 7.0
       }
     },
     {
-      "id": "ade93b964e00a1a2e8bae063",
+      "id": "30673263ad972d0610bf2fae",
       "source": "36氪24h热榜",
       "domain": "科技商业",
-      "title": "刚刚，Claude登上Apple Watch，小扎的AI电子宠物刚开卖就尴尬了",
-      "link": "https://www.36kr.com/p/4094510422278664",
+      "title": "中国手机江湖20年，留下一位低调的全球玩家",
+      "link": "https://www.36kr.com/p/4095873241645575",
       "extra": {
         "hot": "8.",
         "hot_num": 8.0
       }
     },
     {
-      "id": "bc8f1175f8696113933a2973",
+      "id": "cfd31357370546ef526698ae",
       "source": "虎嗅网热文",
       "domain": "科技商业",
-      "title": "两个女性，一个25岁，一个31岁，都从事那种行业",
-      "link": "https://www.huxiu.com/article/4909724.html",
+      "title": "是时候重估中芯国际了",
+      "link": "https://www.huxiu.com/article/4907844.html",
       "extra": {
-        "hot": "6.",
-        "hot_num": 6.0
+        "hot": "7.",
+        "hot_num": 7.0
       }
     },
     {
-      "id": "dc0e38e7fb1513e794616e7b",
+      "id": "85711e2e091b775510930600",
       "source": "虎嗅网热文",
       "domain": "科技商业",
-      "title": "一个简单但非常顶级的社交原则",
-      "link": "https://www.huxiu.com/article/4909709.html",
-      "extra": {
-        "hot": "8.",
-        "hot_num": 8.0
-      }
-    },
-    {
-      "id": "a14107cb7dded258e1d8f6df",
-      "source": "虎嗅网热文",
-      "domain": "科技商业",
-      "title": "我去了中国AI公司最密集的街头，看到了一个被折叠的真实世界",
-      "link": "https://www.huxiu.com/article/4909374.html",
+      "title": "世界第一大国，人口也要负增长了",
+      "link": "https://www.huxiu.com/article/4910182.html",
       "extra": {
         "hot": "11.",
         "hot_num": 11.0
       }
     },
     {
-      "id": "5ab0445d1d0973fa2bc6e9f4",
+      "id": "480c355746745511f5f3f0cd",
       "source": "虎嗅网热文",
       "domain": "科技商业",
-      "title": "董明珠的一杯咖啡，喝出了中国式“懂事”的代价",
-      "link": "https://www.huxiu.com/article/4909265.html",
-      "extra": {
-        "hot": "12.",
-        "hot_num": 12.0
-      }
-    },
-    {
-      "id": "0eff4c9947a1aa4be2e913a5",
-      "source": "虎嗅网热文",
-      "domain": "科技商业",
-      "title": "董明珠痛骂的造车害虫，到底是谁？",
-      "link": "https://www.huxiu.com/article/4909572.html",
-      "extra": {
-        "hot": "13.",
-        "hot_num": 13.0
-      }
-    },
-    {
-      "id": "8b2579cb999956b1c68ccbfb",
-      "source": "虎嗅网热文",
-      "domain": "科技商业",
-      "title": "英伟达留下的蛋糕，没那么好吃",
-      "link": "https://www.huxiu.com/article/4909685.html",
-      "extra": {
-        "hot": "14.",
-        "hot_num": 14.0
-      }
-    },
-    {
-      "id": "a998bcdce15bfdef004133b1",
-      "source": "虎嗅网热文",
-      "domain": "科技商业",
-      "title": "沃伦·巴菲特：一个伟大的美国人，一位了不起的老师",
-      "link": "https://www.huxiu.com/article/4910071.html",
+      "title": "停产风波中的娃哈哈员工：“搞不懂宗馥莉要干什么”",
+      "link": "https://www.huxiu.com/article/4909734.html",
       "extra": {
         "hot": "15.",
         "hot_num": 15.0
       }
     },
     {
-      "id": "2c21f0dcdc919c5af06a1e8e",
-      "source": "量子位",
-      "domain": "AI前沿",
-      "title": "刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了",
-      "link": "https://www.qbitai.com/2026/12/514404.html",
+      "id": "6658e805e2f281ab67699ae5",
+      "source": "Readhub",
+      "domain": "科技商业",
+      "title": "How we measure alignment",
+      "link": "https://openai.com/index/how-we-measure-alignment",
       "extra": {
         "hot": "1.",
         "hot_num": 1.0
       }
     },
     {
-      "id": "d5dfb1711afbc0deb61291c7",
-      "source": "量子位",
-      "domain": "AI前沿",
-      "title": "OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型",
-      "link": "https://www.qbitai.com/2026/12/514400.html",
+      "id": "c960891d9da0dedac85d4621",
+      "source": "Readhub",
+      "domain": "科技商业",
+      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "link": "https://openai.com/business/customer-stories/intuit",
       "extra": {
         "hot": "2.",
         "hot_num": 2.0
       }
     },
     {
-      "id": "e7533e161646cfecf701f73a",
-      "source": "量子位",
-      "domain": "AI前沿",
-      "title": "倒计时7天！一年一度的AI年度大戏，不要错过！",
-      "link": "https://www.qbitai.com/2026/12/514391.html",
+      "id": "bb666608da7c67f2500a478d",
+      "source": "Readhub",
+      "domain": "科技商业",
+      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+      "link": "https://huggingface.co/blog/allenai/molmo3",
       "extra": {
         "hot": "3.",
         "hot_num": 3.0
       }
     },
     {
-      "id": "e52a0cf3523855fb72b0fc04",
-      "source": "量子位",
-      "domain": "AI前沿",
-      "title": "蔚来盈利不再是新闻，但这季度投资长鑫多赚了8.4亿",
-      "link": "https://www.qbitai.com/2026/12/514369.html",
+      "id": "36e99e9614f7a1cc8cac5ac2",
+      "source": "Readhub",
+      "domain": "科技商业",
+      "title": "AI 巨头争抢生物数据，生物科技公司已经不愿意卖了",
+      "link": "https://www.mittrchina.com/news/detail/17332",
       "extra": {
         "hot": "4.",
         "hot_num": 4.0
       }
     },
     {
-      "id": "121dc3391724a89e92e18e28",
+      "id": "695e8ffa70a27866d9043530",
       "source": "量子位",
       "domain": "AI前沿",
-      "title": "黄仁勋缺席GTC，英伟达照样放开源大招：旗舰开源模型更新，主攻Coding和Agent",
-      "link": "https://www.qbitai.com/2026/12/514331.html",
-      "extra": {
-        "hot": "5.",
-        "hot_num": 5.0
-      }
-    },
-    {
-      "id": "0435efbe82095e5542ba26cc",
-      "source": "量子位",
-      "domain": "AI前沿",
-      "title": "万台无人车集体变身老司机！九识世界模型+VLA上车，专治马路“鬼探头”",
-      "link": "https://www.qbitai.com/2026/12/514312.html",
-      "extra": {
-        "hot": "6.",
-        "hot_num": 6.0
-      }
-    },
-    {
-      "id": "3a07126cba521dbf75929da7",
-      "source": "量子位",
-      "domain": "AI前沿",
-      "title": "让怪兽在游戏中跳“闪身步”，总共分几步？",
-      "link": "https://www.qbitai.com/2026/12/514272.html",
-      "extra": {
-        "hot": "7.",
-        "hot_num": 7.0
-      }
-    },
-    {
-      "id": "20ff1f462df88a7502ccf132",
-      "source": "GoogleNews·AI",
-      "domain": "AI前沿",
-      "title": "Who Let A.I. Agents Buy Things Over Black Friday? Hardly Anyone. - The New York Times",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5LQ082S2ZDVkhETV91aHpzcjRJUm5fS25tOGR2UnMwTTJqQkNpWk14RGxZSjhVNkdFSkVVb0RpZXJpVW90Zm92VnFSR3ZiRHhIT1I3a1hjWXJWbkgzSkZ4dzJSVGNkd2h0SHhCUTkxY0IwTmo3REp0cFFRTU9uZw?oc=5",
-      "extra": {
-        "desc": "Who Let A.I. Agents Buy Things Over Black Friday? Hardly Anyone.&nbsp;&nbsp;The New York Times",
-        "pub": "Wed, 02 Dec 2026 17:22:00 GMT"
-      }
-    },
-    {
-      "id": "2fc35ebc7efb6698e890cb47",
-      "source": "GoogleNews·AI",
-      "domain": "AI前沿",
-      "title": "Sanders to declare AI national emergency - The Hill",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZk5Zc2xnVXFYZWtTbDkyOG53aTAtc2JIcGpMUEVpYVMtZ3c0dXcyeHYzb00tWGRLSzRVSGV0Vlc4YWxIUmN4anZnajE1UkNyV1BEWGgtaFRvZ3lQaHA0VEoxUGZDTnVpMUVtRWw3TjllTkRvdHFXSWxPOG50ZnRBX1FtQk9OclBBT3dv0gGQAUFVX3lxTFBjWlpGclZxRFB4R1g4NnBKSDUxcmwzU0lzN1RaYU9jOXJQQnA2SU16bGh2WDNYYUF5aGNTY251TzdZdV9udzBYZk5tOTlGdVlVbm9MVEdZM1BFYlljMGU1UnRLNVlwckJ6Mi1IR2hpWXVpc2o4dlRfWGVocFN2NkRMemUxRHBSbjRvYll0RzdUQw?oc=5",
-      "extra": {
-        "desc": "Sanders to declare AI national emergency&nbsp;&nbsp;The Hill",
-        "pub": "Wed, 02 Dec 2026 16:02:00 GMT"
-      }
-    },
-    {
-      "id": "a9dcccc6035e5312a2819400",
-      "source": "GoogleNews·AI",
-      "domain": "AI前沿",
-      "title": "Scoop: Sen. Bernie Sanders will declare AI a national emergency on the Senate floor Wednesday - Axios",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1SOEM1R2dZLUJySVByMTY3R2N6NzNJSWR6TmRrdDZJV01mcEpEOGJpUEtxV3ZEemhvTk9jYjVTSHRDQU96VWliZFd2TDNxenVoRzRESDdETDg4MEJrekFQeEtmR29uUDgwdTV5ZmlPZ2puZlp0dmYzQw?oc=5",
-      "extra": {
-        "desc": "Scoop: Sen. Bernie Sanders will declare AI a national emergency on the Senate floor Wednesday&nbsp;&nbsp;Axios",
-        "pub": "Wed, 02 Dec 2026 10:41:19 GMT"
-      }
-    },
-    {
-      "id": "7888b240ef81b0cae2a798a9",
-      "source": "GoogleNews·AI",
-      "domain": "AI前沿",
-      "title": "Microsoft's Commitment to Safe, Transparent AI in Schools - The Official Microsoft Blog",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQS21IZk5PbVJMRUpVZHNLelFsMS0tcnUxZUhScGtpSFE4amtmZWc0Vy1PYkd4Zko2MmpuNXZiemtxNmZabWNzb01zMlJtd3BHaXozQ21xaEE2VXVFa3NjMC1aSU5DYU5DdFpHMm11R2NtSXQxRF9QWUszd2pOLUF6dnMtQjlwWk45QWFzUWhLMjBnVExheWNfWUlRS2VTY3JubVUwSDZXc0JpWWpwTmFzVWdualQ1eFYwME5zUg?oc=5",
-      "extra": {
-        "desc": "Microsoft's Commitment to Safe, Transparent AI in Schools&nbsp;&nbsp;The Official Microsoft Blog",
-        "pub": "Wed, 02 Dec 2026 15:59:08 GMT"
-      }
-    },
-    {
-      "id": "7a036016e334a69fca83f2a7",
-      "source": "GoogleNews·AI",
-      "domain": "AI前沿",
-      "title": "‘Frugal AI’ can help smaller hospitality businesses compete - Texas A&M Stories",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPd0NxODM3cUhCbm5lWHJjc3Z2aWJLejRlN2VwNUdrbXlHM3N1R1pYdkQ4cWhILW50aDNtREFCZ05YT3FCTmNnTTA3U3NzamZwV0pRWmd6NHk4ek9XQzh0WGd2c1hOOTliLVBGVGhEVFpFOVNWeUNJOGdKTjJjZzJjai1aR01qaVk0dzN1WWxJYk54bE04UDJPNHJNUDRwdUZy?oc=5",
-      "extra": {
-        "desc": "‘Frugal AI’ can help smaller hospitality businesses compete&nbsp;&nbsp;Texas A&M Stories",
-        "pub": "Wed, 02 Dec 2026 17:32:54 GMT"
-      }
-    },
-    {
-      "id": "c5da7688c43f504cd2c3797d",
-      "source": "GoogleNews·AI",
-      "domain": "AI前沿",
-      "title": "Business Insider to cut around 25% of staff as AI upends web traffic - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSll6a2dtQW1HTEExUHFyUUZVMkExM3U5ZFhaSzhOQ050NVdLUmdTM0RLLUlUWWZBeEFEaWV2VmNOLWJSS1FsUkR4OWMycnlmVWxIUHptdldFR3B1TlQ1bEN6dTZubkN4MTduMzd4WWtlR19nbE9MbWJMWVpvbVhHa0hfMXBHZU1kZDVLZm5KeXphX0RubEI0bGxiSFJ4Q2FvcGdsY2xxcGk0VmNaSkE3MXNR?oc=5",
-      "extra": {
-        "desc": "Business Insider to cut around 25% of staff as AI upends web traffic&nbsp;&nbsp;Reuters",
-        "pub": "Wed, 02 Dec 2026 16:48:42 GMT"
-      }
-    },
-    {
-      "id": "f3b7feb47040fcf362a228b9",
-      "source": "GoogleNews·AI",
-      "domain": "AI前沿",
-      "title": "Job hunting? Employers prefer critical-thinking skills to AI chops - NPR",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWDZjb3pCSkU4NXZ0NlQ1bm5fVV90UWp1LTZkWlhPZlJicjhxNzgtemdzZEtHcjNUaHFHdEVnRWc1Szh6ZnpLS0VfcXpqVnAtMlhVcHlkblpGdU50TmE0MFJ6MXFteGd4YVNxU1NaNDlJazdDWVN0Sl9yVzBaMWg1dFBYWUc0UnVDQlZjUE9XUWdJWEJab3c?oc=5",
-      "extra": {
-        "desc": "Job hunting? Employers prefer critical-thinking skills to AI chops&nbsp;&nbsp;NPR",
-        "pub": "Wed, 02 Dec 2026 10:00:00 GMT"
-      }
-    },
-    {
-      "id": "e5228f338a64fc30b3f217c8",
-      "source": "GoogleNews·AI",
-      "domain": "AI前沿",
-      "title": "Anthropic announced its AI had cracked encryption. Here’s why not to panic - The Guardian",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ZZUZtb1ZIV0h1MTQ0OEtrcXBzYWpjQk42eGtTR0FITUVVSko0RXdLTVBUa3JKNURYNmtBTmdVU1UyaU5lYXI1bEtkdnFwa0JfcUkxdVFsZzJ4UkxsLVl0aDdoaW54Nm1nVllUS19LRmF1Nk9mUkp4OU1rZ3ZaMlU?oc=5",
-      "extra": {
-        "desc": "Anthropic announced its AI had cracked encryption. Here’s why not to panic&nbsp;&nbsp;The Guardian",
-        "pub": "Wed, 02 Dec 2026 15:35:00 GMT"
-      }
-    },
-    {
-      "id": "0d9b1a68dd305c04e28df3a8",
-      "source": "IT之家",
-      "domain": "科技数码",
-      "title": "股神巴菲特去世，享年 96 岁",
-      "link": "https://m.ithome.com/html/1035390.htm",
+      "title": "对标200亿美元独角兽Mercor，高阶数据被中国玩家做成了“10倍增长”",
+      "link": "https://www.qbitai.com/2026/12/514545.html",
       "extra": {
         "hot": "1.",
         "hot_num": 1.0
       }
     },
     {
-      "id": "921bfdd9a1029ff4949edc67",
-      "source": "IT之家",
-      "domain": "科技数码",
-      "title": "英伟达 CEO 黄仁勋经受近 12 小时美国闭门听证，在安保人员护送下沉默离场",
-      "link": "https://m.ithome.com/html/1035634.htm",
+      "id": "ba215225b80883dca2679fcb",
+      "source": "量子位",
+      "domain": "AI前沿",
+      "title": "魏牌三车齐发！首款纯电旗舰开启预订，混合固液电池5分钟补能260km",
+      "link": "https://www.qbitai.com/2026/12/514540.html",
       "extra": {
         "hot": "2.",
         "hot_num": 2.0
       }
     },
     {
-      "id": "31d9bc518fb0da307709d77a",
-      "source": "IT之家",
-      "domain": "科技数码",
-      "title": "历史性突破！联合国开发计划署宣布中国首次迈入极高人类发展水平",
-      "link": "https://m.ithome.com/html/1035456.htm",
+      "id": "ee6f0a9cd84f402cb4fe1173",
+      "source": "量子位",
+      "domain": "AI前沿",
+      "title": "上海创智学院：一群学生，从零训出千亿级开源基模",
+      "link": "https://www.qbitai.com/2026/12/514531.html",
       "extra": {
         "hot": "3.",
         "hot_num": 3.0
       }
     },
     {
-      "id": "486b908b1004bf6481ae7c5e",
-      "source": "IT之家",
-      "domain": "科技数码",
-      "title": "演员迈克尔 &#183; 凯恩去世：享年 93 岁，曾出演《蝙蝠侠》三部曲、《盗梦空间》、《星际穿越》等",
-      "link": "https://m.ithome.com/html/1035418.htm",
+      "id": "8a79763a80fe80b05af740d0",
+      "source": "量子位",
+      "domain": "AI前沿",
+      "title": "太初元碁与北航杭研院共建异构智能计算联合实验室",
+      "link": "https://www.qbitai.com/2026/12/514527.html",
       "extra": {
         "hot": "4.",
         "hot_num": 4.0
       }
     },
     {
-      "id": "d2325e7b9023e626d36a56c6",
-      "source": "IT之家",
-      "domain": "科技数码",
-      "title": "英伟达黄仁勋首次公开承认有多起婚外情",
-      "link": "https://m.ithome.com/html/1035644.htm",
+      "id": "0602234391bcc2f11ed0db81",
+      "source": "量子位",
+      "domain": "AI前沿",
+      "title": "刚刚，马斯克AI拿“FSD”直播打《暗黑4》，自动驾驶变自动代打！",
+      "link": "https://www.qbitai.com/2026/12/514522.html",
       "extra": {
         "hot": "5.",
         "hot_num": 5.0
       }
     },
     {
-      "id": "650371ccc4bb23fb7bfe9e89",
-      "source": "IT之家",
-      "domain": "科技数码",
-      "title": "英伟达黄仁勋“皮衣刀客”形象生变，改穿“老干部”风格夹克",
-      "link": "https://m.ithome.com/html/1035653.htm",
+      "id": "4285148ae3daa4b7f2f0ffbf",
+      "source": "量子位",
+      "domain": "AI前沿",
+      "title": "先把名单摆上桌｜12月的成都，藏着中国AI超硬的一张牌",
+      "link": "https://www.qbitai.com/2026/12/514512.html",
       "extra": {
         "hot": "6.",
         "hot_num": 6.0
       }
     },
     {
-      "id": "a11e8d4f772e7223f0464ad1",
-      "source": "IT之家",
-      "domain": "科技数码",
-      "title": "补齐解锁遗憾：曝某 2027 年度旗舰机评估「微阔屏」，支持 3D 人脸，预计归属华为 Mate 100 系列",
-      "link": "https://m.ithome.com/html/1035438.htm",
+      "id": "6d34ecbb74aa8089dd04c90a",
+      "source": "量子位",
+      "domain": "AI前沿",
+      "title": "啥？连影视飓风也开始做benchmark了？",
+      "link": "https://www.qbitai.com/2026/12/514496.html",
       "extra": {
         "hot": "7.",
         "hot_num": 7.0
       }
     },
     {
-      "id": "9ee2c43fd4ea4ad28c70767b",
-      "source": "IT之家",
-      "domain": "科技数码",
-      "title": "破亿后的重奖：华为鸿蒙生态团队 61987 名员工获“大功连”，9356 名 OD 人员另发两月工资",
-      "link": "https://m.ithome.com/html/1035812.htm",
+      "id": "177b543c16566003a9e8b4dc",
+      "source": "量子位",
+      "domain": "AI前沿",
+      "title": "物理AI数据供应迈向规模化，元点科技全球首发Matrix OS 1.0",
+      "link": "https://www.qbitai.com/2026/12/514476.html",
       "extra": {
         "hot": "8.",
         "hot_num": 8.0
       }
     },
     {
-      "id": "ffa0fe33c217898721ae45e9",
+      "id": "f2d14d2b3eb80c45b1731b88",
+      "source": "GoogleNews·AI",
+      "domain": "AI前沿",
+      "title": "AI is fueling a cyberattack explosion. The cryptography finding is a 'major earthquake' - CNBC",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMEVvMDUtQTBzSW1saVNiVDlaOExRY3AyaGphRldlZ3BRamRHX3g5U0tvNFlOMC1vOGw3WTAwLU01RUNKODdPMWtHNXIzZWRURVBDZkpJUXNLeGNFTGtfVnI1NnFoS2swWkhvRlhEZlhTMXhrNjFTREVYS0h3QUwtWVpTNNIBiAFBVV95cUxOdGl0cXRaZ0MyaHVCZUJ0V2FVZGRZd0RGdlVNSjZOVHBfcTVBRlJRNVFFTWctRFhudTNyczlFcG53S21WRUU5SkkzNktodUJsaVhtXzBxSGhKUk1STXJwaGRkRXBsT1dLamdlNDFHWklTNlltNHRfVVNtODQwaFcyWEV1NS03Mkkt?oc=5",
+      "extra": {
+        "desc": "AI is fueling a cyberattack explosion. The cryptography finding is a 'major earthquake'&nbsp;&nbsp;CNBC",
+        "pub": "Thu, 03 Dec 2026 20:08:54 GMT"
+      }
+    },
+    {
+      "id": "f8a6fd898f0016264ebd46e5",
+      "source": "GoogleNews·AI",
+      "domain": "AI前沿",
+      "title": "Amazon, Anthropic, Google and Others Urge Encryption Updates Over AI Concerns - The New York Times",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5pM1ZjU1A4NVU5ZTdzalVqMjREWFp3SGxIdktLZ3VLYjRrQWFjVjdZYnF2M2h5eHY3VnI5M3JYZ0xrcUwzRE5lQnpSV3NKbVhYSWVhY0ZXMnJfc0d5Q005QXpNMmE0SDZCYjgwV3g2a2R1TVR3aXpYazM5RGtBTVE?oc=5",
+      "extra": {
+        "desc": "Amazon, Anthropic, Google and Others Urge Encryption Updates Over AI Concerns&nbsp;&nbsp;The New York Times",
+        "pub": "Thu, 03 Dec 2026 20:29:08 GMT"
+      }
+    },
+    {
+      "id": "5004c3fe4a2e44795b0614a7",
+      "source": "GoogleNews·AI",
+      "domain": "AI前沿",
+      "title": "Here’s my problem with the AI apocalypse: how can the end of the world seem so boring? | Emma Brockes - The Guardian",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUW5NbTdBLTZjUlFDeG5ubDBfd1YwQW5zWHNhTXlKNVNOaHpuXzVUXzRqbEI2WUZ6aTI4NFV2Z1IteFVlUllmOE5jb2kyZTVMQnhBNDlQeXN2blhpbTJBSnU3Vkk4emJrbDg5VjJiRk83ZVVKRDd3NnNpWWdZUXljc3NwdFpiYllvVnQyNmhSUk5aRGIxdzBwazB1YkE?oc=5",
+      "extra": {
+        "desc": "Here’s my problem with the AI apocalypse: how can the end of the world seem so boring? | Emma Brockes&nbsp;&nbsp;The Guardian",
+        "pub": "Thu, 03 Dec 2026 21:11:00 GMT"
+      }
+    },
+    {
+      "id": "846c12641a3e84578e2c7dc4",
+      "source": "GoogleNews·AI",
+      "domain": "AI前沿",
+      "title": "NSA and Big Tech sound alarm over AI threat to encryption - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQOGZzYmdnckFCalFGY2VzcTF6Wk1seEJPSWxXVUdPVHdYTUlJYjZmRWdCbnFiQ1BaWDBha09YUHlvVElVTWdQbU0wVzFrN3E4TzBZU3VwbXpQdlpoS0lJNi1DUFdtNVlYUUVnSWltZmVqam5pU2ljMUs2MWlaTTFmX1BYdloySkJmUUI3SFRGV0ZvTXBGNjdqVl9yY3l5QkdqN0pzNEowaDVxbTFtOHRKUDBYQTNwVmQtNUt4b2VHODE4SktjRy1FbVU0WS1RQQ?oc=5",
+      "extra": {
+        "desc": "NSA and Big Tech sound alarm over AI threat to encryption&nbsp;&nbsp;Reuters",
+        "pub": "Thu, 03 Dec 2026 22:07:26 GMT"
+      }
+    },
+    {
+      "id": "d4daed8b556d34ed6a5f8573",
+      "source": "GoogleNews·AI",
+      "domain": "AI前沿",
+      "title": "Seeing the future with enterprise AI - MIT News",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcHNsTXI0LUtSNDNQYTgwZDlDMG1zWVJGdnNkZkd4M01lNWxXLVFmeDc0S3FFRUpUelNPYXNjYUQzY01PMUtnZlh3OW9JRmMzTUhPY21zSU81cG9MUno1eGNMcGtZWDYyd2J0OTlqNVZBeHFzUFZjVUJNMDhLdG95UFFoM2tRS1d4ajBSZkF3?oc=5",
+      "extra": {
+        "desc": "Seeing the future with enterprise AI&nbsp;&nbsp;MIT News",
+        "pub": "Thu, 03 Dec 2026 21:35:00 GMT"
+      }
+    },
+    {
+      "id": "2c3b157d39a911bbb20f7374",
+      "source": "GoogleNews·AI",
+      "domain": "AI前沿",
+      "title": "What to Know About the Growing AI Encryption Threat - Time Magazine",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBScS1jOExYTXlVc1hyTWdpRXRhel9kZXBCOFU4cnRWdUw5T21pMy1RX3dNU2ZiR0ZhVlR3Z29ycXExX2ZrLUpLMUZ0aFZnRUx5dFhlZC1kNHY0aG5UXy1HZ0psX0tLeW5RMjVQUk1DVDdsdUJtUy1YaGNYWWp5Zw?oc=5",
+      "extra": {
+        "desc": "What to Know About the Growing AI Encryption Threat&nbsp;&nbsp;Time Magazine",
+        "pub": "Thu, 03 Dec 2026 18:15:12 GMT"
+      }
+    },
+    {
+      "id": "ac8354971726896412edf707",
+      "source": "GoogleNews·AI",
+      "domain": "AI前沿",
+      "title": "What Happens to U.S. Economy if AI Boom Goes Bust? - WSJ",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdVdsSWlKYmJZX2lTQTFMNTd6MjY0bnJFdENFdVY3eC1WbnFQQzhVNGcwbEdJeGZSTC1xdXg4NkVrdG5KM2daTGdKclFLNjZOaTJuZ0tJa1dnR2RycDFjSXFibWxNUTNnMVJBSXFPX3hUUTdRY2lEYWJTcGd0d1Y2ZVpnNVZNUVc4aGcyUXNsUC16SklwckswVERMQQ?oc=5",
+      "extra": {
+        "desc": "What Happens to U.S. Economy if AI Boom Goes Bust?&nbsp;&nbsp;WSJ",
+        "pub": "Thu, 03 Dec 2026 18:06:16 GMT"
+      }
+    },
+    {
+      "id": "7c49da98c290b353790109ea",
       "source": "IT之家",
       "domain": "科技数码",
-      "title": "比亚迪发文悼念巴菲特：2008 年选择投资比亚迪，给予了坚守技术创新、深耕产业发展的信心与动力",
-      "link": "https://m.ithome.com/html/1035621.htm",
+      "title": "小米 18 标准版真机外观首发：简洁白色机身，小米史上最强标准版影像系统",
+      "link": "https://m.ithome.com/html/1036126.htm",
+      "extra": {
+        "hot": "1.",
+        "hot_num": 1.0
+      }
+    },
+    {
+      "id": "0a55de9105d24e4ea5b0be3f",
+      "source": "IT之家",
+      "domain": "科技数码",
+      "title": "小米 Xiaomi 智能音箱 2 Pro 上架：球形设计搭配全新陪伴屏，内置超级小爱专家模式",
+      "link": "https://m.ithome.com/html/1036194.htm",
+      "extra": {
+        "hot": "2.",
+        "hot_num": 2.0
+      }
+    },
+    {
+      "id": "8a6cedd9f908b7562e9a66ae",
+      "source": "IT之家",
+      "domain": "科技数码",
+      "title": "苹果 iOS 输入法“文字恐怖谷”引热议，打出“学校”自动联想“贵阳市”",
+      "link": "https://m.ithome.com/html/1036215.htm",
+      "extra": {
+        "hot": "3.",
+        "hot_num": 3.0
+      }
+    },
+    {
+      "id": "4f56ea041388c66e65821ed2",
+      "source": "IT之家",
+      "domain": "科技数码",
+      "title": "告别“大黑边”！微信 iOS 版 8.0.81 全面适配 iPhone Duo，还有液态玻璃",
+      "link": "https://m.ithome.com/html/1036555.htm",
+      "extra": {
+        "hot": "4.",
+        "hot_num": 4.0
+      }
+    },
+    {
+      "id": "e7006f5776f13f0fde339da6",
+      "source": "IT之家",
+      "domain": "科技数码",
+      "title": "黄仁勋“突袭”现身英伟达 GTC 大会：身着 Dior 夹克，调侃“两周没见到英伟达了”",
+      "link": "https://m.ithome.com/html/1036057.htm",
+      "extra": {
+        "hot": "5.",
+        "hot_num": 5.0
+      }
+    },
+    {
+      "id": "018cf54b58a4e8dc2193e523",
+      "source": "IT之家",
+      "domain": "科技数码",
+      "title": "小米 18 标准版手机搭载双两亿徕卡影像，Deco 微凸起",
+      "link": "https://m.ithome.com/html/1036105.htm",
+      "extra": {
+        "hot": "6.",
+        "hot_num": 6.0
+      }
+    },
+    {
+      "id": "cfbe843d757b2f2d95e6194c",
+      "source": "IT之家",
+      "domain": "科技数码",
+      "title": "比特币大跌！今日已有 13 个分别内含 50 枚 BTC 的沉寂约 17 年的地址被激活",
+      "link": "https://m.ithome.com/html/1036535.htm",
+      "extra": {
+        "hot": "7.",
+        "hot_num": 7.0
+      }
+    },
+    {
+      "id": "b21374a2fe1f879f1a333798",
+      "source": "IT之家",
+      "domain": "科技数码",
+      "title": "“蹭饭”攻略失效：12306 高铁商务座计费改为 100km 起步，12 月 28 日起施行",
+      "link": "https://m.ithome.com/html/1036585.htm",
+      "extra": {
+        "hot": "8.",
+        "hot_num": 8.0
+      }
+    },
+    {
+      "id": "234e7f6dee8ce7f525f45efd",
+      "source": "IT之家",
+      "domain": "科技数码",
+      "title": "消息称苹果 iPhone 20 Pro 边框更窄，但仍难实现完全无边框",
+      "link": "https://m.ithome.com/html/1036082.htm",
       "extra": {
         "hot": "9.",
         "hot_num": 9.0
       }
     },
     {
-      "id": "ab0199ad7412145e69a3f873",
+      "id": "d61ebee0efcac17e6a7b084a",
       "source": "IT之家",
       "domain": "科技数码",
-      "title": "手机今天也更新：华为 Mate 80 Pro Max 等机型确认将推 HarmonyOS 7.0.0.130 版本",
-      "link": "https://m.ithome.com/html/1035468.htm",
+      "title": "首次下放标准版，小米 18 手机支持“传奇一瞬”功能",
+      "link": "https://m.ithome.com/html/1036114.htm",
       "extra": {
         "hot": "10.",
         "hot_num": 10.0
       }
     },
     {
-      "id": "cbbbe8da597507e26cdf2fac",
+      "id": "c4157b13f3cd1e2ba94f72dc",
       "source": "IT之家",
       "domain": "科技数码",
-      "title": "张雪机车投资 9 亿元新工厂将开工：网友评论想去做保洁，张雪回应月薪应该有四五千",
-      "link": "https://m.ithome.com/html/1035559.htm",
+      "title": "中国人形机器兵首次亮相，还有背着炸药包冲向敌人的机器狼",
+      "link": "https://m.ithome.com/html/1036144.htm",
       "extra": {
         "hot": "11.",
         "hot_num": 11.0
       }
     },
     {
-      "id": "93bda546627e6c1a2d0cc8de",
-      "source": "IT之家",
-      "domain": "科技数码",
-      "title": "智感旋转、AI 快捷栏都来了：华为 Mate 80 系列手机开推鸿蒙 HarmonyOS 7.0.0.130 版本",
-      "link": "https://m.ithome.com/html/1035517.htm",
-      "extra": {
-        "hot": "12.",
-        "hot_num": 12.0
-      }
-    },
-    {
-      "id": "ce5727ecb2ca988e643ce17b",
+      "id": "58eae131249d91a5f456e912",
       "source": "少数派RSS",
       "domain": "科技数码",
-      "title": "一日一技｜在 Windows 11 上手动启用新版搜索和运行对话框",
-      "link": "https://sspai.com/post/119918",
+      "title": "又一年 App Store Awards 年度应用揭晓，我们和获奖开发者聊了聊",
+      "link": "https://sspai.com/post/119984",
       "extra": {
-        "desc": "告新版运行对话框和新版搜索即将推送，但如果你不打算等……查看全文",
-        "pub": "Wed, 02 Dec 2026 17:31:00 +0800"
+        "desc": "又到年末，一年一度的2026年AppStoreAwards年度应用大奖如期而至。今年，中国大陆地区的AppStore编辑从19款入围作品中选出了五款，四个app奖项分属iPhone、iPad、Mac和 ...查看全文",
+        "pub": "Thu, 03 Dec 2026 22:05:35 +0800"
       }
     },
     {
-      "id": "b4990a31265ca86f7038ada0",
+      "id": "8d683a3b1312d46a8ea8a7d8",
       "source": "少数派RSS",
       "domain": "科技数码",
-      "title": "入门到精通：从今天开始成为感冒专家",
-      "link": "https://sspai.com/post/84574",
+      "title": "新玩意 257｜少数派的编辑们最近买了啥？",
+      "link": "https://sspai.com/post/119988",
       "extra": {
-        "desc": "感冒，这个看似微不足道的小病，似乎却成了人类和疾病斗争的缩影。查看全文",
-        "pub": "Wed, 02 Dec 2026 14:55:00 +0800"
+        "desc": "编注：很多读者都会好奇少数派的编辑们到底平时都「买了啥」。我们希望通过「编辑部的新玩意」介绍编辑部成员们最近在用的新奇产品，让他们自己来谈谈这些新玩意的使用体验究竟如何。内容声明：《新玩意》栏目如含有 ...查看全文",
+        "pub": "Thu, 03 Dec 2026 20:14:00 +0800"
       }
     },
     {
-      "id": "d5954ad6086d5f9a58db874a",
+      "id": "5e0a3d58d10aa2d4c18b23b7",
       "source": "少数派RSS",
       "domain": "科技数码",
-      "title": "久违的金属机身，重回 6 英寸的便携感受：Kindle 2026 体验",
-      "link": "https://sspai.com/post/119867",
+      "title": "Oura Ring 5 体验：一枚替代不了手表的戒指",
+      "link": "https://sspai.com/post/119957",
       "extra": {
-        "desc": "2026年，亚马逊对Kindle产品线进行了新一轮更新，包括Kindle、KindlePaperwhite和KindleColorsoft。其中最吸引我的，是Kindle基础产品线新增的32GB铝金属 ...查看全文",
-        "pub": "Wed, 02 Dec 2026 11:37:05 +0800"
+        "desc": "设备换了一代又一代，真正决定生活走向的，始终还是屏幕之外的我自己。查看全文",
+        "pub": "Thu, 03 Dec 2026 12:01:31 +0800"
       }
     },
     {
-      "id": "06864869dd1597cbb3c3bb1d",
+      "id": "d32b1e043f514624889656ab",
+      "source": "少数派RSS",
+      "domain": "科技数码",
+      "title": "派早报：PICO 发布旗舰 MR 头显 Space Pro、富士推出 X-T6 相机等",
+      "link": "https://sspai.com/post/119930",
+      "extra": {
+        "desc": "OpenAI 推出 GPT-6.2 Cyber 网络安全模型、Wine 原生支持 Apple Silicon 等。查看全文",
+        "pub": "Thu, 03 Dec 2026 07:35:33 +0800"
+      }
+    },
+    {
+      "id": "dbd40fb4c66be579bd8202e2",
       "source": "掘金热文",
       "domain": "技术趋势",
-      "title": "2026 年了，jQuery 真的该死了吗？",
-      "link": "https://juejin.cn/post/7713867505236508706",
+      "title": "SenseNova U1.6 Python 部署实战：从环境准备到生成第一张图",
+      "link": "https://juejin.cn/post/7714541774019067930",
       "extra": {
-        "hot": "1325",
-        "hot_num": 1325.0
+        "hot": "4055",
+        "hot_num": 4055.0
       }
     },
     {
-      "id": "194a69c5a7194847cd3b94d0",
+      "id": "8843ae6c8f7f83aa2540a239",
       "source": "掘金热文",
       "domain": "技术趋势",
-      "title": "前端到底要不要写单元测试？",
-      "link": "https://juejin.cn/post/7713524581605654591",
+      "title": "2027 年最火的 AI 项目出炉，No.1 易主！",
+      "link": "https://juejin.cn/post/7714586518954033192",
       "extra": {
-        "hot": "1189",
-        "hot_num": 1189.0
+        "hot": "1594",
+        "hot_num": 1594.0
       }
     },
     {
-      "id": "94226c4bbd41b723351fab4a",
+      "id": "85b5e7b438237d71f42dd188",
       "source": "掘金热文",
       "domain": "技术趋势",
-      "title": "我已经退订了所有AI订阅",
-      "link": "https://juejin.cn/post/7714172871124238386",
+      "title": "当 99% 的代码由 AI 编写，Code Review 该怎么做？",
+      "link": "https://juejin.cn/post/7714193142933340198",
       "extra": {
-        "hot": "1106",
-        "hot_num": 1106.0
+        "hot": "1404",
+        "hot_num": 1404.0
       }
     },
     {
-      "id": "4af76d3ae95211a13b9f8104",
+      "id": "bdbbc6a49456f74d8e728c3e",
       "source": "掘金热文",
       "domain": "技术趋势",
-      "title": "国产大模型排行调研：四张榜单，四个头部名单",
-      "link": "https://juejin.cn/post/7713307070553571368",
+      "title": "站起来，Flutter 要支持真正的 3D Texture 了",
+      "link": "https://juejin.cn/post/7713272719231959076",
       "extra": {
-        "hot": "1238",
-        "hot_num": 1238.0
+        "hot": "1090",
+        "hot_num": 1090.0
       }
     },
     {
-      "id": "95ff6567d42a40b24126236b",
-      "source": "掘金热文",
-      "domain": "技术趋势",
-      "title": "🔥🔥都 2026 年底了，你还没搞懂 Harness 到底是什么？",
-      "link": "https://juejin.cn/post/7713421043817349154",
-      "extra": {
-        "hot": "1063",
-        "hot_num": 1063.0
-      }
-    },
-    {
-      "id": "a649322a753e8c1d4b9db891",
-      "source": "掘金热文",
-      "domain": "技术趋势",
-      "title": "别再截图贴报错了，让 AI 自己打开 Chrome 查 bug",
-      "link": "https://juejin.cn/post/7713201438893948969",
-      "extra": {
-        "hot": "1055",
-        "hot_num": 1055.0
-      }
-    },
-    {
-      "id": "hn-50734712",
+      "id": "hn-50753835",
       "source": "HackerNews·AI",
       "domain": "技术趋势",
-      "title": "20s keystroke-biometric kill-switch for AI agents",
-      "link": "https://claude.ai/artifact/B2dK9UtdBm5rQq72wHcqen",
+      "title": "AI Brain Fry: What worked for me",
+      "link": "https://namirsab.dev/blog/ai-brain-fry-what-worked-for-me/",
       "extra": {
         "points": 1,
         "comments": 0
       }
     },
     {
-      "id": "hn-50734629",
+      "id": "hn-50753805",
       "source": "HackerNews·AI",
       "domain": "技术趋势",
-      "title": "Bayer CEO Anderson says AI will not revolutionize medicine overnight",
-      "link": "https://www.reuters.com/world/bayer-ceo-anderson-says-ai-will-not-overnight-revolutionize-medicine-2026-12-02/",
+      "title": "Terminal Bench 4.0.0",
+      "link": "https://epoch.ai/benchmarks/terminal-bench-4/review",
       "extra": {
-        "points": 2,
+        "points": 1,
         "comments": 0
       }
     },
     {
-      "id": "hn-50734444",
+      "id": "hn-50753764",
       "source": "HackerNews·AI",
       "domain": "技术趋势",
-      "title": "Show HN: OpenBridge (WIP) – Local Python Tool for AI Controls on TV and Watch",
-      "link": "https://github.com/toskaman/openbridge",
+      "title": "Show HN: CarbonSwarm – AI agents claim and check carbon-capture accounting tasks",
+      "link": "https://carbonswarm.dakota-lock.chatgpt.site/",
+      "extra": {
+        "points": 1,
+        "comments": 0
+      }
+    },
+    {
+      "id": "hn-50753736",
+      "source": "HackerNews·AI",
+      "domain": "技术趋势",
+      "title": "GTA 6 PC port hits a snag after dev admits \"burned\" their company's AI limit",
+      "link": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-pc-port-hits-a-snag-after-dev-admits-theyve-burned-their-companys-weekly-ai-limit-your-organization-has-disabled-claude-subscription-access/",
+      "extra": {
+        "points": 3,
+        "comments": 0
+      }
+    },
+    {
+      "id": "hn-50753653",
+      "source": "HackerNews·AI",
+      "domain": "技术趋势",
+      "title": "AI Safety Has a Lot to Learn from Aviation",
+      "link": "https://spectrum.ieee.org/ai-safety-aviation-lessons",
+      "extra": {
+        "points": 1,
+        "comments": 1
+      }
+    },
+    {
+      "id": "hn-50753636",
+      "source": "HackerNews·AI",
+      "domain": "技术趋势",
+      "title": "Ergo (Day 0) on Modelplane: Out of the Box, at InferenceX Speed",
+      "link": "https://modelplane.ai/blog/muse-and-ergo-on-spot-b300",
+      "extra": {
+        "points": 4,
+        "comments": 1
+      }
+    },
+    {
+      "id": "hn-50753572",
+      "source": "HackerNews·AI",
+      "domain": "技术趋势",
+      "title": "From AI code review to PR approval at Fin",
+      "link": "https://ideas.fin.ai/p/from-ai-code-review-to-pr-approval",
+      "extra": {
+        "points": 1,
+        "comments": 1
+      }
+    },
+    {
+      "id": "hn-50753478",
+      "source": "HackerNews·AI",
+      "domain": "技术趋势",
+      "title": "Show HN: AI Map Harness – A map generate by AI",
+      "link": "https://www.easytomato.com/ai-map",
+      "extra": {
+        "points": 2,
+        "comments": 2
+      }
+    },
+    {
+      "id": "hn-50753414",
+      "source": "HackerNews·AI",
+      "domain": "技术趋势",
+      "title": "AI Agents Enable Mass Profiling",
+      "link": "https://arxiv.org/abs/2612.02638",
       "extra": {
         "points": 2,
         "comments": 1
       }
     },
     {
-      "id": "hn-50734432",
+      "id": "hn-50753393",
       "source": "HackerNews·AI",
       "domain": "技术趋势",
-      "title": "Amazon's Trainium3SR, Trainium4, Graviton5, and Nitro v7 Explained",
-      "link": "https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip",
+      "title": "Show HN: DNey Guard – Catch sensitive data before it goes to ChatGPT or Claude",
+      "link": "https://github.com/gkasinath2020/dney-guard-chrome",
       "extra": {
         "points": 1,
         "comments": 0
       }
     },
     {
-      "id": "hn-50734423",
+      "id": "hn-50753388",
       "source": "HackerNews·AI",
       "domain": "技术趋势",
-      "title": "How Boko Haram Uses AI",
-      "link": "https://www.nytimes.com/2026/12/02/opinion/ai-terrorism-boko-haram.html",
+      "title": "Asking is not waiting: a coding agent shipped before user replied",
+      "link": "https://attentiontuning.ai/blog/asking-is-not-waiting",
       "extra": {
         "points": 1,
         "comments": 0
       }
     },
     {
-      "id": "hn-50734413",
-      "source": "HackerNews·AI",
-      "domain": "技术趋势",
-      "title": "AI output estimated to be ~1 web every 15 days",
-      "link": "https://www.sid.ai/research/llm-output-vs-human-text",
-      "extra": {
-        "points": 1,
-        "comments": 0
-      }
-    },
-    {
-      "id": "hn-50734338",
-      "source": "HackerNews·AI",
-      "domain": "技术趋势",
-      "title": "Ether: The AI operating system organizations run on",
-      "link": "https://www.ether.dev/",
-      "extra": {
-        "points": 1,
-        "comments": 0
-      }
-    },
-    {
-      "id": "hn-50734161",
-      "source": "HackerNews·AI",
-      "domain": "技术趋势",
-      "title": "Meta's Muse Charm will cost $299 as company tests if consumers want AI hardware",
-      "link": "https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html",
-      "extra": {
-        "points": 2,
-        "comments": 0
-      }
-    },
-    {
-      "id": "hn-50734156",
-      "source": "HackerNews·AI",
-      "domain": "技术趋势",
-      "title": "Belgian scientists use AI to make alcohol-free beer taste more like beer",
-      "link": "https://english.elpais.com/science-tech/2026-12-02/belgian-scientists-use-ai-to-make-alcohol-free-beer-taste-more-like-the-real-thing.html",
-      "extra": {
-        "points": 2,
-        "comments": 0
-      }
-    },
-    {
-      "id": "36c378e51b9334a08e001042",
+      "id": "15c24237290b459806248f9c",
       "source": "Product Hunt",
       "domain": "产品出海",
-      "title": "Wafflenote",
-      "link": "https://www.producthunt.com/products/wafflenote",
+      "title": "CLIPZO",
+      "link": "https://www.producthunt.com/products/clipzo",
       "extra": {
         "hot": "1.",
         "hot_num": 1.0
       }
     },
     {
-      "id": "e1059afaffbfc4c0b60d9f4a",
+      "id": "a39966c1aae87591b2b213ff",
       "source": "Product Hunt",
       "domain": "产品出海",
-      "title": "Willow for Android",
-      "link": "https://www.producthunt.com/products/willow-voice",
-      "extra": {
-        "hot": "2.",
-        "hot_num": 2.0
-      }
-    },
-    {
-      "id": "c7172b3a304779de1ebe15a4",
-      "source": "Product Hunt",
-      "domain": "产品出海",
-      "title": "Amazon Ergo",
-      "link": "https://www.producthunt.com/products/amazon-ergo",
+      "title": "Muse Charm",
+      "link": "https://www.producthunt.com/products/meta",
       "extra": {
         "hot": "3.",
         "hot_num": 3.0
       }
     },
     {
-      "id": "5f54d268d27c6950f26fef42",
+      "id": "e9db0ac60008e8c53f2c0077",
       "source": "Product Hunt",
       "domain": "产品出海",
-      "title": "Friday",
-      "link": "https://www.producthunt.com/products/friday-work",
+      "title": "Aera",
+      "link": "https://www.producthunt.com/products/aera-browser",
       "extra": {
         "hot": "4.",
         "hot_num": 4.0
       }
     },
     {
-      "id": "232c8ebf23ec71fe666baa5f",
+      "id": "b6d4a5f9bed9f7c7dd718baf",
       "source": "Product Hunt",
       "domain": "产品出海",
-      "title": "Snuggly",
-      "link": "https://www.producthunt.com/products/snuggly",
+      "title": "ArcDemo",
+      "link": "https://www.producthunt.com/products/arcdemo",
       "extra": {
         "hot": "5.",
         "hot_num": 5.0
       }
     },
     {
-      "id": "74562a5755481ba5e097c33e",
+      "id": "83ebf133083adbd7bd649764",
       "source": "Product Hunt",
       "domain": "产品出海",
-      "title": "Atelier Social MCP",
-      "link": "https://www.producthunt.com/products/atelier-social-mcp",
+      "title": "Reverbot",
+      "link": "https://www.producthunt.com/products/reverbot",
       "extra": {
         "hot": "6.",
         "hot_num": 6.0
       }
     },
     {
-      "id": "fd1ae86a79b584109da4ee0b",
+      "id": "1453a574c6e925567300abff",
       "source": "Product Hunt",
       "domain": "产品出海",
-      "title": "Next Gen Zaps by Zapier",
-      "link": "https://www.producthunt.com/products/zapier",
+      "title": "Waku Agent",
+      "link": "https://www.producthunt.com/products/waku-one",
       "extra": {
         "hot": "7.",
         "hot_num": 7.0
       }
     },
     {
-      "id": "fc836d2278d19ca6de61b171",
+      "id": "4478a4ac8bb26cf0c8fe93df",
       "source": "Product Hunt",
       "domain": "产品出海",
-      "title": "REA Cloud",
-      "link": "https://www.producthunt.com/products/rea-cloud",
+      "title": "Chui: AI Meeting Notes",
+      "link": "https://www.producthunt.com/products/chui-ai-meeting-notes",
       "extra": {
         "hot": "8.",
         "hot_num": 8.0
       }
     },
     {
-      "id": "0bc852ef313dab9c8c529ff0",
+      "id": "77f8e981dd2245c94e871cd7",
       "source": "Product Hunt",
       "domain": "产品出海",
-      "title": "AssemblyAI now on SageMaker",
-      "link": "https://www.producthunt.com/products/assemblyai",
+      "title": "VoxFusion Command Mode",
+      "link": "https://www.producthunt.com/products/voxfusion",
       "extra": {
         "hot": "9.",
         "hot_num": 9.0
       }
     },
     {
-      "id": "0ac07a05c4bd3fbb72c94f6b",
+      "id": "ddad80892fea8c2d53fdc9e9",
       "source": "Product Hunt",
       "domain": "产品出海",
-      "title": "Offreel",
-      "link": "https://www.producthunt.com/products/offreel",
+      "title": "Dark Studio",
+      "link": "https://www.producthunt.com/products/dark-studio",
       "extra": {
         "hot": "10.",
         "hot_num": 10.0
       }
     },
     {
-      "id": "ccf41acadd9d4f0e080d33ce",
+      "id": "b99f2bf6aefbd1c91652a735",
       "source": "Product Hunt",
       "domain": "产品出海",
-      "title": "Squire",
-      "link": "https://www.producthunt.com/products/squire-7",
+      "title": "siliXon",
+      "link": "https://www.producthunt.com/products/silixon",
       "extra": {
         "hot": "11.",
         "hot_num": 11.0
       }
     },
     {
-      "id": "e9c0d7f012c07b7fec14c14b",
+      "id": "743b6814b59147277a738667",
       "source": "Product Hunt",
       "domain": "产品出海",
-      "title": "Fireling",
-      "link": "https://www.producthunt.com/products/fireling",
+      "title": "Capstacker",
+      "link": "https://www.producthunt.com/products/capstacker",
       "extra": {
         "hot": "12.",
         "hot_num": 12.0
       }
     },
     {
-      "id": "3be386235e389161a173961d",
+      "id": "3bd3a2c075149e8bc350c5da",
       "source": "Product Hunt",
       "domain": "产品出海",
-      "title": "HobCrew",
-      "link": "https://www.producthunt.com/products/hobcrew",
+      "title": "Orbit",
+      "link": "https://www.producthunt.com/products/orbit-413",
       "extra": {
         "hot": "13.",
         "hot_num": 13.0
       }
     },
     {
-      "id": "1fce2f424b1a2a9aa6579e61",
+      "id": "bb97de41e3d5dc8bdd2ec625",
       "source": "Product Hunt",
       "domain": "产品出海",
-      "title": "Ritemark",
-      "link": "https://www.producthunt.com/products/ritemark",
+      "title": "Kai",
+      "link": "https://www.producthunt.com/products/kai-9001",
       "extra": {
         "hot": "14.",
         "hot_num": 14.0
       }
     },
     {
-      "id": "a955a7d92174555785ef7b57",
+      "id": "9673f10d74d74f52e4804351",
       "source": "Product Hunt",
       "domain": "产品出海",
-      "title": "Singularity",
-      "link": "https://www.producthunt.com/products/hawky-3",
+      "title": "Grok Build",
+      "link": "https://www.producthunt.com/products/grok-build",
       "extra": {
         "hot": "15.",
         "hot_num": 15.0
       }
     },
     {
-      "id": "20634361f85ac08a827d7d3b",
+      "id": "d43d61cdebc665541baf83e0",
+      "source": "Product Hunt",
+      "domain": "产品出海",
+      "title": "Backdrop",
+      "link": "https://www.producthunt.com/products/backdrop",
+      "extra": {
+        "hot": "16.",
+        "hot_num": 16.0
+      }
+    },
+    {
+      "id": "1b78b6b25c27c568f5a0843e",
       "source": "BBC中文",
       "domain": "国际",
-      "title": "台灣九合一選舉：國民黨丟六縣市，鄭麗文鞠躬道歉但未提辭職",
-      "link": "https://www.bbc.com/zhongwen/articles/cqx2e55k1z8eo/trad?at_medium=RSS&at_campaign=rss",
+      "title": "中國微短劇熱潮下的監管風暴：「霸道總裁」、穿越劇等常見套路遭整治",
+      "link": "https://www.bbc.com/zhongwen/articles/cwm2my7v3j56o/trad?at_medium=RSS&at_campaign=rss",
       "extra": {
-        "desc": "面對黨內逼退聲浪，國民黨主席鄭麗文首度為地方選舉失利致歉，但未提辭職。",
-        "pub": "Wed, 02 Dec 2026 09:47:00 GMT"
+        "desc": "中國當局表示，已下架約50萬部被認定為粗俗、內容重複或情節套路化的微短劇。",
+        "pub": "Thu, 03 Dec 2026 09:17:24 GMT"
       }
     },
     {
-      "id": "948a142d46bd792d6e102aba",
+      "id": "c136b7c73793f64679cf8c7b",
       "source": "BBC中文",
       "domain": "国际",
-      "title": "股神巴菲特逝世：「世界上最偉大的投資者」承諾捐出自己的財富",
-      "link": "https://www.bbc.com/zhongwen/articles/c6ewvjy28d4ro/trad?at_medium=RSS&at_campaign=rss",
+      "title": "黃仁勳將公開作證　美國議員稱其證詞與英偉達首席律師不一致",
+      "link": "https://www.bbc.com/zhongwen/articles/c83vg1v73ergo/trad?at_medium=RSS&at_campaign=rss",
       "extra": {
-        "desc": "這位被譽為「奧馬哈聖賢」的美國慈善家敦促其他億萬富翁捐出他們的大部分財富。",
-        "pub": "Wed, 02 Dec 2026 03:34:06 GMT"
+        "desc": "黃仁勳預計周四再接受美國國會議員質詢，而這次將是一場向公眾開放並進行網絡直播的聽證會。",
+        "pub": "Thu, 03 Dec 2026 04:13:37 GMT"
       }
     },
     {
-      "id": "b551a9518e1a83c1077a087a",
+      "id": "09ae0581e2a69922762aabcd",
       "source": "BBC中文",
       "domain": "国际",
-      "title": "輝達黃仁勳美國國會作證：不認為曾向黃樂洩漏感資訊",
-      "link": "https://www.bbc.com/zhongwen/articles/cqx2xe7x66n2o/trad?at_medium=RSS&at_campaign=rss",
+      "title": "朝鮮官媒：金正恩訪問中國天津",
+      "link": "https://www.bbc.com/zhongwen/articles/c9ly4dym2p87o/trad?at_medium=RSS&at_campaign=rss",
       "extra": {
-        "desc": "Nvidia黃仁勳在國會山莊接受委員質詢。他不認為自己向黃樂提供過敏感資訊，並承認在個人生活方面犯下的錯誤。特朗普（川普）稱其聲明誠實。",
-        "pub": "Wed, 02 Dec 2026 04:50:00 GMT"
+        "desc": "據朝中社，金正恩參觀了天津城市規劃展覽館，聽取有關城市布局及長遠發展項目的介紹，其後到訪天津古文化街。相關照片爆光。",
+        "pub": "Thu, 03 Dec 2026 02:55:47 GMT"
       }
     },
     {
-      "id": "3c4239741858916d881cfd14",
+      "id": "a797882834b475ede7df973b",
       "source": "BBC中文",
       "domain": "国际",
-      "title": "「心流」為何是幸福的關鍵？要如何進入狀態？",
-      "link": "https://www.bbc.com/zhongwen/articles/cv1j69wz2ez6o/trad?at_medium=RSS&at_campaign=rss",
+      "title": "中國男子將一位日本女子推落東京鐵軌，將被控謀殺",
+      "link": "https://www.bbc.com/zhongwen/articles/cx7v2053zm0eo/trad?at_medium=RSS&at_campaign=rss",
       "extra": {
-        "desc": "那些能夠達到這種高度專注狀態的人，往往會擁有更強的幸福感，憂鬱程度也會降低。但要達到這種難以捉摸的心境，其實並不神祕。",
-        "pub": "Wed, 02 Dec 2026 01:21:19 GMT"
+        "desc": "該男子表示，他鎖定這名女子，是為了讓自己被判處死刑。",
+        "pub": "Thu, 03 Dec 2026 04:41:13 GMT"
       }
     },
     {
-      "id": "a557458893db3b6fd7c7d07b",
+      "id": "2d4df9e7a29265a6d784e1e5",
       "source": "BBC中文",
       "domain": "国际",
-      "title": "美國國防部稱中國測試新型太空武器，可擊中衛星",
-      "link": "https://www.bbc.com/zhongwen/articles/cw3dg0nl3ym0o/trad?at_medium=RSS&at_campaign=rss",
+      "title": "俄羅斯襲烏克蘭多處25人死亡，德國駐基輔大使館受損",
+      "link": "https://www.bbc.com/zhongwen/articles/cq8j43l3ge3xo/trad?at_medium=RSS&at_campaign=rss",
       "extra": {
-        "desc": "路透社稍早引述匿名消息人士報導稱，中國測試的是一種動能武器系統（kinetic weapon system），可利用飛彈或其他投射物擊中衛星。",
-        "pub": "Wed, 02 Dec 2026 07:11:23 GMT"
+        "desc": "烏克蘭總統澤連斯基形容，這次的無人機攻擊是「絕對蓄意、肆無忌憚且卑劣的俄羅斯恐怖行徑」。",
+        "pub": "Thu, 03 Dec 2026 04:56:56 GMT"
       }
     },
     {
-      "id": "d60687151347b6a153bf41f8",
+      "id": "243b33aa357ee7c5b5e0f10a",
       "source": "BBC中文",
       "domain": "国际",
-      "title": "BBC記者如何跟隨普京報導中美俄峰會",
-      "link": "https://www.bbc.com/zhongwen/articles/c8n50l3p9nq1o/trad?at_medium=RSS&at_campaign=rss",
+      "title": "中餐獲聯合國教科文組織非物質文化遺產地位",
+      "link": "https://www.bbc.com/zhongwen/articles/cmjwjyw14vyeo/trad?at_medium=RSS&at_campaign=rss",
       "extra": {
-        "desc": "中美俄領導人的歷史性峰會究竟只是一次象徵性的合照機會，還是三人正計劃重新塑造當今的世界秩序？BBC俄羅斯編輯史蒂夫·羅森伯格跟隨普京來到深圳，向他提出這個問題，並記錄下這段旅程。",
-        "pub": "Wed, 02 Dec 2026 14:12:03 GMT"
+        "desc": "蘭州牛肉麵、腐乳和饅頭的製作技藝均是中國此次申報內容的一部分。",
+        "pub": "Thu, 03 Dec 2026 04:06:42 GMT"
       }
     },
     {
-      "id": "http://arxiv.org/abs/2612.02456v1",
+      "id": "http://arxiv.org/abs/2612.04357v1",
       "source": "arXiv cs.AI",
       "domain": "学术前沿",
-      "title": "Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents",
-      "link": "http://arxiv.org/abs/2612.02456v1",
+      "title": "Grounded Policy Learning for Computer Use Agents",
+      "link": "http://arxiv.org/abs/2612.04357v1",
       "extra": {
-        "pub": "2026-12-01T18:59:57Z",
-        "abs": "Agentic search enables agents to discover relevant sources and acquire evidence to support reasoning, planning, and decision-making. End-to-end evaluations combine these abilities, making failures aft"
+        "pub": "2026-12-02T18:59:45Z",
+        "abs": "Multi-modal large language models have given rise to computer use agents (CUAs) that perceive screenshots and operate real desktop applications over long horizons. However, these agents frequently tak"
       }
     },
     {
-      "id": "http://arxiv.org/abs/2612.02446v1",
+      "id": "http://arxiv.org/abs/2612.04353v1",
       "source": "arXiv cs.AI",
       "domain": "学术前沿",
-      "title": "WASD: Writing Agents Steer Dreams",
-      "link": "http://arxiv.org/abs/2612.02446v1",
+      "title": "FLIP: Fast and Accurate Global Lipschitz Estimation for Large Feedforward Networks",
+      "link": "http://arxiv.org/abs/2612.04353v1",
       "extra": {
-        "pub": "2026-12-01T18:59:27Z",
-        "abs": "General-purpose agents offer strong spatial and task reasoning but are too slow for closed-loop control; robotic foundation models (RFMs) act at the control rate but struggle in out-of-distribution st"
+        "pub": "2026-12-02T18:59:21Z",
+        "abs": "The Lipschitz constant of neural networks is widely used in robustness, control, generalization bounds, and training stability. As modern neural networks continue to scale, existing methods for Lipsch"
       }
     },
     {
-      "id": "http://arxiv.org/abs/2612.02447v1",
+      "id": "http://arxiv.org/abs/2612.04348v1",
       "source": "arXiv cs.AI",
       "domain": "学术前沿",
-      "title": "SpatialPaw: Delegating Spatial Reasoning for Fast, Lightweight Training-Free Agents",
-      "link": "http://arxiv.org/abs/2612.02447v1",
+      "title": "Double Conditioning Architecture: A Hybrid Neural Approach for Refining Multi-Horizon Demand Forecasts",
+      "link": "http://arxiv.org/abs/2612.04348v1",
       "extra": {
-        "pub": "2026-12-01T18:59:27Z",
-        "abs": "Multi-step spatial agents achieve strong 3D/4D reasoning by planning and writing tool-calling code across turns, yet this iterative loop incurs heavy multi-turn decoding and tool latency even on large"
+        "pub": "2026-12-02T18:59:02Z",
+        "abs": "Multi-horizon demand forecasting presents challenges related to temporal accuracy and cumulative demand volume estimation, even when forecasts are already available. This study proposes Double Conditi"
       }
     },
     {
-      "id": "http://arxiv.org/abs/2612.02442v1",
+      "id": "http://arxiv.org/abs/2612.04338v1",
       "source": "arXiv cs.AI",
       "domain": "学术前沿",
-      "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
-      "link": "http://arxiv.org/abs/2612.02442v1",
+      "title": "SpatialDarwin: Harness Evolution for Spatial Reasoning",
+      "link": "http://arxiv.org/abs/2612.04338v1",
       "extra": {
-        "pub": "2026-12-01T18:59:11Z",
-        "abs": "The Bitter Lesson holds that knowledge we build into AI systems helps at first and is eventually outgrown by general methods. We show that this lesson has now come to agent harnesses. Mainstream harne"
+        "pub": "2026-12-02T18:55:16Z",
+        "abs": "Spatial reasoning remains challenging for frontier vision-language models (VLMs). Recent hand-designed harnesses substantially improve spatial reasoning, suggesting that much of the gap is procedural,"
       }
     },
     {
-      "id": "http://arxiv.org/abs/2612.02437v1",
+      "id": "http://arxiv.org/abs/2612.04336v1",
       "source": "arXiv cs.AI",
       "domain": "学术前沿",
-      "title": "Evaluating Open-Ended Decision-Making with LLM-as-Environment",
-      "link": "http://arxiv.org/abs/2612.02437v1",
+      "title": "Inferring cognitive profiles with cognition-conditioned deep inverse planning",
+      "link": "http://arxiv.org/abs/2612.04336v1",
       "extra": {
-        "pub": "2026-12-01T18:58:55Z",
-        "abs": "We study how well large language models (LLMs) make long-term, open-ended decisions, from career choices to business strategy. We call these \\textit{fuzzy decision problems}: sequential decisions whos"
+        "pub": "2026-12-02T18:54:53Z",
+        "abs": "Bounded rationality proposes that humans think and act as best they can given limited cognitive resources. For example, to solve complex problems, people routinely engage in subtasking, in which they "
       }
     },
     {
-      "id": "http://arxiv.org/abs/2612.02436v1",
+      "id": "http://arxiv.org/abs/2612.04328v1",
       "source": "arXiv cs.AI",
       "domain": "学术前沿",
-      "title": "When Budget Forcing Fails: Forced \"Wait\" Extensions Add Little Beyond the Token Cap and Run-to-Run Noise",
-      "link": "http://arxiv.org/abs/2612.02436v1",
+      "title": "AfterMath: Predicting 3D World Motion from Human and Robot Actions",
+      "link": "http://arxiv.org/abs/2612.04328v1",
       "extra": {
-        "pub": "2026-12-01T18:58:48Z",
-        "abs": "Budget forcing, introduced with s1, controls a reasoning model's thinking in two ways: it caps thinking at a token budget, and it extends thinking by suppressing the end-of-thinking delimiter and appe"
+        "pub": "2026-12-02T18:50:23Z",
+        "abs": "Anticipating how the world will respond to our actions is a central aspect of physical intelligence. We study this problem through action-conditioned 3D point trajectory prediction: given an initial i"
       }
     },
     {
-      "id": "http://arxiv.org/abs/2612.02431v1",
+      "id": "http://arxiv.org/abs/2612.04327v1",
       "source": "arXiv cs.AI",
       "domain": "学术前沿",
-      "title": "EvalOpt: Evolving Evaluators for Open-Ended Tasks with Human Feedback",
-      "link": "http://arxiv.org/abs/2612.02431v1",
+      "title": "Actor-Critic Neural Control Barrier Functions for Metric Temporal Logic Tasks",
+      "link": "http://arxiv.org/abs/2612.04327v1",
       "extra": {
-        "pub": "2026-12-01T18:58:02Z",
-        "abs": "Evaluating open-ended outputs requires task-dependent judgments across multiple aspects of quality that must be balanced in context. Existing proxy metrics and model-based evaluators do not consistent"
+        "pub": "2026-12-02T18:49:55Z",
+        "abs": "Recent works have developed control barrier function (CBF) based methods for enforcing safety and temporal constraints in robotic systems. However, synthesizing feedback controllers for nonlinear syst"
       }
     },
     {
-      "id": "http://arxiv.org/abs/2612.02428v1",
+      "id": "http://arxiv.org/abs/2612.04324v1",
       "source": "arXiv cs.AI",
       "domain": "学术前沿",
-      "title": "Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond",
-      "link": "http://arxiv.org/abs/2612.02428v1",
+      "title": "Rebalance to Retrieve: Closed-Loop Semantic Supplementation for Image-Text Matching",
+      "link": "http://arxiv.org/abs/2612.04324v1",
       "extra": {
-        "pub": "2026-12-01T18:57:01Z",
-        "abs": "Computer graphics separates building a scene from rendering it into pixels, whereas early text-to-video models folded both tasks into one generator. Recent systems are separating them again: what a vi"
+        "pub": "2026-12-02T18:48:04Z",
+        "abs": "Image-text matching compares two representations tacitly assumed to describe the same content at comparable granularity. They usually do not: a caption names a handful of concepts while its image affo"
       }
     },
     {
-      "id": "http://arxiv.org/abs/2612.02426v1",
+      "id": "http://arxiv.org/abs/2612.04322v1",
       "source": "arXiv cs.AI",
       "domain": "学术前沿",
-      "title": "Understanding how Island Connectivity Effects Lineage in Evolutionary Quantum Circuit Search",
-      "link": "http://arxiv.org/abs/2612.02426v1",
+      "title": "What the Judge Sees Decides What It Measures: Checking Training Labels with LLM Judges on Verifiable Financial QA",
+      "link": "http://arxiv.org/abs/2612.04322v1",
       "extra": {
-        "pub": "2026-12-01T18:56:51Z",
-        "abs": "Island models distribute evolutionary search across subpopulations, and the connections between islands can affect diversity and convergence. How these connections shape the search for quantum circuit"
+        "pub": "2026-12-02T18:47:52Z",
+        "abs": "LLM judges and model agreement are increasingly used as inexpensive substitutes for answer keys, yet it is often unclear what these signals actually measure. We study this question using 19,269 financ"
       }
     },
     {
-      "id": "http://arxiv.org/abs/2612.02425v1",
+      "id": "http://arxiv.org/abs/2612.04312v1",
       "source": "arXiv cs.AI",
       "domain": "学术前沿",
-      "title": "Characterizing Latent Reasoning Dynamics in LLMs",
-      "link": "http://arxiv.org/abs/2612.02425v1",
+      "title": "Counterfeit Agency and Counterfeit Assessment of Authorship on Both Sides of the Artifact in Frontline Encounters of the AI Kind",
+      "link": "http://arxiv.org/abs/2612.04312v1",
       "extra": {
-        "pub": "2026-12-01T18:56:32Z",
-        "abs": "Reasoning in LLMs is typically explained through two distinct mechanisms: the autoregressive generation of discrete tokens, and the looped refinement of a continuous latent state. Both improve perform"
+        "pub": "2026-12-02T18:41:52Z",
+        "abs": "Generative artificial intelligence (AI) pairs superhuman fluency with inscrutable failures of common sense and context. Building on the Quasi-Creature and the Uncanny Valley of Agency, we extend Robin"
       }
     },
     {
-      "id": "50f8835a9fda6617dc90a172",
+      "id": "c88b09fd3d33ae6a766798f2",
       "source": "TechCrunch",
       "domain": "科技·海外",
-      "title": "Flock to lay off 28% of its staff",
-      "link": "https://techcrunch.com/2026/12/02/flock-to-lay-off-28-percent-of-its-staff/",
+      "title": "Trump backs congressional investigation into Nvidia CEO Jensen Huang",
+      "link": "https://techcrunch.com/2026/12/03/trump-backs-congressional-investigation-into-nvidia-ceo-jensen-huang/",
       "extra": {
-        "desc": "The public safety company, which already underwent a staff reduction in October, is cutting another large portion of its workforce.",
-        "pub": "Wed, 02 Dec 2026 19:39:10 +0000"
+        "desc": "President Trump signaled that he supported a \"strong, tough, and concise\" probe into Nvidia, whose embattled CEO, Jensen Huang, has been a key Trump ally throughout his administration.",
+        "pub": "Thu, 03 Dec 2026 22:46:02 +0000"
       }
     },
     {
-      "id": "4ea3c6a5031e353d290666c2",
+      "id": "fd2a93a2b1f1d9659e3b9aaa",
       "source": "TechCrunch",
       "domain": "科技·海外",
-      "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
-      "link": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+      "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+      "link": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
       "extra": {
-        "desc": "The cyberattack targeting Perplexity was carried out using an open-source harness called Cairn, similar to the widely used Artex hacking tool.",
-        "pub": "Wed, 02 Dec 2026 19:29:16 +0000"
+        "desc": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
+        "pub": "Thu, 03 Dec 2026 22:22:38 +0000"
       }
     },
     {
-      "id": "10fbd45cc6b496b9047484bf",
+      "id": "93347167fd918bf88949ee4b",
       "source": "TechCrunch",
       "domain": "科技·海外",
-      "title": "Mastodon redesigns its app, putting custom feeds in the spotlight",
-      "link": "https://techcrunch.com/2026/12/02/mastodon-redesigns-its-app-putting-custom-feeds-in-the-spotlight/",
+      "title": "US banks are sharing Social Security numbers with advertising giants Reddit and X",
+      "link": "https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/",
       "extra": {
-        "desc": "With its latest update and redesign, the decentralized social network is making it easier for users to curate what they see and take control of their social media experience.",
-        "pub": "Wed, 02 Dec 2026 19:10:51 +0000"
+        "desc": "One bank removed the offending data-collecting code after researchers found that it shared the Social Security number and personal information of bank account applicants with tech and advertising comp",
+        "pub": "Thu, 03 Dec 2026 22:10:01 +0000"
       }
     },
     {
-      "id": "6626d87c7aa08ec1c8e94ca5",
+      "id": "a97acbf8106e3886d6f82eb9",
       "source": "TechCrunch",
       "domain": "科技·海外",
-      "title": "Hacking group claims data breach at therapy platform LifeStance by mass-emailing patients",
-      "link": "https://techcrunch.com/2026/12/02/hacking-group-claims-data-breach-at-therapy-platform-lifestance-by-mass-emailing-patients/",
+      "title": "Tesla and SpaceX aren’t merging yet. ‘We cannot guarantee that we will.’",
+      "link": "https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/",
       "extra": {
-        "desc": "An extortion gang claimed to have over 2 million patient records relating to patients who rely on the provider's platform.",
-        "pub": "Wed, 02 Dec 2026 19:08:06 +0000"
+        "desc": "Tesla and SpaceX aren't close to reaching a deal to merge, Tesla board chair Robin Denholm said.",
+        "pub": "Thu, 03 Dec 2026 21:58:21 +0000"
       }
     },
     {
-      "id": "3546a9224b1d5b1dc3426632",
+      "id": "1cc13e6d75f8cfb87afdf547",
       "source": "TechCrunch",
       "domain": "科技·海外",
-      "title": "Twitch CEO Dan Clancy is stepping down after nearly four years at the helm",
-      "link": "https://techcrunch.com/2026/12/02/twitch-ceo-dan-clancy-is-stepping-down-after-nearly-four-years-at-the-helm/",
+      "title": "Cognition reaches $78B valuation just 3 months after hitting $48B",
+      "link": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/",
       "extra": {
-        "desc": "Clancy joined the platform in 2019 and became CEO in 2023, succeeding Twitch co-founder Emmett Shear.",
-        "pub": "Wed, 02 Dec 2026 18:35:45 +0000"
+        "desc": "Every few months in 2026, Cognition has raised a mega round at a giant leap in valuation. The company says its annualized revenue run rate is now pacing at $1.4 billion.",
+        "pub": "Thu, 03 Dec 2026 21:43:28 +0000"
       }
     },
     {
-      "id": "2ffaebb70ccb17fc0c1c2857",
+      "id": "79524346f56c0dc8cfce9e20",
       "source": "TechCrunch",
       "domain": "科技·海外",
-      "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
-      "link": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
+      "title": "The most important indicator in AI hasn’t turned red yet",
+      "link": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
       "extra": {
-        "desc": "\"At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context.\"",
-        "pub": "Wed, 02 Dec 2026 17:02:00 +0000"
+        "desc": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
+        "pub": "Thu, 03 Dec 2026 19:59:55 +0000"
       }
     },
     {
-      "id": "530cd481fecade551b3b7264",
+      "id": "098ebf40878dad355e245ec3",
       "source": "TechCrunch",
       "domain": "科技·海外",
-      "title": "Android’s new voice broadcasting feature could make noisy places more accessible",
-      "link": "https://techcrunch.com/2026/12/02/androids-new-voice-broadcasting-feature-could-make-noisy-places-more-accessible/",
+      "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+      "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
       "extra": {
-        "desc": "Google's expanded support for Auracast could help Android users tune into airport or train station announcements, easily listen to muted TVs, and more.",
-        "pub": "Wed, 02 Dec 2026 17:00:02 +0000"
+        "desc": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.",
+        "pub": "Thu, 03 Dec 2026 19:52:11 +0000"
       }
     },
     {
-      "id": "d089113a47f6805189275f95",
+      "id": "b69797ece6e1584af8737a10",
       "source": "TechCrunch",
       "domain": "科技·海外",
-      "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
-      "link": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
+      "title": "YouTube TV’s base plan price is increasing by $7",
+      "link": "https://techcrunch.com/2026/12/03/youtube-tvs-base-plan-price-is-increasing-by-7/",
       "extra": {
-        "desc": "In his 12-hour closed-door testimony, Huang admitted to chip diversion to China. He also testified that JD Vance had pressured Nvidia's board to reinstate him.",
-        "pub": "Wed, 02 Dec 2026 16:55:23 +0000"
+        "desc": "The Google-owned company last raised YouTube TV’s monthly price two years ago, when the cost went from $72.99 to $82.99.",
+        "pub": "Thu, 03 Dec 2026 19:10:41 +0000"
       }
     },
     {
-      "id": "004c3dba7f3e134d54fcab4d",
+      "id": "5a01536fa7bcc3960c9cc83f",
       "source": "TechCrunch",
       "domain": "科技·海外",
-      "title": "Instagram cracks down on undisclosed realistic AI-generated content",
-      "link": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+      "title": "Tesla is revamping service centers for the Cybercab, and existing customers might feel the pain",
+      "link": "https://techcrunch.com/2026/12/03/tesla-is-revamping-service-centers-for-the-cybercab-and-existing-customers-might-feel-the-pain/",
       "extra": {
-        "desc": "AI-generated content that could be mistaken for an authentic photo needs to have an AI disclosure, the company says.",
-        "pub": "Wed, 02 Dec 2026 16:00:00 +0000"
+        "desc": "Tesla is betting that the Cybercab will drive future growth, but that might come at the expense of existing customers.",
+        "pub": "Thu, 03 Dec 2026 19:02:41 +0000"
       }
     },
     {
-      "id": "a654ac6d20c1ffd4e167a4fa",
+      "id": "ee34336361080aba3c7b69cf",
       "source": "TechCrunch",
       "domain": "科技·海外",
-      "title": "Uber rival Bolt to acquire Bird and Spin assets in North American expansion",
-      "link": "https://techcrunch.com/2026/12/02/uber-rival-bolt-to-acquire-bird-and-spin-assets-in-north-america-expansion/",
+      "title": "Google’s newest app is a collaborative game builder, Pillowfort",
+      "link": "https://techcrunch.com/2026/12/03/googles-newest-app-is-a-collaborative-game-builder-pillowfort/",
       "extra": {
-        "desc": "Bolt, the Estonian transportation company,  is taking over some of Bird's permits in several U.S. cities, while numerous others are shutting down.",
-        "pub": "Wed, 02 Dec 2026 14:50:26 +0000"
+        "desc": "Pillowfort will be available to users aged 18 and above at launch.",
+        "pub": "Thu, 03 Dec 2026 18:00:00 +0000"
       }
     },
     {
-      "id": "41336884a0626eb5ee7212ab",
+      "id": "316c118c1517b3e656e9ae41",
       "source": "TechCrunch",
       "domain": "科技·海外",
-      "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
-      "link": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+      "title": "Sorry, folks, you might not be your Spotify Wrapped Audio Twin’s twin",
+      "link": "https://techcrunch.com/2026/12/03/sorry-folks-you-might-not-be-your-spotify-wrapped-audio-twins-twin/",
       "extra": {
-        "desc": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots",
-        "pub": "Wed, 02 Dec 2026 14:35:00 +0000"
+        "desc": "This might come as a heartbreak to anyone who thought their long-lost musical soulmate was out there looking for them, too. Turns out, they might be looking for someone else.",
+        "pub": "Thu, 03 Dec 2026 17:40:44 +0000"
       }
     },
     {
-      "id": "4336cf335c797073a9c4f089",
+      "id": "6bde033eb8854d281e75fac6",
       "source": "TechCrunch",
       "domain": "科技·海外",
-      "title": "AWS is making Anthropic Claude available on-premises for the first time",
-      "link": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+      "title": "‘The board did not ask me to leave,’ Jensen Huang says",
+      "link": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
       "extra": {
-        "desc": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customer's data centers for the first time.",
-        "pub": "Wed, 02 Dec 2026 14:00:00 +0000"
+        "desc": "Nvidia CEO Jensen Huang testified that he resigned from Nvidia because he broke the company's code of conduct when he had an affair with a senior employee.",
+        "pub": "Thu, 03 Dec 2026 17:36:34 +0000"
       }
     },
     {
-      "id": "1c3eb18120e846d9ee49e6ba",
+      "id": "e1d890896c13b17b4aa92265",
       "source": "TechCrunch",
       "domain": "科技·海外",
-      "title": "Ambani’s Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture",
-      "link": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
+      "title": "Backbone expands into PC gaming and debuts its new PlayStation-style controller",
+      "link": "https://techcrunch.com/2026/12/03/backbone-expands-into-pc-gaming-and-debuts-its-new-playstation-style-controller/",
       "extra": {
-        "desc": "The venture will use Reliance's businesses to develop and test AI products and tap Accenture's global customer base to sell them.",
-        "pub": "Wed, 02 Dec 2026 13:01:50 +0000"
+        "desc": "The company adds PC gaming and a $99.99 Backbone Neo, designed with Sony, to bring familiar PlayStation controls to its device.",
+        "pub": "Thu, 03 Dec 2026 17:25:40 +0000"
       }
     },
     {
-      "id": "04cf1fe1141d66831cc979f9",
+      "id": "f8c5c653baee85622f113561",
       "source": "TechCrunch",
       "domain": "科技·海外",
-      "title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
-      "link": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
+      "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
+      "link": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
       "extra": {
-        "desc": "Ora, valued at $435M just six months after its founding, is working with Google, Anthropic and OpenAI on AI agent research.",
-        "pub": "Wed, 02 Dec 2026 13:00:00 +0000"
+        "desc": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nv",
+        "pub": "Thu, 03 Dec 2026 16:40:08 +0000"
       }
     },
     {
-      "id": "d968d621f25696d5ec57bbf1",
+      "id": "16a7daf46afdbc2df5d50faa",
       "source": "TechCrunch",
       "domain": "科技·海外",
-      "title": "Spotify Wrapped 2026 introduces Audio Twins, artist trading cards, and a Time Machine",
-      "link": "https://techcrunch.com/2026/12/02/spotify-wrapped-2026-introduces-audio-twins-artist-trading-cards-and-a-time-machine/",
+      "title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
+      "link": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
       "extra": {
-        "desc": "This year's Wrapped adds artist trading cards, musical matchmaking, a look back at your listening history, and more ways to compare tastes.",
-        "pub": "Wed, 02 Dec 2026 13:00:00 +0000"
+        "desc": "Aikido's revenue has grown 400% in 10 months to about $100 million.",
+        "pub": "Thu, 03 Dec 2026 16:27:49 +0000"
       }
     },
     {
-      "id": "0087baa370bc0429538b90f1",
+      "id": "371432f01a4cbc5ddcf9ffda",
       "source": "BBC News",
       "domain": "国际·英文",
-      "title": "Decision on Rosebank oil field likely to be pushed into next year",
-      "link": "https://www.bbc.co.uk/news/articles/ck7823xn27q9o?at_medium=RSS&at_campaign=rss",
+      "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+      "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
       "extra": {
-        "desc": "The debate over whether to approve the oil field is proving to be highly divisive among Labour MPs.",
-        "pub": "Wed, 02 Dec 2026 17:11:36 GMT"
+        "desc": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling,  his affair with an alleged Chinese spy and national security concerns.",
+        "pub": "Thu, 03 Dec 2026 23:02:31 GMT"
       }
     },
     {
-      "id": "bdc518099972806c263dbc2b",
+      "id": "0af4639f90f5794d04b4f864",
       "source": "BBC News",
       "domain": "国际·英文",
-      "title": "Rubio warns Ukraine war risks spreading into other countries",
-      "link": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
+      "title": "Watch: Key moments from Jensen Huang’s first public US Senate hearing",
+      "link": "https://www.bbc.co.uk/news/videos/c699ek1l3ge3o?at_medium=RSS&at_campaign=rss",
       "extra": {
-        "desc": "The US Secretary of State was speaking at a Nato summit in Brussels, as concern mounts among allies that hostile actions could be spreading on Nato territory.",
-        "pub": "Wed, 02 Dec 2026 17:43:20 GMT"
+        "desc": "The Nvidia CEO was pressed over reports of the company's chips being diverted to China and what he know about Alice Huang, the suspected Chinese spy.",
+        "pub": "Thu, 03 Dec 2026 17:17:29 GMT"
       }
     },
     {
-      "id": "b2fc9cdc7f0efaad0b85cc2c",
+      "id": "d039d637ee4bc5df62efa0b3",
       "source": "BBC News",
       "domain": "国际·英文",
-      "title": "Open second bank account in case of cyber shutdown, AI minister advises",
-      "link": "https://www.bbc.co.uk/news/articles/c9j3k88vmek7o?at_medium=RSS&at_campaign=rss",
+      "title": "Russell Brand lodges appeal after rape and sexual assault convictions",
+      "link": "https://www.bbc.co.uk/news/articles/c63egd49k3x5o?at_medium=RSS&at_campaign=rss",
       "extra": {
-        "desc": "The AI minister tells the BBC people should consider having two bank accounts as a precaution.",
-        "pub": "Wed, 02 Dec 2026 14:48:03 GMT"
+        "desc": "The disgraced comedian was convicted in November and is currently serving his sentence at HMP Littlehey.",
+        "pub": "Thu, 03 Dec 2026 22:10:56 GMT"
       }
     },
     {
-      "id": "2901516b7e0b6345d7cc0dad",
+      "id": "79a2527a7ca50d6d206db033",
       "source": "BBC News",
       "domain": "国际·英文",
-      "title": "Victims' groups and PM welcome Channel 4 dropping Huw Edwards documentary after backlash",
-      "link": "https://www.bbc.co.uk/news/articles/cqx2w3nr3jppo?at_medium=RSS&at_campaign=rss",
+      "title": "Why are tech firms worried about our online security?",
+      "link": "https://www.bbc.co.uk/news/videos/c9rkgrxn0623o?at_medium=RSS&at_campaign=rss",
       "extra": {
-        "desc": "Andy Burnham believes Channel 4 made the \"right decision\" to pull its documentary about the ex-BBC newsreader.",
-        "pub": "Wed, 02 Dec 2026 13:41:56 GMT"
+        "desc": "OpenAI, Anthropic, Microsoft and Google are among eight major tech firms calling for stronger encryption standards.",
+        "pub": "Thu, 03 Dec 2026 15:30:34 GMT"
       }
     },
     {
-      "id": "482e0a53dd6a01e154a8903b",
+      "id": "7ce545eee97758cd05888e0c",
       "source": "BBC News",
       "domain": "国际·英文",
-      "title": "Watch: Questions remain after Channel 4 'pause' Huw Edwards documentary",
-      "link": "https://www.bbc.co.uk/news/videos/cq23jez05yx3o?at_medium=RSS&at_campaign=rss",
+      "title": "David Jason says online allegations of being sexual predator are 'nasty and false'",
+      "link": "https://www.bbc.co.uk/news/articles/c6x28yxye5eno?at_medium=RSS&at_campaign=rss",
       "extra": {
-        "desc": "The broadcaster dropped its programme two hours before it was due to be broadcast after \"unprecedented levels of concern\" from victims' groups.",
-        "pub": "Wed, 02 Dec 2026 12:06:32 GMT"
+        "desc": "The Only Fools and Horses star says he wants to \"put the record straight\" about online rumours, which are \"all lies\".",
+        "pub": "Thu, 03 Dec 2026 18:44:02 GMT"
       }
     },
     {
-      "id": "e69c268a012cbb94999d7271",
+      "id": "9a6b1bce4fa09e383d863c13",
       "source": "BBC News",
       "domain": "国际·英文",
-      "title": "Badenoch brands school plans 'evil' in angry clash with PM",
-      "link": "https://www.bbc.co.uk/news/articles/ckq6e0qpd28qo?at_medium=RSS&at_campaign=rss",
+      "title": "'Landlord tax' to be introduced in Scotland, SNP announces in budget",
+      "link": "https://www.bbc.co.uk/news/articles/c6qx5y8lgjn1o?at_medium=RSS&at_campaign=rss",
       "extra": {
-        "desc": "The prime minister hit back at PMQs, accusing the Tories of turning schools into \"exam factories\".",
-        "pub": "Wed, 02 Dec 2026 17:21:15 GMT"
+        "desc": "Finance Secretary Jenny Gilruth has announced the government's tax and spending plans for 2027-28.",
+        "pub": "Thu, 03 Dec 2026 17:44:42 GMT"
       }
     },
     {
-      "id": "b8b396ac5bda260cedc7dc28",
+      "id": "1bf74998146b608351ac539d",
       "source": "BBC News",
       "domain": "国际·英文",
-      "title": "How Sir Michael Caine had the last laugh with his film flops",
-      "link": "https://www.bbc.co.uk/news/articles/c90k6deryjrpo?at_medium=RSS&at_campaign=rss",
+      "title": "King Charles and Idris Elba to appear as double act for charity film",
+      "link": "https://www.bbc.co.uk/news/articles/cmx20wg75gw0o?at_medium=RSS&at_campaign=rss",
       "extra": {
-        "desc": "\"You get paid the same for a bad film as you do for a good one,\" said the actor, who joked about his film flops.",
-        "pub": "Wed, 02 Dec 2026 17:59:37 GMT"
+        "desc": "The monarch and the movie star mark the 50th anniversary of the King's Trust by discussing how it has helped young people.",
+        "pub": "Thu, 03 Dec 2026 21:36:06 GMT"
       }
     },
     {
-      "id": "a615650007a75c88d8102cd8",
+      "id": "bdf6a4158c4cc328072892eb",
       "source": "BBC News",
       "domain": "国际·英文",
-      "title": "Two arrested in UK on suspicion of assisting Iran",
-      "link": "https://www.bbc.co.uk/news/articles/c3x29pkel15do?at_medium=RSS&at_campaign=rss",
+      "title": "How is El Niño impacting global weather?",
+      "link": "https://www.bbc.co.uk/news/videos/crz6qygx4n65o?at_medium=RSS&at_campaign=rss",
       "extra": {
-        "desc": "The Met Police says the two people were arrested in Hertfordshire on Tuesday.",
-        "pub": "Wed, 02 Dec 2026 17:41:40 GMT"
+        "desc": "The climate phenomenon will bring more floods and extreme heat, according to the UN's weather and climate body.",
+        "pub": "Thu, 03 Dec 2026 18:02:08 GMT"
       }
     },
     {
-      "id": "4592a9dc889553680f9d5ada",
+      "id": "4a89acad9870f8d2b4a8d2c5",
       "source": "BBC News",
       "domain": "国际·英文",
-      "title": "Hit songwriter Kamille to represent UK at Eurovision 2027",
-      "link": "https://www.bbc.co.uk/news/articles/crgqxzjyvlq7o?at_medium=RSS&at_campaign=rss",
+      "title": "Weather presenter Tomasz Schafernaker to leave BBC after 25 years",
+      "link": "https://www.bbc.co.uk/news/articles/cj752xd45702o?at_medium=RSS&at_campaign=rss",
       "extra": {
-        "desc": "The musician has previously written number one hits for Little Mix, Clean Bandit, and Jess Glynne.",
-        "pub": "Wed, 02 Dec 2026 17:23:59 GMT"
+        "desc": "\"My chapter at BBC Weather will soon draw to a close,\" the long-serving presenter posted on Instagram.",
+        "pub": "Thu, 03 Dec 2026 16:14:27 GMT"
       }
     },
     {
-      "id": "c107cc40222e758c62c91882",
+      "id": "f04c57c6e074a918626ea49b",
       "source": "BBC News",
       "domain": "国际·英文",
-      "title": "Teenagers paid for spreading misinformation about the pill online, BBC finds",
-      "link": "https://www.bbc.co.uk/news/articles/cmd61xv101yvo?at_medium=RSS&at_campaign=rss",
+      "title": "China proposes new rules to stop people falling in love with robots",
+      "link": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss",
       "extra": {
-        "desc": "Doctors fear a wave of misleading messaging on social media is contributing to rising teenage pregnancies.",
-        "pub": "Wed, 02 Dec 2026 06:03:28 GMT"
+        "desc": "The proposed rules aim to stop people falling in love with robots and curb \"excessive emotional companionship\".",
+        "pub": "Thu, 03 Dec 2026 18:53:03 GMT"
       }
     },
     {
-      "id": "5db98615e8a0764791dbc1b2",
+      "id": "566dd365170b07e7f37f21db",
       "source": "BBC News",
       "domain": "国际·英文",
-      "title": "German embassy in Kyiv damaged as eight killed in Russian drone attacks, Ukraine says",
-      "link": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss",
+      "title": "Licence fee decision will be made with cost of living in mind, PM says",
+      "link": "https://www.bbc.co.uk/news/articles/c61wrz3njvlgo?at_medium=RSS&at_campaign=rss",
       "extra": {
-        "desc": "Six others have been killed in a Russian air strike on the main bus terminal in Ukraine's second largest city, Kharkiv, local officials say.",
-        "pub": "Wed, 02 Dec 2026 19:01:39 GMT"
+        "desc": "Andy Burnham's comments come after speculation that streaming subscribers may be made to pay a levy to fund the BBC.",
+        "pub": "Thu, 03 Dec 2026 21:29:18 GMT"
       }
     },
     {
-      "id": "f44cd69c7a85560cdd632f9a",
+      "id": "a7287bd6cca70b3faf5dfa72",
       "source": "BBC News",
       "domain": "国际·英文",
-      "title": "Sir Michael Caine 'blew the doors off life', Royal Family says in tribute message",
-      "link": "https://www.bbc.co.uk/news/articles/cr89487pl9xyo?at_medium=RSS&at_campaign=rss",
+      "title": "Co-op Live substance likely to have been CS spray, police say",
+      "link": "https://www.bbc.co.uk/news/articles/cmgred51znx2o?at_medium=RSS&at_campaign=rss",
       "extra": {
-        "desc": "The star of films including The Italian Job, Get Carter and The Dark Knight has died at the age of 93.",
-        "pub": "Wed, 02 Dec 2026 16:49:54 GMT"
+        "desc": "Fans described a \"horrible smell\" after the substance was released and people \"screaming\".",
+        "pub": "Thu, 03 Dec 2026 17:47:21 GMT"
       }
     },
     {
-      "id": "287b521de827afef0f5ba3f2",
+      "id": "3fd1f5dcd9520ea6aea3d062",
       "source": "BBC News",
       "domain": "国际·英文",
-      "title": "A screen legend in pictures",
-      "link": "https://www.bbc.co.uk/news/articles/c6p2elxqp2xo?at_medium=RSS&at_campaign=rss",
+      "title": "Pride and Prejudice director says new series is a 'huge responsibility'",
+      "link": "https://www.bbc.co.uk/news/articles/cv8e05d414l9o?at_medium=RSS&at_campaign=rss",
       "extra": {
-        "desc": "A look back at the life of the veteran award-winning British star who has died at the age of 93.",
-        "pub": "Tue, 01 Dec 2026 18:04:14 GMT"
+        "desc": "Euros Lyn directed Neflix's Pride and Prejudice series, which stars Jack Lowden and Emma Corrin.",
+        "pub": "Thu, 03 Dec 2026 19:01:39 GMT"
       }
     },
     {
-      "id": "fab0af8d0f65ac7aac67af26",
+      "id": "bab605e052357e8235e962e5",
       "source": "BBC News",
       "domain": "国际·英文",
-      "title": "Extraordinary life of a British cinema icon",
-      "link": "https://www.bbc.co.uk/news/articles/cqqnkze7xzwo?at_medium=RSS&at_campaign=rss",
+      "title": "Why David Jason has addressed online rumours",
+      "link": "https://www.bbc.co.uk/news/videos/cj5y15xv3n7go?at_medium=RSS&at_campaign=rss",
       "extra": {
-        "desc": "Oscar-winning elder statesman of British cinema who made more than 100 films.",
-        "pub": "Tue, 01 Dec 2026 18:32:36 GMT"
+        "desc": "The Only Fools and Horses star, 86, addresses rumours and denies being the celebrity to have obtained an injunction.",
+        "pub": "Thu, 03 Dec 2026 18:13:58 GMT"
       }
     },
     {
-      "id": "c72956ba27f507aa6f58cd5d",
+      "id": "478a6313de49e8e9ab5cc94f",
       "source": "BBC News",
       "domain": "国际·英文",
-      "title": "Spotify Wrapped: What this year's streaming stats tell us about the state of music",
-      "link": "https://www.bbc.co.uk/news/articles/c6jrej28x8xro?at_medium=RSS&at_campaign=rss",
+      "title": "Flu in five charts: How bad could it get this winter?",
+      "link": "https://www.bbc.co.uk/news/articles/cwyvd5epv77vo?at_medium=RSS&at_campaign=rss",
       "extra": {
-        "desc": "Taylor Swift and Bad Bunny are among the year's top artists, but the stats throw up some surprises.",
-        "pub": "Wed, 02 Dec 2026 12:59:18 GMT"
+        "desc": "Flu is hitting earlier and harder this year, with hospital cases in England already double last year's level. How bad might it get?",
+        "pub": "Thu, 03 Dec 2026 17:04:54 GMT"
       }
     },
     {
-      "id": "38796d679c27519a80d7adb8",
+      "id": "4175e1362dbfa23907276568",
       "source": "CNBC Markets",
       "domain": "财经·海外",
-      "title": "Huang jokes about his ouster on stage from GTC DC: ‘I missed Nvidia for like two weeks’",
-      "link": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-gtc.html",
+      "title": "‘You sold out your country’: Six takeaways from the Nvidia CEO’s Senate hearing",
+      "link": "https://www.cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html",
       "extra": {
-        "desc": "Huang had been absent from the conference's first day as he testified on Capitol Hill.",
-        "pub": "Wed, 02 Dec 2026 19:06:14 GMT"
+        "desc": "Huang received harsh treatment from senators of both parties, even as Trump chimed in from Truth Social to praise the Nvidia CEO and push back on Democrats.",
+        "pub": "Thu, 03 Dec 2026 22:08:09 GMT"
       }
     },
     {
-      "id": "c37190c67f787ff99600bf68",
+      "id": "c8b2c7047efa018971365085",
       "source": "CNBC Markets",
       "domain": "财经·海外",
-      "title": "Warren, Wyden question whether Nvidia changed accounting practices to hide suspect chip sales",
-      "link": "https://www.cnbc.com/2026/12/02/warren-wyden-nvidia-accounting-china-chip-smuggling.html",
+      "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
+      "link": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html",
       "extra": {
-        "desc": "Sens. Elizabeth Warren and Ron Wyden are questioning whether Nvidia changed its accounting practices to conceal chip sales tied to suspected smuggling to China.",
-        "pub": "Wed, 02 Dec 2026 18:57:56 GMT"
+        "desc": "Trump said the pair discussed the economy and the labor market.",
+        "pub": "Thu, 03 Dec 2026 22:50:01 GMT"
       }
     },
     {
-      "id": "88f2c22fad5ba4b4137f9866",
+      "id": "63b44a0b6166328f6c794997",
       "source": "CNBC Markets",
       "domain": "财经·海外",
-      "title": "Anthropic gives the encryption industry a scare. What investors need to know",
-      "link": "https://www.cnbc.com/2026/12/02/anthropic-cryptography-post-quantum-security.html",
+      "title": "AI is fueling a cyberattack explosion. The cryptography finding is a 'major earthquake'",
+      "link": "https://www.cnbc.com/2026/12/03/ai-cybersecurity-post-quantum-encryption.html",
       "extra": {
-        "desc": "A leak from Anthropic is posing theoretical threats to next-gen cryptographic standards",
-        "pub": "Wed, 02 Dec 2026 19:35:11 GMT"
+        "desc": "Cybersecurity teams are facing rising AI-assisted attacks as Anthropic’s research has added urgency to post-quantum migration",
+        "pub": "Thu, 03 Dec 2026 20:49:14 GMT"
       }
     },
     {
-      "id": "cf43351da431d6797f1f4d74",
+      "id": "95d7f875e4e70d86fa355232",
       "source": "CNBC Markets",
       "domain": "财经·海外",
-      "title": "Lutnick will sit for ‘transcribed interview’ about Nvidia before Senate banking on Dec. 17",
-      "link": "https://www.cnbc.com/2026/12/02/howard-lutnick-nvidia-china-senate-banking.html",
+      "title": "Tesla Chair Robyn Denholm says company hasn't reached merger agreement with SpaceX",
+      "link": "https://www.cnbc.com/2026/12/03/tesla-sa.html",
       "extra": {
-        "desc": "Commerce Secretary Howard Lutnick will sit for a sworn Senate interview Dec. 17 on Nvidia chip exports and potential diversion to China.",
-        "pub": "Wed, 02 Dec 2026 18:29:44 GMT"
+        "desc": "At Tesla's annual shareholders meeting, Chair Robyn Denholm said the automaker hasn't come to terms with SpaceX on a deal.",
+        "pub": "Thu, 03 Dec 2026 21:37:14 GMT"
       }
     },
     {
-      "id": "24ae722005c8ec352263cace",
+      "id": "62ec6c68992a8522a7819103",
       "source": "CNBC Markets",
       "domain": "财经·海外",
-      "title": "Trump administration signals it will stop blocking renewable energy after Congress passes permitting reform",
-      "link": "https://www.cnbc.com/2026/12/02/trump-baaja-renewable-wind-solar-permit.html",
+      "title": "Anthropic rises 8%, closing above $111.50 debut price",
+      "link": "https://www.cnbc.com/2026/12/03/anthropic-rises-8percent-closing-above-111point50-debut-price-.html",
       "extra": {
-        "desc": "Trump has sought to block renewable energy, particularly wind power, while expanding oil and gas production since taking office.",
-        "pub": "Wed, 02 Dec 2026 19:20:34 GMT"
+        "desc": "The company completed the biggest IPO on record in November, but trading has been off to a volatile start.",
+        "pub": "Thu, 03 Dec 2026 21:40:08 GMT"
       }
     },
     {
-      "id": "82e913e4a1d3fba708eac7a8",
+      "id": "b93616c860a1619cc98ed8e8",
       "source": "CNBC Markets",
       "domain": "财经·海外",
-      "title": "Nvidia counsel Teter sits for Capitol Hill grilling as lawmakers probe Huang spy scandal",
-      "link": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-tim-teter-congress.html",
+      "title": "The big November jobs report will be released Friday. Here's what to expect",
+      "link": "https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html",
       "extra": {
-        "desc": "Congress continues its investigation into Nvidia and CEO Jensen Huang, as the company's general counsel Tim Teter answers questions from House members.",
-        "pub": "Wed, 02 Dec 2026 18:25:52 GMT"
+        "desc": "Nonfarm payrolls likely expanded by 86,000 during the month, following the October surge of 165,000.",
+        "pub": "Thu, 03 Dec 2026 21:28:10 GMT"
       }
     },
     {
-      "id": "4a69e46d639c854898ecc712",
+      "id": "bc06c8a7a5468962c9f9be29",
       "source": "CNBC Markets",
       "domain": "财经·海外",
-      "title": "The 'VIX' just did something it hasn't done in 40 years",
-      "link": "https://www.cnbc.com/2026/12/02/the-vix-just-did-something-it-hasnt-done-in-40-years.html",
+      "title": "Tesla and SpaceX aiming to announce merger by Christmas, sources tell CNBC",
+      "link": "https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html",
       "extra": {
-        "desc": "The VIX just has an historic decline. Here's what the market has done under previous collapses",
-        "pub": "Wed, 02 Dec 2026 19:11:13 GMT"
+        "desc": "Tesla and SpaceX are in \"heated negotiations\" and aiming to agree to a merger by Christmas, sources told CNBC's David Faber.",
+        "pub": "Thu, 03 Dec 2026 19:55:57 GMT"
       }
     },
     {
-      "id": "ba1bf4f56341a434923e4ca6",
+      "id": "a28c7999ab8fe692b99649c7",
       "source": "CNBC Markets",
       "domain": "财经·海外",
-      "title": "LeBron James and other sports superstars remember the lessons Warren Buffett taught them",
-      "link": "https://www.cnbc.com/2026/12/02/lebron-james-and-alex-rodriguez-remember-warren-buffetts-lessons.html",
+      "title": "YouTube to pay $415 million to air the Oscars in a multiyear deal",
+      "link": "https://www.cnbc.com/2026/12/03/youtube-oscars-rights-deal.html",
       "extra": {
-        "desc": "Sports superstars LeBron James, Alex Rodriguez and Billie Jean King pay tribute to Warren Buffett for advice he gave them about money, life beyond athletics.",
-        "pub": "Wed, 02 Dec 2026 19:38:59 GMT"
+        "desc": "YouTube will pay the Academy of Motion Picture Arts and Sciences a lower yearly average than what Disney currently pays for the awards show media rights.",
+        "pub": "Thu, 03 Dec 2026 23:08:47 GMT"
       }
     },
     {
-      "id": "e2e1fef1fc0c73876c4611c4",
+      "id": "74e3d1d4a48bb5419abe0182",
       "source": "CNBC Markets",
       "domain": "财经·海外",
-      "title": "Warren Buffett’s wisdom will long outlive him: ‘You’ll always get back more than you give away’",
-      "link": "https://www.cnbc.com/make-it/2026/12/02/warren-buffett-best-lessons-advice-wisdom.html",
+      "title": "Trump signs permit reform law to speed energy projects, streamline environmental reviews",
+      "link": "https://www.cnbc.com/2026/12/03/trump-energy-permitting-bill.html",
       "extra": {
-        "desc": "Berkshire Hathaway is in itself an extraordinary legacy to leave behind, but Buffett also shared business and life lessons, like invest in yourself.",
-        "pub": "Wed, 02 Dec 2026 15:44:05 GMT"
+        "desc": "The Bipartisan American Affordability and Jobs Act, or BAAJA, passed the Republican-controlled Congress with substantial support from Democratic lawmakers.",
+        "pub": "Thu, 03 Dec 2026 20:59:41 GMT"
       }
     },
     {
-      "id": "a0851f6884a514ed4510a679",
+      "id": "1199eeb83da33e7d93d558af",
       "source": "CNBC Markets",
       "domain": "财经·海外",
-      "title": "Senate unanimously passes expanded Epstein Transparency Act, sends it to Trump",
-      "link": "https://www.cnbc.com/2026/12/02/senate-epstein-files-bill-trump.html",
+      "title": "Robot startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan",
+      "link": "https://www.cnbc.com/2026/12/03/foundation-mike-leblanc-loan-dispute.html",
       "extra": {
-        "desc": "The Justice Department has withheld about 3 million pages of documents related to sex offender Jeffrey Epstein, citing various reasons.",
-        "pub": "Wed, 02 Dec 2026 18:15:59 GMT"
+        "desc": "Foundation CEO Sankaet Pathak fired co-founder Mike LeBlanc after LeBlanc pressed him to repay a $4.6 million loan the startup made to Pathak, sources told CNBC.",
+        "pub": "Thu, 03 Dec 2026 22:41:35 GMT"
       }
     },
     {
-      "id": "270e16344e5b0b96986d92cc",
+      "id": "d1c34d4dbd2128579cc35f91",
       "source": "CNBC Markets",
       "domain": "财经·海外",
-      "title": "Mike Khouw: This pandemic darling looks poised for a comeback.",
-      "link": "https://www.cnbc.com/2026/12/02/mike-khouw-this-pandemic-darling-looks-poised-for-a-comeback.html",
+      "title": "Buffett's best advice for most individual investors",
+      "link": "https://www.cnbc.com/2026/12/03/buffetts-best-advice-for-most-individual-investors.html",
       "extra": {
-        "desc": "Greater engagement and AI could power shares of PayPal, says Mike Khouw",
-        "pub": "Wed, 02 Dec 2026 18:05:59 GMT"
+        "desc": "Buffett's advice to stick with index funds and avoid high fees is often overlooked — at investors' peril.",
+        "pub": "Thu, 03 Dec 2026 13:46:23 GMT"
       }
     },
     {
-      "id": "20c0b747778ed7390b5958f1",
+      "id": "510c0719a072ffda788a6dfa",
       "source": "CNBC Markets",
       "domain": "财经·海外",
-      "title": "Macy's stock drops 15% as guidance underwhelms Wall Street",
-      "link": "https://www.cnbc.com/2026/12/02/macys-m-q3-2026-earnings.html",
+      "title": "What will happen to Warren Buffett’s $158 billion fortune?",
+      "link": "https://www.cnbc.com/2026/12/03/what-will-happen-to-warren-buffetts-158-billion-fortune.html",
       "extra": {
-        "desc": "Macy's reported its sixth consecutive quarter of comparable sales growth on Wednesday as the retailer continues to show signs of improvement.",
-        "pub": "Wed, 02 Dec 2026 17:39:37 GMT"
+        "desc": "Warren Buffett's estate plan sets up one of the largest philanthropic challenges in history: how to give away more than $158 billion on a short timeline.",
+        "pub": "Thu, 03 Dec 2026 12:59:57 GMT"
       }
     },
     {
-      "id": "fc5e96449ba1e7b0be4a64cd",
+      "id": "dfac01f0ae2852d695f4c6a1",
       "source": "CNBC Markets",
       "domain": "财经·海外",
-      "title": "Private companies added 76,000 jobs in November, close to expectations",
-      "link": "https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html",
+      "title": "Amazon buys 120 satellite launches with Bezos’ Blue Origin amid rocket capacity crunch",
+      "link": "https://www.cnbc.com/2026/12/03/amazon-blue-origin-new-glenn-launches.html",
       "extra": {
-        "desc": "The ADP report serves as a precursor for the nonfarm payrolls count that the Bureau of Labor Statistics will release Friday.",
-        "pub": "Wed, 02 Dec 2026 15:25:52 GMT"
+        "desc": "The company already secured 24 launches with Blue Origin, which is working to return its New Glenn rocket to flight after a massive explosion in May.",
+        "pub": "Thu, 03 Dec 2026 20:55:47 GMT"
       }
     },
     {
-      "id": "10c77e044042a26030d70f8a",
+      "id": "61a07e44eeb9fd214a707029",
       "source": "CNBC Markets",
       "domain": "财经·海外",
-      "title": "Here's why apartment rents heated up during the slowest month of the year",
-      "link": "https://www.cnbc.com/2026/12/02/apartment-rent-november-2026.html",
+      "title": "AI shopping agents surge in popularity, but Black Friday sales were largely a dud",
+      "link": "https://www.cnbc.com/2026/12/03/black-friday-ai-agent-sales.html",
       "extra": {
-        "desc": "November is traditionally the slowest month for apartment rentals, but rents are gaining, now positive annually for the second month in a row.",
-        "pub": "Wed, 02 Dec 2026 18:28:27 GMT"
+        "desc": "Data from Black Friday shows that AI agent purchases accounted for just \"a sliver\" of total sales.",
+        "pub": "Thu, 03 Dec 2026 20:11:59 GMT"
       }
     },
     {
-      "id": "3e9c5e5ad7b0259eb8c3fff2",
+      "id": "ce51c8bf40c33413d111cc9f",
       "source": "CNBC Markets",
       "domain": "财经·海外",
-      "title": "BlackRock unveils hybrid ETFs to expand access to private markets",
-      "link": "https://www.cnbc.com/2026/12/02/blackrock-exchange-traded-interval-fund.html",
+      "title": "Regulator wants to rein in prediction markets' incentive programs, marketing practices",
+      "link": "https://www.cnbc.com/2026/12/03/cftc-prediction-markets-incentives-marketing.html",
       "extra": {
-        "desc": "The firm is gearing up to launch three investing strategies on a new fund chassis, known as an exchange-traded interval fund.",
-        "pub": "Wed, 02 Dec 2026 15:07:06 GMT"
+        "desc": "It’s the latest move by the Commodity Futures Trading Commission to rein in prediction markets, even as it supports the industry’s growth.",
+        "pub": "Thu, 03 Dec 2026 19:08:31 GMT"
       }
     }
   ],
@@ -2216,8 +2216,8 @@
       "title": "obra / superpowers",
       "link": "https://github.com/obra/superpowers",
       "extra": {
-        "hot": "33.1万",
-        "hot_num": 331000.0
+        "hot": "33.2万",
+        "hot_num": 332000.0
       }
     },
     {
@@ -2441,10 +2441,10 @@
       "id": "fx-usd-cny",
       "source": "美元兑人民币",
       "domain": "市场",
-      "title": "USD/CNY = 6.6774",
+      "title": "USD/CNY = 6.6750",
       "link": "https://open.er-api.com/v6/latest/USD",
       "extra": {
-        "rate": 6.677358
+        "rate": 6.674984
       }
     },
     {
@@ -2456,39 +2456,6 @@
       "extra": {
         "desc": "Top stories, breaking news, live reporting, and follow news topics that match your interests",
         "pub": "Wed, 30 Apr 2025 14:04:28 GMT"
-      }
-    },
-    {
-      "id": "fae81b6ae7710b2f05e16d46",
-      "source": "少数派RSS",
-      "domain": "科技数码",
-      "title": "派评 | 近期值得关注的 App",
-      "link": "https://sspai.com/post/119811",
-      "extra": {
-        "desc": ">下载少数派客户端、关注少数派公众号，解锁全新阅读体验📰>实用、好用的正版软件，少数派为你呈现🚀查看全文",
-        "pub": "Mon, 30 Nov 2026 17:47:40 +0800"
-      }
-    },
-    {
-      "id": "18b62215b8f853a2af62709d",
-      "source": "TechCrunch",
-      "domain": "科技·海外",
-      "title": "The unfolding Jensen Huang scandal: a timeline",
-      "link": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
-      "extra": {
-        "desc": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
-        "pub": "Tue, 01 Dec 2026 23:45:58 +0000"
-      }
-    },
-    {
-      "id": "188380f0e3eb30ce228b2623",
-      "source": "The Guardian",
-      "domain": "国际·英文",
-      "title": "NAZA: how and where to watch the Guardian’s acclaimed Gaza documentary",
-      "link": "https://www.theguardian.com/global/2026/nov/12/naza-how-where-to-watch-gaza-film-documentary",
-      "extra": {
-        "desc": "Film features testimony from 24 Israeli officials involved in surveillance and remote killing of Palestinian civiliansGaza documentary NAZA to stream on the Guardian for free on 7 December• NAZA is in",
-        "pub": "Wed, 02 Dec 2026 10:00:58 GMT"
       }
     },
     {
@@ -2509,8 +2476,8 @@
       "title": "elementalsouls / Claude-BugHunter",
       "link": "https://github.com/elementalsouls/Claude-BugHunter",
       "extra": {
-        "hot": "3.3万",
-        "hot_num": 33000.0
+        "hot": "3.4万",
+        "hot_num": 34000.0
       }
     },
     {
@@ -2646,39 +2613,51 @@
       "title": "mvanhorn / last30days-skill",
       "link": "https://github.com/mvanhorn/last30days-skill",
       "extra": {
-        "hot": "7.9万",
-        "hot_num": 79000.0
+        "hot": "8.0万",
+        "hot_num": 80000.0
+      }
+    },
+    {
+      "id": "dd6c000de0999209529789cf",
+      "source": "GitHub Trending",
+      "domain": "技术趋势",
+      "title": "mvanhorn/last30days-skill",
+      "link": "https://github.com/mvanhorn/last30days-skill",
+      "extra": {}
+    },
+    {
+      "id": "54a67ac36304fc58b982c396",
+      "source": "BBC中文",
+      "domain": "国际",
+      "title": "「台灣乾爹」光環崩塌：黃仁勳事件如何震動產業、政治與社會？",
+      "link": "https://www.bbc.com/zhongwen/articles/cmn80j39wq06o/trad?at_medium=RSS&at_campaign=rss",
+      "extra": {
+        "desc": "黃仁勳光速跌落神壇的事件，讓台灣社會對他的崇拜、政治對他的政績綁定，以及產業對他個人的依賴重新校準。",
+        "pub": "Fri, 13 Nov 2026 09:51:11 GMT"
+      }
+    },
+    {
+      "id": "19f910215a7bd082b1ae198d",
+      "source": "GitHub热榜",
+      "domain": "技术趋势",
+      "title": "cursor / plugins",
+      "link": "https://github.com/cursor/plugins",
+      "extra": {
+        "hot": "2.1万",
+        "hot_num": 21000.0
       }
     }
   ],
   "alerts": [
     {
-      "id": "c8bb4f015045f092a6577327",
-      "source": "微博热搜榜",
-      "domain": "舆情热点",
-      "title": "谢娜全平台删除争议AI图",
-      "link": "https://s.weibo.com/weibo?q=%E8%B0%A2%E5%A8%9C%E5%85%A8%E5%B9%B3%E5%8F%B0%E5%88%A0%E9%99%A4%E4%BA%89%E8%AE%AEAI%E5%9B%BE",
-      "extra": {
-        "hot": "7万",
-        "hot_num": 70000.0
-      },
-      "why": {
-        "keywords": [
-          "ai"
-        ],
-        "hot": false,
-        "priority_domain": false
-      }
-    },
-    {
-      "id": "cb901dc91663dc9a4626fe95",
+      "id": "70f8a24f561ce14cf2cb9a32",
       "source": "知乎热榜",
       "domain": "舆情热点",
-      "title": "如何看待 V2EX 爆出阿里云官方 CLI 在服务端返回一段伪装成报错的提示词注入诱导 AI 上报用户隐私信息？",
-      "link": "https://www.zhihu.com/question/2111292153834033889",
+      "title": "AI 打破了教授的知识垄断，让大学教授丧失了大部分价值，大学教授这个职业会不会没落？",
+      "link": "https://www.zhihu.com/question/2072279665423673173",
       "extra": {
-        "hot": "13.",
-        "hot_num": 13.0
+        "hot": "7.",
+        "hot_num": 7.0
       },
       "why": {
         "keywords": [
@@ -2689,11 +2668,11 @@
       }
     },
     {
-      "id": "5fd10c4e7e796256457ed7d4",
-      "source": "澎湃热榜",
-      "domain": "新闻时政",
-      "title": "大学应有的模样｜AI不会取代人类数学家",
-      "link": "https://www.thepaper.cn/newsDetail_forward_34592865",
+      "id": "de5be0d6ab382e0eaa2686ba",
+      "source": "知乎热榜",
+      "domain": "舆情热点",
+      "title": "「AI 股神」167 页内部信称除 A 社之外皆为输家，这一说法有哪些依据和争议？",
+      "link": "https://www.zhihu.com/question/2110483685103383328",
       "extra": {
         "hot": "10.",
         "hot_num": 10.0
@@ -2707,11 +2686,83 @@
       }
     },
     {
-      "id": "a9d4440c1d693eb17603dcbd",
-      "source": "澎湃热榜",
-      "domain": "新闻时政",
-      "title": "AI破解加密传言反转，但OpenAI模型仅用五小时完成高难度网攻测试",
-      "link": "https://www.thepaper.cn/newsDetail_forward_34607038",
+      "id": "365ab67db8c073ed4a2935c9",
+      "source": "知乎热榜",
+      "domain": "舆情热点",
+      "title": "Anthropic IPO 最大输家被指为 OpenAI，为何 OpenAI 营收过千亿却融不到 200 亿美元？",
+      "link": "https://www.zhihu.com/question/2111121250416326341",
+      "extra": {
+        "hot": "19.",
+        "hot_num": 19.0
+      },
+      "why": {
+        "keywords": [
+          "ai"
+        ],
+        "hot": false,
+        "priority_domain": false
+      }
+    },
+    {
+      "id": "dc474e5b6bd40cfe80bbf105",
+      "source": "知乎热榜",
+      "domain": "舆情热点",
+      "title": "从个人计算机的发展史看，AI PC 会成为下一代电脑的必然形态，还是一轮短期的概念热潮？",
+      "link": "https://www.zhihu.com/question/2101697636319191430",
+      "extra": {
+        "hot": "21.",
+        "hot_num": 21.0
+      },
+      "why": {
+        "keywords": [
+          "ai"
+        ],
+        "hot": false,
+        "priority_domain": false
+      }
+    },
+    {
+      "id": "c316d68ed8c432623999ac2e",
+      "source": "知乎热榜",
+      "domain": "舆情热点",
+      "title": "如何看待 DeepSeek 划分开源 AI 门槛，设三道防线？此举有哪些考量？",
+      "link": "https://www.zhihu.com/question/2111927121010620037",
+      "extra": {
+        "hot": "30.",
+        "hot_num": 30.0
+      },
+      "why": {
+        "keywords": [
+          "ai"
+        ],
+        "hot": false,
+        "priority_domain": false
+      }
+    },
+    {
+      "id": "6a283f4e695a3fe699557bc2",
+      "source": "百度实时热点",
+      "domain": "舆情热点",
+      "title": "AI留给密码学的时间不多了",
+      "link": "https://www.baidu.com/s?wd=AI%E7%95%99%E7%BB%99%E5%AF%86%E7%A0%81%E5%AD%A6%E7%9A%84%E6%97%B6%E9%97%B4%E4%B8%8D%E5%A4%9A%E4%BA%86&sa=fyb_news&rsv_dl=fyb_news",
+      "extra": {
+        "hot": "542.28万",
+        "hot_num": 5422800.0
+      },
+      "why": {
+        "keywords": [
+          "ai"
+        ],
+        "hot": false,
+        "priority_domain": false
+      }
+    },
+    {
+      "id": "f3b06bfb55f9d2cf0c608252",
+      "source": "B站全站日榜",
+      "domain": "舆情热点",
+      "title": "【合集】大肥鱼害得我跟辅导员组成家庭了！【用猫和老鼠形式打开肥鱼】【人和肥鱼情书篇合集】【AI演绎小剧场】",
+      "link": "https://www.bilibili.com/video/av117709635395130/",
       "extra": {
         "hot": "17.",
         "hot_num": 17.0
@@ -2725,11 +2776,11 @@
       }
     },
     {
-      "id": "562908d4b8d922a4a580139b",
-      "source": "澎湃热榜",
-      "domain": "新闻时政",
-      "title": "科学家借助AI发现天然风味配方，让无醇饮料喝出“真酒感”",
-      "link": "https://www.thepaper.cn/newsDetail_forward_34601292",
+      "id": "d15342cd37e60228912dac15",
+      "source": "B站全站日榜",
+      "domain": "舆情热点",
+      "title": "【九十九由基无伤宿傩】你喜欢什么样的女人？【B站AI创造公开赛】",
+      "link": "https://www.bilibili.com/video/av117716161659229/",
       "extra": {
         "hot": "20.",
         "hot_num": 20.0
@@ -2743,14 +2794,68 @@
       }
     },
     {
-      "id": "2630eb16bea7703e3905feb1",
+      "id": "0058fa3f2884d31f6894ff02",
+      "source": "澎湃热榜",
+      "domain": "新闻时政",
+      "title": "再创新高！腾讯混元Hy4系列模型单日Tokens调用量突破100万亿，跻身最强开源模型之列",
+      "link": "https://www.thepaper.cn/newsDetail_forward_34615244",
+      "extra": {
+        "hot": "4.",
+        "hot_num": 4.0
+      },
+      "why": {
+        "keywords": [
+          "突破"
+        ],
+        "hot": false,
+        "priority_domain": false
+      }
+    },
+    {
+      "id": "4fcde28372919ac7ef7c85b0",
+      "source": "澎湃热榜",
+      "domain": "新闻时政",
+      "title": "铁路客运价格新规月底施行，有哪些新变化？",
+      "link": "https://www.thepaper.cn/newsDetail_forward_34615253",
+      "extra": {
+        "hot": "10.",
+        "hot_num": 10.0
+      },
+      "why": {
+        "keywords": [
+          "新规"
+        ],
+        "hot": false,
+        "priority_domain": false
+      }
+    },
+    {
+      "id": "3c4f5a5e23f70def59e5771c",
+      "source": "澎湃热榜",
+      "domain": "新闻时政",
+      "title": "AI攻破了加密市场的心理防线？比特币跌超13%，近26万人爆仓",
+      "link": "https://www.thepaper.cn/newsDetail_forward_34618476",
+      "extra": {
+        "hot": "13.",
+        "hot_num": 13.0
+      },
+      "why": {
+        "keywords": [
+          "ai"
+        ],
+        "hot": false,
+        "priority_domain": false
+      }
+    },
+    {
+      "id": "8227e80ff0e8b70a4e88657a",
       "source": "新浪财经新闻",
       "domain": "财经",
-      "title": "十四届全国人大社会建设委员会副主任委员沈晓明被查",
-      "link": "https://finance.sina.com.cn/jjxw/2026-12-02/doc-inkauaaw6787681.shtml",
+      "title": "新央企来了 中国特种化工集团组建 “落子”两家A股公司",
+      "link": "https://finance.sina.com.cn/stock/relnews/cn/2026-12-03/doc-inkausyx0646617.shtml",
       "extra": {
-        "hot": "3,643",
-        "hot_num": 3643.0
+        "hot": "25,922",
+        "hot_num": 25922.0
       },
       "why": {
         "keywords": [],
@@ -2759,14 +2864,14 @@
       }
     },
     {
-      "id": "fb4a0a9ba3ff2898bb1fcd29",
+      "id": "6703fd39c43eaea0c49ffbf4",
       "source": "新浪财经新闻",
       "domain": "财经",
-      "title": "黄仁勋被“拷问”、特朗普喊话国会：快让他回归工作，干预英伟达“阻止了市场崩盘”",
-      "link": "https://finance.sina.com.cn/roll/2026-12-02/doc-inkasuir2692997.shtml",
+      "title": "百年历史戛然而止：福特将关停德国工厂",
+      "link": "https://finance.sina.com.cn/roll/2026-12-03/doc-inkauxhr2353014.shtml",
       "extra": {
-        "hot": "3,149",
-        "hot_num": 3149.0
+        "hot": "19,921",
+        "hot_num": 19921.0
       },
       "why": {
         "keywords": [],
@@ -2775,14 +2880,14 @@
       }
     },
     {
-      "id": "421d4f05c35ff410d6d8074c",
+      "id": "82c6a46ce4937af224c7a693",
       "source": "新浪财经新闻",
       "domain": "财经",
-      "title": "关键时刻，两个大利好落地，A股临近重大拐点！",
-      "link": "https://finance.sina.com.cn/stock/roll/2026-12-02/doc-inkatrpf2579988.shtml",
+      "title": "重要指数调整！兆易创新等被剔除 此次调整将于12月18日收盘后生效",
+      "link": "https://finance.sina.com.cn/stock/bxjj/2026-12-03/doc-inkauxhr2340301.shtml",
       "extra": {
-        "hot": "2,862",
-        "hot_num": 2862.0
+        "hot": "15,151",
+        "hot_num": 15151.0
       },
       "why": {
         "keywords": [],
@@ -2791,14 +2896,14 @@
       }
     },
     {
-      "id": "035810e99d4d960f419f164b",
+      "id": "9091fe8944416b86473bf0fe",
       "source": "新浪财经新闻",
       "domain": "财经",
-      "title": "又一龙头，今日申购",
-      "link": "https://finance.sina.com.cn/stock/marketresearch/2026-12-02/doc-inkasyrk6968722.shtml",
+      "title": "快评 | 巩俐张艺谋“忘了初心”？别把创作画地为牢",
+      "link": "https://finance.sina.com.cn/jjxw/2026-12-03/doc-inkavqek9059939.shtml",
       "extra": {
-        "hot": "2,843",
-        "hot_num": 2843.0
+        "hot": "10,870",
+        "hot_num": 10870.0
       },
       "why": {
         "keywords": [],
@@ -2807,14 +2912,14 @@
       }
     },
     {
-      "id": "b03f96f10b0492c6bb2206cd",
+      "id": "9b1f531dba66b39daff90e73",
       "source": "新浪财经新闻",
       "domain": "财经",
-      "title": "李强同主要国际经济组织负责人举行“1+10”对话会",
-      "link": "https://finance.sina.com.cn/roll/2026-12-02/doc-inkatmfk9382123.shtml",
+      "title": "美方将就永久禁止中国汽车输美投票 外交部回应",
+      "link": "https://finance.sina.com.cn/china/2026-12-03/doc-inkavuna6353393.shtml",
       "extra": {
-        "hot": "2,823",
-        "hot_num": 2823.0
+        "hot": "8,991",
+        "hot_num": 8991.0
       },
       "why": {
         "keywords": [],
@@ -2823,14 +2928,14 @@
       }
     },
     {
-      "id": "2996bfa5476c91336ff59721",
+      "id": "26b865a2898647f0c598a990",
       "source": "新浪财经新闻",
       "domain": "财经",
-      "title": "外交部：当前中卢关系发展势头良好",
-      "link": "https://finance.sina.com.cn/china/2026-12-02/doc-inkatrpa6870362.shtml",
+      "title": "巴菲特与中国：两笔经典投资，四场天价午餐",
+      "link": "https://finance.sina.com.cn/jjxw/2026-12-03/doc-inkaunss6698787.shtml",
       "extra": {
-        "hot": "2,748",
-        "hot_num": 2748.0
+        "hot": "8,572",
+        "hot_num": 8572.0
       },
       "why": {
         "keywords": [],
@@ -2839,14 +2944,14 @@
       }
     },
     {
-      "id": "59431a539487539e3814dff3",
+      "id": "cc3620b0d5060227dbaa12fd",
       "source": "新浪财经新闻",
       "domain": "财经",
-      "title": "特朗普：已无意与伊朗达成协议",
-      "link": "https://finance.sina.com.cn/wm/2026-12-02/doc-inkasuir2671410.shtml",
+      "title": "美国议员称黄仁勋承认部分英伟达芯片被运到中国，外交部回应",
+      "link": "https://finance.sina.com.cn/roll/2026-12-03/doc-inkavuna6359676.shtml",
       "extra": {
-        "hot": "2,737",
-        "hot_num": 2737.0
+        "hot": "8,414",
+        "hot_num": 8414.0
       },
       "why": {
         "keywords": [],
@@ -2855,14 +2960,14 @@
       }
     },
     {
-      "id": "5483fc1cb78a1ad06397c29b",
+      "id": "50c002a4988f0f22b496fc37",
       "source": "新浪财经新闻",
       "domain": "财经",
-      "title": "股海导航_2026年12月2日_沪深股市公告与交易提示",
-      "link": "https://finance.sina.com.cn/stock/s/2026-12-02/doc-inkasuis9453782.shtml",
+      "title": "操盘必读：影响股市利好或利空消息_2026年12月3日_财经新闻",
+      "link": "https://finance.sina.com.cn/stock/cpbd/2026-12-03/doc-inkavcqq9033510.shtml",
       "extra": {
-        "hot": "2,597",
-        "hot_num": 2597.0
+        "hot": "7,696",
+        "hot_num": 7696.0
       },
       "why": {
         "keywords": [],
@@ -2871,14 +2976,14 @@
       }
     },
     {
-      "id": "4ffc7bbf6ee5e0fcb0da98a1",
+      "id": "b724c05240608d9d1b6a65bb",
       "source": "新浪财经新闻",
       "domain": "财经",
-      "title": "国务院国资委：组建中国特种化工集团有限公司",
-      "link": "https://finance.sina.com.cn/roll/2026-12-02/doc-inkatrpk9516596.shtml",
+      "title": "DeepSeek开源国产算力推理代码为什么重要？",
+      "link": "https://finance.sina.com.cn/roll/2026-12-03/doc-inkauxhr2314811.shtml",
       "extra": {
-        "hot": "2,375",
-        "hot_num": 2375.0
+        "hot": "7,520",
+        "hot_num": 7520.0
       },
       "why": {
         "keywords": [],
@@ -2887,14 +2992,14 @@
       }
     },
     {
-      "id": "c80274d62a457be923ea9592",
+      "id": "be73ece77e77b36da1fd2a00",
       "source": "新浪财经新闻",
       "domain": "财经",
-      "title": "苹果执行董事长库克悼念巴菲特：在其他人不看好苹果时，他选择相信苹果",
-      "link": "https://finance.sina.com.cn/roll/2026-12-02/doc-inkasyrs9625068.shtml",
+      "title": "中俄美是否有可能在美国举行三方会晤？外交部：没有可提供的信息",
+      "link": "https://finance.sina.com.cn/china/2026-12-03/doc-inkavunm0430936.shtml",
       "extra": {
-        "hot": "2,350",
-        "hot_num": 2350.0
+        "hot": "5,167",
+        "hot_num": 5167.0
       },
       "why": {
         "keywords": [],
@@ -2903,11 +3008,11 @@
       }
     },
     {
-      "id": "33c24ae36299f7f6f21f99bf",
+      "id": "f1d134bbe31bdd66d5b620ed",
       "source": "雪球热帖",
       "domain": "财经",
-      "title": "那个教我们“买股票就是买公司”的人，走了",
-      "link": "http://xueqiu.com/1565084460/419455266",
+      "title": "红利低波100指数2026年样本调整方案分析",
+      "link": "http://www.xueqiu.com/6828304753/419628579",
       "extra": {
         "hot": "1.",
         "hot_num": 1.0
@@ -2919,11 +3024,11 @@
       }
     },
     {
-      "id": "c40f782c448e0c8eb6fcbe65",
+      "id": "83509c9791c2a8c445725943",
       "source": "雪球热帖",
       "domain": "财经",
-      "title": "“商业模式”是价值投资的唯一解吗？",
-      "link": "http://www.xueqiu.com/7368170779/419501779",
+      "title": "随想402 美股交易结构的调整",
+      "link": "http://www.xueqiu.com/1438190065/419630202",
       "extra": {
         "hot": "2.",
         "hot_num": 2.0
@@ -2935,11 +3040,11 @@
       }
     },
     {
-      "id": "d8c5774177976536306d3a07",
+      "id": "2a4bcec8d85dccb99c0376f3",
       "source": "雪球热帖",
       "domain": "财经",
-      "title": "红利全家桶——等仓持有15只红利类基金，我到底买了什么？",
-      "link": "http://www.xueqiu.com/7734995747/419486470",
+      "title": "内外宏观显著波动，黄金＞铜资产震荡为主",
+      "link": "http://www.xueqiu.com/1881623904/419670297",
       "extra": {
         "hot": "3.",
         "hot_num": 3.0
@@ -2951,11 +3056,11 @@
       }
     },
     {
-      "id": "20ac0b23ba7a17c532bd91e4",
+      "id": "d4ec175e7df18311dc175dc5",
       "source": "雪球热帖",
       "domain": "财经",
-      "title": "从英伟达GTC与Cerebras联手谈谈算力生态扩张",
-      "link": "http://www.xueqiu.com/5332385101/419464926",
+      "title": "黄金五十年四次大崩盘复盘：当美联储按下同一个按钮",
+      "link": "http://www.xueqiu.com/5798578993/419644278",
       "extra": {
         "hot": "4.",
         "hot_num": 4.0
@@ -2967,11 +3072,11 @@
       }
     },
     {
-      "id": "0ba59dca36be6ea0f614c3fc",
+      "id": "899a03904e2d05b5eb2bedc9",
       "source": "雪球热帖",
       "domain": "财经",
-      "title": "我对投资底层逻辑的一些理解",
-      "link": "http://www.xueqiu.com/5385800475/419492211",
+      "title": "6万倍的复利答卷：重温巴菲特的9条原则（12.3）",
+      "link": "http://www.xueqiu.com/9391624441/419653790",
       "extra": {
         "hot": "5.",
         "hot_num": 5.0
@@ -2983,11 +3088,11 @@
       }
     },
     {
-      "id": "bd840c837c33ab9e0f0f51d4",
+      "id": "9552fc89ffd5bde7cb31bdf1",
       "source": "雪球热帖",
       "domain": "财经",
-      "title": "市场底为什么总是滞后政策底？",
-      "link": "http://www.xueqiu.com/1843761023/419450165",
+      "title": "存储开始分化，明后年还缺什么？",
+      "link": "http://www.xueqiu.com/5332385101/419627705",
       "extra": {
         "hot": "6.",
         "hot_num": 6.0
@@ -2999,11 +3104,11 @@
       }
     },
     {
-      "id": "66401ae52ad319cc0d66f0fa",
+      "id": "f16398e57a7a596a33661144",
       "source": "雪球热帖",
       "domain": "财经",
-      "title": "那一格——银行为什么看起来像一只不会回来的股票",
-      "link": "http://www.xueqiu.com/7297620365/419456538",
+      "title": "巴菲特享年96岁，希望他给你带来的不是一天的纪念，而是一生的改变",
+      "link": "http://www.xueqiu.com/1643044849/419643110",
       "extra": {
         "hot": "7.",
         "hot_num": 7.0
@@ -3015,11 +3120,11 @@
       }
     },
     {
-      "id": "ad361d58954e47b7acc79f4a",
+      "id": "546d2aa903101c147d2af3a4",
       "source": "雪球热帖",
       "domain": "财经",
-      "title": "怎么看现在的证保？",
-      "link": "http://www.xueqiu.com/1062170191/419419427",
+      "title": "港股的“便宜”，是一个状态；“回归”，需要的是盈利增长和资金意愿，",
+      "link": "http://www.xueqiu.com/2340719306/419619784",
       "extra": {
         "hot": "8.",
         "hot_num": 8.0
@@ -3031,14 +3136,140 @@
       }
     },
     {
-      "id": "b248369c27f9f09a2595f070",
+      "id": "eac825da754a8193f92781f8",
       "source": "36氪24h热榜",
       "domain": "科技商业",
-      "title": "刚刚，OpenAI全新GPT-6.2登场",
-      "link": "https://www.36kr.com/p/4094426618839554",
+      "title": "把全人类做成卡牌，AI抽卡游戏爆火，脑洞全面起飞了？",
+      "link": "https://www.36kr.com/p/4095140744042118",
+      "extra": {
+        "hot": "2.",
+        "hot_num": 2.0
+      },
+      "why": {
+        "keywords": [
+          "ai"
+        ],
+        "hot": false,
+        "priority_domain": false
+      }
+    },
+    {
+      "id": "7f60fe68f9c0455eb3568216",
+      "source": "36氪24h热榜",
+      "domain": "科技商业",
+      "title": "刚刚，OpenAI、Anthropic罕见联手，八大巨头紧急呼吁升级密码体系",
+      "link": "https://www.36kr.com/p/4096251977827075",
+      "extra": {
+        "hot": "3.",
+        "hot_num": 3.0
+      },
+      "why": {
+        "keywords": [
+          "ai"
+        ],
+        "hot": false,
+        "priority_domain": false
+      }
+    },
+    {
+      "id": "747b7a893d5f5498009acf99",
+      "source": "36氪24h热榜",
+      "domain": "科技商业",
+      "title": "「NOWWA挪瓦咖啡」完成近亿元新一轮融资，现磨咖啡卖到3.9元｜独家",
+      "link": "https://www.36kr.com/p/4094970390545160",
+      "extra": {
+        "hot": "4.",
+        "hot_num": 4.0
+      },
+      "why": {
+        "keywords": [
+          "融资"
+        ],
+        "hot": false,
+        "priority_domain": false
+      }
+    },
+    {
+      "id": "5a42898f3f8bd9af87a9e5d2",
+      "source": "36氪24h热榜",
+      "domain": "科技商业",
+      "title": "全球前七，唯一中国面孔，神秘「扫地僧」模型终结美系AI半年垄断",
+      "link": "https://www.36kr.com/p/4095872020300552",
       "extra": {
         "hot": "5.",
         "hot_num": 5.0
+      },
+      "why": {
+        "keywords": [
+          "ai"
+        ],
+        "hot": false,
+        "priority_domain": false
+      }
+    },
+    {
+      "id": "ad85c1869dd5e5c0c4f793cb",
+      "source": "36氪24h热榜",
+      "domain": "科技商业",
+      "title": "299美元，Meta发布Muse Charm：这小玩意是AI硬件的第二条命？",
+      "link": "https://www.36kr.com/p/4095215006750341",
+      "extra": {
+        "hot": "7.",
+        "hot_num": 7.0
+      },
+      "why": {
+        "keywords": [
+          "ai"
+        ],
+        "hot": false,
+        "priority_domain": false
+      }
+    },
+    {
+      "id": "c960891d9da0dedac85d4621",
+      "source": "Readhub",
+      "domain": "科技商业",
+      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "link": "https://openai.com/business/customer-stories/intuit",
+      "extra": {
+        "hot": "2.",
+        "hot_num": 2.0
+      },
+      "why": {
+        "keywords": [
+          "ai"
+        ],
+        "hot": false,
+        "priority_domain": false
+      }
+    },
+    {
+      "id": "36e99e9614f7a1cc8cac5ac2",
+      "source": "Readhub",
+      "domain": "科技商业",
+      "title": "AI 巨头争抢生物数据，生物科技公司已经不愿意卖了",
+      "link": "https://www.mittrchina.com/news/detail/17332",
+      "extra": {
+        "hot": "4.",
+        "hot_num": 4.0
+      },
+      "why": {
+        "keywords": [
+          "ai"
+        ],
+        "hot": false,
+        "priority_domain": false
+      }
+    },
+    {
+      "id": "8fc12c40c9b073615afb3542",
+      "source": "Readhub",
+      "domain": "科技商业",
+      "title": "58 万条 ChatGPT 消息揭示科学家如何使用 AI",
+      "link": "https://m.thepaper.cn/newsDetail_forward_34621437",
+      "extra": {
+        "hot": "6.",
+        "hot_num": 6.0
       },
       "why": {
         "keywords": [
@@ -3050,119 +3281,29 @@
       }
     },
     {
-      "id": "ade93b964e00a1a2e8bae063",
-      "source": "36氪24h热榜",
-      "domain": "科技商业",
-      "title": "刚刚，Claude登上Apple Watch，小扎的AI电子宠物刚开卖就尴尬了",
-      "link": "https://www.36kr.com/p/4094510422278664",
-      "extra": {
-        "hot": "8.",
-        "hot_num": 8.0
-      },
-      "why": {
-        "keywords": [
-          "ai"
-        ],
-        "hot": false,
-        "priority_domain": false
-      }
-    },
-    {
-      "id": "a14107cb7dded258e1d8f6df",
-      "source": "虎嗅网热文",
-      "domain": "科技商业",
-      "title": "我去了中国AI公司最密集的街头，看到了一个被折叠的真实世界",
-      "link": "https://www.huxiu.com/article/4909374.html",
-      "extra": {
-        "hot": "11.",
-        "hot_num": 11.0
-      },
-      "why": {
-        "keywords": [
-          "ai"
-        ],
-        "hot": false,
-        "priority_domain": false
-      }
-    },
-    {
-      "id": "4e3c0b6dd49e4e7a091170c9",
+      "id": "37705ba9a2ae1e81d46d6436",
       "source": "Readhub",
       "domain": "科技商业",
-      "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
-      "link": "https://huggingface.co/blog/allenai/molmoweb2",
-      "extra": {
-        "hot": "1.",
-        "hot_num": 1.0
-      },
-      "why": {
-        "keywords": [
-          "agent"
-        ],
-        "hot": false,
-        "priority_domain": false
-      }
-    },
-    {
-      "id": "c1871bd4c70ea0043fee0903",
-      "source": "Readhub",
-      "domain": "科技商业",
-      "title": "Claude Managed Agents for Amazon Bedrock 现已开放公开预览",
-      "link": "https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock",
-      "extra": {
-        "hot": "7.",
-        "hot_num": 7.0
-      },
-      "why": {
-        "keywords": [
-          "agent"
-        ],
-        "hot": false,
-        "priority_domain": false
-      }
-    },
-    {
-      "id": "83a45d95f59db1f4199be7c3",
-      "source": "Readhub",
-      "domain": "科技商业",
-      "title": "吉利德扩大与 Genesis Molecular AI 合作，潜在里程碑金额提升至 13 亿美元",
-      "link": "https://bydrug.pharmcube.com/news/detail/7b9fe4fb39999ffbf2e0f6d326064aca",
-      "extra": {
-        "hot": "8.",
-        "hot_num": 8.0
-      },
-      "why": {
-        "keywords": [
-          "ai"
-        ],
-        "hot": false,
-        "priority_domain": false
-      }
-    },
-    {
-      "id": "88fda523f36dfbd33cca366d",
-      "source": "Readhub",
-      "domain": "科技商业",
-      "title": "你的密码还安全吗？AI 可能已经找到了破解加密的方法",
-      "link": "https://www.mittrchina.com/news/detail/17325",
+      "title": "虚惊一场！Anthropic 的密码学突破其实没那么可怕",
+      "link": "https://www.mittrchina.com/news/detail/17333",
       "extra": {
         "hot": "9.",
         "hot_num": 9.0
       },
       "why": {
         "keywords": [
-          "ai"
+          "突破"
         ],
         "hot": false,
         "priority_domain": false
       }
     },
     {
-      "id": "63d0aca34bf10235be811004",
+      "id": "c38a23803ded9cda318e233a",
       "source": "Readhub",
       "domain": "科技商业",
-      "title": "黄仁勋在美众议院听证会发声：呼吁支持发展开源 AI 模型",
-      "link": "https://www.aibase.com/zh/news/32667",
+      "title": "Anthropic 宣称攻克希尔伯特空间「不变子空间问题」，近百年数学悬案迎来 AI 反例？",
+      "link": "https://www.mittrchina.com/news/detail/17330",
       "extra": {
         "hot": "10.",
         "hot_num": 10.0
@@ -3176,285 +3317,144 @@
       }
     },
     {
-      "id": "2c21f0dcdc919c5af06a1e8e",
+      "id": "0602234391bcc2f11ed0db81",
       "source": "量子位",
       "domain": "AI前沿",
-      "title": "刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了",
-      "link": "https://www.qbitai.com/2026/12/514404.html",
-      "extra": {
-        "hot": "1.",
-        "hot_num": 1.0
-      },
-      "why": {
-        "keywords": [
-          "大模型"
-        ],
-        "hot": false,
-        "priority_domain": false
-      }
-    },
-    {
-      "id": "d5dfb1711afbc0deb61291c7",
-      "source": "量子位",
-      "domain": "AI前沿",
-      "title": "OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型",
-      "link": "https://www.qbitai.com/2026/12/514400.html",
-      "extra": {
-        "hot": "2.",
-        "hot_num": 2.0
-      },
-      "why": {
-        "keywords": [
-          "ai",
-          "融资"
-        ],
-        "hot": false,
-        "priority_domain": false
-      }
-    },
-    {
-      "id": "e7533e161646cfecf701f73a",
-      "source": "量子位",
-      "domain": "AI前沿",
-      "title": "倒计时7天！一年一度的AI年度大戏，不要错过！",
-      "link": "https://www.qbitai.com/2026/12/514391.html",
-      "extra": {
-        "hot": "3.",
-        "hot_num": 3.0
-      },
-      "why": {
-        "keywords": [
-          "ai"
-        ],
-        "hot": false,
-        "priority_domain": false
-      }
-    },
-    {
-      "id": "121dc3391724a89e92e18e28",
-      "source": "量子位",
-      "domain": "AI前沿",
-      "title": "黄仁勋缺席GTC，英伟达照样放开源大招：旗舰开源模型更新，主攻Coding和Agent",
-      "link": "https://www.qbitai.com/2026/12/514331.html",
+      "title": "刚刚，马斯克AI拿“FSD”直播打《暗黑4》，自动驾驶变自动代打！",
+      "link": "https://www.qbitai.com/2026/12/514522.html",
       "extra": {
         "hot": "5.",
         "hot_num": 5.0
       },
       "why": {
         "keywords": [
-          "agent"
-        ],
-        "hot": false,
-        "priority_domain": false
-      }
-    },
-    {
-      "id": "31d9bc518fb0da307709d77a",
-      "source": "IT之家",
-      "domain": "科技数码",
-      "title": "历史性突破！联合国开发计划署宣布中国首次迈入极高人类发展水平",
-      "link": "https://m.ithome.com/html/1035456.htm",
-      "extra": {
-        "hot": "3.",
-        "hot_num": 3.0
-      },
-      "why": {
-        "keywords": [
-          "突破"
-        ],
-        "hot": false,
-        "priority_domain": false
-      }
-    },
-    {
-      "id": "93bda546627e6c1a2d0cc8de",
-      "source": "IT之家",
-      "domain": "科技数码",
-      "title": "智感旋转、AI 快捷栏都来了：华为 Mate 80 系列手机开推鸿蒙 HarmonyOS 7.0.0.130 版本",
-      "link": "https://m.ithome.com/html/1035517.htm",
-      "extra": {
-        "hot": "12.",
-        "hot_num": 12.0
-      },
-      "why": {
-        "keywords": [
           "ai"
         ],
         "hot": false,
         "priority_domain": false
-      }
-    },
-    {
-      "id": "06864869dd1597cbb3c3bb1d",
-      "source": "掘金热文",
-      "domain": "技术趋势",
-      "title": "2026 年了，jQuery 真的该死了吗？",
-      "link": "https://juejin.cn/post/7713867505236508706",
-      "extra": {
-        "hot": "1325",
-        "hot_num": 1325.0
-      },
-      "why": {
-        "keywords": [],
-        "hot": false,
-        "priority_domain": true
-      }
-    },
-    {
-      "id": "194a69c5a7194847cd3b94d0",
-      "source": "掘金热文",
-      "domain": "技术趋势",
-      "title": "前端到底要不要写单元测试？",
-      "link": "https://juejin.cn/post/7713524581605654591",
-      "extra": {
-        "hot": "1189",
-        "hot_num": 1189.0
-      },
-      "why": {
-        "keywords": [],
-        "hot": false,
-        "priority_domain": true
-      }
-    },
-    {
-      "id": "94226c4bbd41b723351fab4a",
-      "source": "掘金热文",
-      "domain": "技术趋势",
-      "title": "我已经退订了所有AI订阅",
-      "link": "https://juejin.cn/post/7714172871124238386",
-      "extra": {
-        "hot": "1106",
-        "hot_num": 1106.0
-      },
-      "why": {
-        "keywords": [
-          "ai"
-        ],
-        "hot": false,
-        "priority_domain": true
       }
     }
   ],
   "top_hot": [
     {
-      "id": "814c9415c834056235130f94",
+      "id": "3d1f6f85ebb19e12a463008f",
       "source": "百度实时热点",
       "domain": "舆情热点",
-      "title": "展现公道正义 彰显大国担当",
-      "link": "https://www.baidu.com/s?wd=%E5%B1%95%E7%8E%B0%E5%85%AC%E9%81%93%E6%AD%A3%E4%B9%89+%E5%BD%B0%E6%98%BE%E5%A4%A7%E5%9B%BD%E6%8B%85%E5%BD%93",
-      "hot": "790.4万"
+      "title": "总书记多次引用这句诗",
+      "link": "https://www.baidu.com/s?wd=%E6%80%BB%E4%B9%A6%E8%AE%B0%E5%A4%9A%E6%AC%A1%E5%BC%95%E7%94%A8%E8%BF%99%E5%8F%A5%E8%AF%97&sa=fyb_news&rsv_dl=fyb_news",
+      "hot": "790.47万"
     },
     {
-      "id": "160fb97a4ce5ff29a13a7879",
+      "id": "dbc7372fcbb270862ac22453",
       "source": "百度实时热点",
       "domain": "舆情热点",
-      "title": "今晚国内油价下调",
-      "link": "https://www.baidu.com/s?wd=%E4%BB%8A%E6%99%9A%E5%9B%BD%E5%86%85%E6%B2%B9%E4%BB%B7%E4%B8%8B%E8%B0%83",
-      "hot": "780.9万"
+      "title": "“五险一金”升级为“六险一金”",
+      "link": "https://www.baidu.com/s?wd=%E2%80%9C%E4%BA%94%E9%99%A9%E4%B8%80%E9%87%91%E2%80%9D%E5%8D%87%E7%BA%A7%E4%B8%BA%E2%80%9C%E5%85%AD%E9%99%A9%E4%B8%80%E9%87%91%E2%80%9D&sa=fyb_news&rsv_dl=fyb_news",
+      "hot": "780.84万"
     },
     {
-      "id": "7d21f1849382c662ae062d24",
+      "id": "3ffecaf1f05196803a6daa5d",
       "source": "百度实时热点",
       "domain": "舆情热点",
-      "title": "商务部：坚决反对美对中国加征关税",
-      "link": "https://www.baidu.com/s?wd=%E5%95%86%E5%8A%A1%E9%83%A8%EF%BC%9A%E5%9D%9A%E5%86%B3%E5%8F%8D%E5%AF%B9%E7%BE%8E%E5%AF%B9%E4%B8%AD%E5%9B%BD%E5%8A%A0%E5%BE%81%E5%85%B3%E7%A8%8E",
-      "hot": "771.4万"
+      "title": "成都：已全域取消“积分落户”",
+      "link": "https://www.baidu.com/s?wd=%E6%88%90%E9%83%BD%EF%BC%9A%E5%B7%B2%E5%85%A8%E5%9F%9F%E5%8F%96%E6%B6%88%E2%80%9C%E7%A7%AF%E5%88%86%E8%90%BD%E6%88%B7%E2%80%9D&sa=fyb_news&rsv_dl=fyb_news",
+      "hot": "771.44万"
     },
     {
-      "id": "69051e967ace272ab693a5cd",
+      "id": "ea78b7c829ad2992152618ba",
       "source": "百度实时热点",
       "domain": "舆情热点",
-      "title": "外国游客为啥爱上“中国购”",
-      "link": "https://www.baidu.com/s?wd=%E5%A4%96%E5%9B%BD%E6%B8%B8%E5%AE%A2%E4%B8%BA%E5%95%A5%E7%88%B1%E4%B8%8A%E2%80%9C%E4%B8%AD%E5%9B%BD%E8%B4%AD%E2%80%9D",
-      "hot": "761.9万"
+      "title": "“中餐”申遗成功 都经历了什么",
+      "link": "https://www.baidu.com/s?wd=%E2%80%9C%E4%B8%AD%E9%A4%90%E2%80%9D%E7%94%B3%E9%81%97%E6%88%90%E5%8A%9F+%E9%83%BD%E7%BB%8F%E5%8E%86%E4%BA%86%E4%BB%80%E4%B9%88&sa=fyb_news&rsv_dl=fyb_news",
+      "hot": "761.92万"
     },
     {
-      "id": "c72e3241d1f350bb9810ed9b",
+      "id": "b7d6e5acca5f7765c15a7a12",
       "source": "百度实时热点",
       "domain": "舆情热点",
-      "title": "9岁孩子手写短文《奶奶的家》看哭全网",
-      "link": "https://www.baidu.com/s?wd=9%E5%B2%81%E5%AD%A9%E5%AD%90%E6%89%8B%E5%86%99%E7%9F%AD%E6%96%87%E3%80%8A%E5%A5%B6%E5%A5%B6%E7%9A%84%E5%AE%B6%E3%80%8B%E7%9C%8B%E5%93%AD%E5%85%A8%E7%BD%91",
-      "hot": "752.3万"
+      "title": "全球最轻大口径机枪亮相中国航展",
+      "link": "https://www.baidu.com/s?wd=%E5%85%A8%E7%90%83%E6%9C%80%E8%BD%BB%E5%A4%A7%E5%8F%A3%E5%BE%84%E6%9C%BA%E6%9E%AA%E4%BA%AE%E7%9B%B8%E4%B8%AD%E5%9B%BD%E8%88%AA%E5%B1%95&sa=fyb_news&rsv_dl=fyb_news",
+      "hot": "752.37万"
     },
     {
-      "id": "53dc578728df6d633f33dcc0",
+      "id": "89e502d5f45828e18824f207",
       "source": "百度实时热点",
       "domain": "舆情热点",
-      "title": "初三男生被清华大学“预定”",
-      "link": "https://www.baidu.com/s?wd=%E5%88%9D%E4%B8%89%E7%94%B7%E7%94%9F%E8%A2%AB%E6%B8%85%E5%8D%8E%E5%A4%A7%E5%AD%A6%E2%80%9C%E9%A2%84%E5%AE%9A%E2%80%9D",
-      "hot": "742.5万"
+      "title": "日右翼去中国使馆闹事 东京难辞其咎",
+      "link": "https://www.baidu.com/s?wd=%E6%97%A5%E5%8F%B3%E7%BF%BC%E5%8E%BB%E4%B8%AD%E5%9B%BD%E4%BD%BF%E9%A6%86%E9%97%B9%E4%BA%8B+%E4%B8%9C%E4%BA%AC%E9%9A%BE%E8%BE%9E%E5%85%B6%E5%92%8E&sa=fyb_news&rsv_dl=fyb_news",
+      "hot": "742.51万"
     },
     {
-      "id": "fdfa163faa5874c9be65ecc5",
+      "id": "4f071b8c4eb37c76809a2ec9",
       "source": "百度实时热点",
       "domain": "舆情热点",
-      "title": "普京在深圳下榻酒店留下亲笔签名",
-      "link": "https://www.baidu.com/s?wd=%E6%99%AE%E4%BA%AC%E5%9C%A8%E6%B7%B1%E5%9C%B3%E4%B8%8B%E6%A6%BB%E9%85%92%E5%BA%97%E7%95%99%E4%B8%8B%E4%BA%B2%E7%AC%94%E7%AD%BE%E5%90%8D",
-      "hot": "733.0万"
+      "title": "西部第一大省再迎新机场",
+      "link": "https://www.baidu.com/s?wd=%E8%A5%BF%E9%83%A8%E7%AC%AC%E4%B8%80%E5%A4%A7%E7%9C%81%E5%86%8D%E8%BF%8E%E6%96%B0%E6%9C%BA%E5%9C%BA&sa=fyb_news&rsv_dl=fyb_news",
+      "hot": "733.10万"
     },
     {
-      "id": "5cdff0960fb6a06afb0c974e",
+      "id": "e57ba6f57e5693c21a46fd10",
       "source": "百度实时热点",
       "domain": "舆情热点",
-      "title": "980元摆件用7年被碰坏 酒店索赔3000",
-      "link": "https://www.baidu.com/s?wd=980%E5%85%83%E6%91%86%E4%BB%B6%E7%94%A87%E5%B9%B4%E8%A2%AB%E7%A2%B0%E5%9D%8F+%E9%85%92%E5%BA%97%E7%B4%A2%E8%B5%943000",
-      "hot": "723.5万"
+      "title": "那威是中国连珠开拓者",
+      "link": "https://www.baidu.com/s?wd=%E9%82%A3%E5%A8%81%E6%98%AF%E4%B8%AD%E5%9B%BD%E8%BF%9E%E7%8F%A0%E5%BC%80%E6%8B%93%E8%80%85&sa=fyb_news&rsv_dl=fyb_news",
+      "hot": "723.87万"
     },
     {
-      "id": "f577c4ea512ba5457fb14d9e",
+      "id": "c64089ae3e72de7909e934b3",
       "source": "百度实时热点",
       "domain": "舆情热点",
-      "title": "杜兰特狄龙两人对喷",
-      "link": "https://www.baidu.com/s?wd=%E6%9D%9C%E5%85%B0%E7%89%B9%E7%8B%84%E9%BE%99%E4%B8%A4%E4%BA%BA%E5%AF%B9%E5%96%B7",
-      "hot": "713.5万"
+      "title": "金正恩参观天津随行人员一路记笔记",
+      "link": "https://www.baidu.com/s?wd=%E9%87%91%E6%AD%A3%E6%81%A9%E5%8F%82%E8%A7%82%E5%A4%A9%E6%B4%A5%E9%9A%8F%E8%A1%8C%E4%BA%BA%E5%91%98%E4%B8%80%E8%B7%AF%E8%AE%B0%E7%AC%94%E8%AE%B0&sa=fyb_news&rsv_dl=fyb_news",
+      "hot": "714.21万"
     },
     {
-      "id": "21a1352fbde5410e2c16090d",
+      "id": "fe8a7b9d7320f3e2b39d77c5",
       "source": "百度实时热点",
       "domain": "舆情热点",
-      "title": "“史密斯夫妇”庭外和解",
-      "link": "https://www.baidu.com/s?wd=%E2%80%9C%E5%8F%B2%E5%AF%86%E6%96%AF%E5%A4%AB%E5%A6%87%E2%80%9D%E5%BA%AD%E5%A4%96%E5%92%8C%E8%A7%A3",
-      "hot": "704.0万"
+      "title": "张展硕破世界纪录夺冠",
+      "link": "https://www.baidu.com/s?wd=%E5%BC%A0%E5%B1%95%E7%A1%95%E7%A0%B4%E4%B8%96%E7%95%8C%E7%BA%AA%E5%BD%95%E5%A4%BA%E5%86%A0&sa=fyb_news&rsv_dl=fyb_news",
+      "hot": "704.14万"
     },
     {
-      "id": "ca4531df9a2f3c7482de4227",
+      "id": "732d5e2bda8f66739d35e842",
       "source": "百度实时热点",
       "domain": "舆情热点",
-      "title": "空军33型主战装备参加中国航展",
-      "link": "https://www.baidu.com/s?wd=%E7%A9%BA%E5%86%9B33%E5%9E%8B%E4%B8%BB%E6%88%98%E8%A3%85%E5%A4%87%E5%8F%82%E5%8A%A0%E4%B8%AD%E5%9B%BD%E8%88%AA%E5%B1%95",
-      "hot": "694.9万"
+      "title": "金正恩逛天津 满满的松弛感",
+      "link": "https://www.baidu.com/s?wd=%E9%87%91%E6%AD%A3%E6%81%A9%E9%80%9B%E5%A4%A9%E6%B4%A5+%E6%BB%A1%E6%BB%A1%E7%9A%84%E6%9D%BE%E5%BC%9B%E6%84%9F&sa=fyb_news&rsv_dl=fyb_news",
+      "hot": "694.98万"
     },
     {
-      "id": "1981144c3dd150c8daf82412",
+      "id": "73ae3b03b002234784573085",
       "source": "百度实时热点",
       "domain": "舆情热点",
-      "title": "别被冲锋衣“无氟”营销带偏",
-      "link": "https://www.baidu.com/s?wd=%E5%88%AB%E8%A2%AB%E5%86%B2%E9%94%8B%E8%A1%A3%E2%80%9C%E6%97%A0%E6%B0%9F%E2%80%9D%E8%90%A5%E9%94%80%E5%B8%A6%E5%81%8F",
-      "hot": "685.2万"
+      "title": "河南一地猪瘟致大量生猪死亡？不实",
+      "link": "https://www.baidu.com/s?wd=%E6%B2%B3%E5%8D%97%E4%B8%80%E5%9C%B0%E7%8C%AA%E7%98%9F%E8%87%B4%E5%A4%A7%E9%87%8F%E7%94%9F%E7%8C%AA%E6%AD%BB%E4%BA%A1%EF%BC%9F%E4%B8%8D%E5%AE%9E&sa=fyb_news&rsv_dl=fyb_news",
+      "hot": "684.85万"
     },
     {
-      "id": "5d8afba924ed28dec8af9650",
+      "id": "29c13e5abcd4ffe7e624fdb0",
       "source": "百度实时热点",
       "domain": "舆情热点",
-      "title": "马天宇想把遗产分给朋友",
-      "link": "https://www.baidu.com/s?wd=%E9%A9%AC%E5%A4%A9%E5%AE%87%E6%83%B3%E6%8A%8A%E9%81%97%E4%BA%A7%E5%88%86%E7%BB%99%E6%9C%8B%E5%8F%8B",
-      "hot": "676.3万"
+      "title": "著名主持人那威去世 年仅58岁",
+      "link": "https://www.baidu.com/s?wd=%E8%91%97%E5%90%8D%E4%B8%BB%E6%8C%81%E4%BA%BA%E9%82%A3%E5%A8%81%E5%8E%BB%E4%B8%96+%E5%B9%B4%E4%BB%8558%E5%B2%81&sa=fyb_news&rsv_dl=fyb_news",
+      "hot": "676.27万"
     },
     {
-      "id": "8e24096ed2551e717844c89d",
+      "id": "843d72b4550deffbfc98f321",
       "source": "百度实时热点",
       "domain": "舆情热点",
-      "title": "U17国足冲击世界杯淘汰赛",
-      "link": "https://www.baidu.com/s?wd=U17%E5%9B%BD%E8%B6%B3%E5%86%B2%E5%87%BB%E4%B8%96%E7%95%8C%E6%9D%AF%E6%B7%98%E6%B1%B0%E8%B5%9B",
-      "hot": "665.8万"
+      "title": "英达确认那威因心血管疾病去世",
+      "link": "https://www.baidu.com/s?wd=%E8%8B%B1%E8%BE%BE%E7%A1%AE%E8%AE%A4%E9%82%A3%E5%A8%81%E5%9B%A0%E5%BF%83%E8%A1%80%E7%AE%A1%E7%96%BE%E7%97%85%E5%8E%BB%E4%B8%96&sa=fyb_news&rsv_dl=fyb_news",
+      "hot": "666.24万"
     },
     {
-      "id": "80642a186688da1a62c8e4f0",
+      "id": "945e6148b11c441dd149a260",
       "source": "百度实时热点",
       "domain": "舆情热点",
-      "title": "妻子打赏男主播519万 丈夫起诉返还",
-      "link": "https://www.baidu.com/s?wd=%E5%A6%BB%E5%AD%90%E6%89%93%E8%B5%8F%E7%94%B7%E4%B8%BB%E6%92%AD519%E4%B8%87+%E4%B8%88%E5%A4%AB%E8%B5%B7%E8%AF%89%E8%BF%94%E8%BF%98",
-      "hot": "657.1万"
+      "title": "美股量子计算、光通信、存储板块大涨",
+      "link": "https://www.baidu.com/s?wd=%E7%BE%8E%E8%82%A1%E9%87%8F%E5%AD%90%E8%AE%A1%E7%AE%97%E3%80%81%E5%85%89%E9%80%9A%E4%BF%A1%E3%80%81%E5%AD%98%E5%82%A8%E6%9D%BF%E5%9D%97%E5%A4%A7%E6%B6%A8&sa=fyb_news&rsv_dl=fyb_news",
+      "hot": "656.25万"
     }
   ]
 }
