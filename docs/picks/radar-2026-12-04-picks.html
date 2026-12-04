@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#c96845">
+<link rel="manifest" href="../manifest.json">
+<link rel="icon" href="../icon.svg">
+<title>radar-2026-12-04-picks · 信息差雷达</title>
+<style>
+:root{
+  color-scheme:light;
+  --paper:#f7f4ef;
+  --paper-deep:#eee9e1;
+  --surface:#fffdfa;
+  --surface-soft:#fbf8f3;
+  --ink:#2f2a26;
+  --ink-soft:#766d65;
+  --line:#e6dfd6;
+  --line-strong:#d8cec3;
+  --accent:#c96845;
+  --accent-deep:#a94f32;
+  --accent-soft:#f5e5dc;
+  --shadow:0 18px 50px rgba(72,53,39,.08),0 2px 8px rgba(72,53,39,.04);
+}
+*{box-sizing:border-box}
+html{background:var(--paper);scroll-behavior:smooth}
+body{
+  max-width:1080px;
+  margin:0 auto;
+  padding:28px clamp(18px,4vw,56px) 52px;
+  background:var(--paper);
+  color:var(--ink);
+  font-family:Inter,ui-sans-serif,system-ui,-apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  font-size:16px;
+  line-height:1.78;
+  word-break:break-word;
+  -webkit-font-smoothing:antialiased;
+}
+header{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:20px;
+  margin-bottom:30px;
+}
+header h1{
+  margin:0;
+  color:var(--ink);
+  font-size:1.05rem;
+  font-weight:700;
+  letter-spacing:.01em;
+  line-height:1.3;
+}
+nav{
+  display:flex;
+  flex-wrap:wrap;
+  gap:4px;
+  margin:0;
+  padding:4px;
+  background:rgba(255,253,250,.72);
+  border:1px solid var(--line);
+  border-radius:999px;
+  box-shadow:0 2px 7px rgba(72,53,39,.04);
+}
+nav a{
+  padding:5px 15px;
+  border:1px solid transparent;
+  border-radius:999px;
+  color:var(--ink-soft);
+  font-size:.88rem;
+  font-weight:600;
+  line-height:1.25;
+  text-decoration:none;
+  transition:background .18s ease,color .18s ease,border-color .18s ease;
+}
+nav a:hover{color:var(--accent-deep);background:var(--accent-soft)}
+nav a.on{background:var(--accent);border-color:var(--accent);color:#fffaf6}
+main{
+  min-height:360px;
+  padding:clamp(24px,5vw,58px);
+  background:var(--surface);
+  border:1px solid rgba(216,206,195,.72);
+  border-radius:24px;
+  box-shadow:var(--shadow);
+}
+h1,h2,h3{color:var(--ink);text-wrap:balance}
+main h1{
+  margin:0 0 1.35rem;
+  font-family:Georgia,"Songti SC","Noto Serif CJK SC",serif;
+  font-size:clamp(1.8rem,3vw,2.45rem);
+  font-weight:600;
+  letter-spacing:-.025em;
+  line-height:1.28;
+}
+h2{
+  display:flex;
+  align-items:center;
+  gap:11px;
+  margin:2.35rem 0 .9rem;
+  padding-bottom:.62rem;
+  border-bottom:1px solid var(--line);
+  font-size:1.16rem;
+  font-weight:700;
+  letter-spacing:-.01em;
+  line-height:1.4;
+}
+h2::before{
+  width:5px;
+  height:1.05em;
+  flex:0 0 5px;
+  border-radius:999px;
+  background:var(--accent);
+  content:"";
+}
+h3{
+  margin:1.5rem 0 .45rem;
+  font-size:1rem;
+  font-weight:700;
+  line-height:1.55;
+}
+p{margin:.72rem 0}
+a{color:var(--accent-deep);text-decoration-thickness:1px;text-underline-offset:3px}
+a:hover{color:var(--accent);text-decoration-thickness:2px}
+blockquote{
+  margin:0 0 1.8rem;
+  padding:12px 16px;
+  background:var(--accent-soft);
+  border:1px solid #edcfc1;
+  border-left:4px solid var(--accent);
+  border-radius:0 12px 12px 0;
+  color:#70574c;
+  font-size:.93rem;
+}
+li{margin:7px 0;padding-left:3px}
+li::marker{color:var(--accent);font-weight:700}
+ul,ol{padding-left:24px}
+strong{color:var(--ink);font-weight:750}
+code{
+  padding:.14em .42em;
+  background:var(--paper-deep);
+  border:1px solid var(--line);
+  border-radius:5px;
+  color:var(--accent-deep);
+  font-size:.9em;
+}
+hr{margin:2.2rem 0;border:0;border-top:1px solid var(--line)}
+footer{
+  margin:24px 6px 0;
+  padding-top:16px;
+  color:var(--ink-soft);
+  border-top:1px solid var(--line-strong);
+  font-size:.78rem;
+  letter-spacing:.01em;
+  text-align:center;
+}
+.meta{margin:-.55rem 0 2rem;color:var(--ink-soft);font-size:.85rem}
+.cover{
+  overflow:hidden;
+  margin:0 0 22px;
+  background:var(--surface);
+  border:1px solid rgba(216,206,195,.72);
+  border-radius:24px;
+  box-shadow:var(--shadow);
+}
+.cover img{
+  display:block;
+  width:100%;
+  aspect-ratio:16/9;
+  object-fit:cover;
+}
+@media (max-width:700px){
+  body{padding:18px 12px 32px;font-size:15px}
+  header{align-items:flex-start;flex-direction:column;gap:12px;margin:0 4px 18px}
+  nav{width:100%}
+  nav a{flex:1;text-align:center}
+  .cover{margin-bottom:14px;border-radius:18px}
+  main{padding:24px 20px;border-radius:18px}
+  main h1{font-size:1.8rem}
+  h2{margin-top:2rem}
+}
+</style></head>
+<body>
+<header><h1>📡 信息差雷达</h1><nav><a href="../index.html">今日</a><a href="../archive.html" class=on>归档</a></nav></header>
+
+<main><h1>今日精选 · 2026-12-04</h1>
+<blockquote>私人编辑 · 画像: 职业与工作/学习成长/投资理财 · 模式: LLM 精选 · 数据时间: 2026-12-04T12:30:43</blockquote>
+<h2>🎯 值得你看的 10 条</h2>
+<h3>1. [科技商业] 美国政府突发预警、九大科技巨头罕见联署：AI 正在终结互联网的「十年换锁期」</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: AI 对 RSA/ECC 等公钥加密的威胁已从理论走向产业共识，九大巨头联署意味着 HTTPS/SSH 的迁移窗口被压缩，直接影响每个开发者的技术选型与安全架构。</li>
+<li><strong>可行动作</strong>: 把「后量子密码迁移」列入学习主题，关注团队所用 TLS 库/证书链是否已支持 PQC 混合密钥交换</li>
+<li><strong>来源</strong>: Readhub · <a href="https://www.mittrchina.com/news/detail/17337" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h3>2. [科技商业] 突发：Anthropic、OpenAI等八大科技巨头罕见联合声明，HTTPS、SSH背后加密方法恐被破解</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: 与上条为同一强信号的多源交叉，补充了具体受影响协议与厂商立场，信息差强度高。</li>
+<li><strong>可行动作</strong>: 仅观察，与上条合并阅读</li>
+<li><strong>来源</strong>: 36氪24h热榜 · <a href="https://www.36kr.com/p/4096230457262848" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h3>3. [财经] 营收增长失速！OpenAI 11月年化收入500亿美元，比预期少20%</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: AI 龙头营收低于内部预期 20%，是「AI 信仰松动」的核心数据点，直接牵动算力/芯片/Neocloud 估值链条，对投资判断价值极高。</li>
+<li><strong>可行动作</strong>: 复盘持仓中 AI 算力链敞口，关注后续 Neocloud 与芯片股财报指引</li>
+<li><strong>来源</strong>: 华尔街见闻 · <a href="https://wallstreetcn.com/articles/3787342" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h3>4. [财经·海外] Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: 海外视角交叉验证 OpenAI 营收不及预期如何传导至 Neocloud 与芯片股，给出可跟踪的具体标的类别。</li>
+<li><strong>可行动作</strong>: 仅观察，记录 Neocloud 板块作为 AI 资本开支的先行指标</li>
+<li><strong>来源</strong>: CNBC Markets · <a href="https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h3>5. [财经] 首度公开听证！黄仁勋“再战”国会，会后特朗普“态度松动”，Warren提出“拆分英伟达”</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: 英伟达面临拆分提议与芯片走私指控，是算力龙头最大的政策尾部风险，多源（BBC/TechCrunch/CNBC）同时报道=强信号。</li>
+<li><strong>可行动作</strong>: 关注英伟达监管进展，评估政策风险对算力板块估值的折价影响</li>
+<li><strong>来源</strong>: 华尔街见闻 · <a href="https://wallstreetcn.com/articles/3787316" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h3>6. [科技数码] MiniMax 旗舰模型 M4 发布：长程编码性能明显提升，适配华为 950DT 及平头哥真武 M890 等国产芯片</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: 国产大模型在长程编码上追进且适配国产芯片，对开发者选型与国产算力生态判断都有直接参考价值。</li>
+<li><strong>可行动作</strong>: 在编码类任务上实测 M4 与现有模型对比，评估是否可替换日常开发工作流</li>
+<li><strong>来源</strong>: IT之家 · <a href="https://m.ithome.com/html/1036619.htm" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h3>7. [科技商业] DeepSeek改写规则，不是所有模型都能开源</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: 开源许可策略变化会直接影响开发者能否商用与二次分发，属于容易被忽略但影响长期技术选型的规则性变化。</li>
+<li><strong>可行动作</strong>: 核查团队所用开源模型的许可证条款，避免商用合规风险</li>
+<li><strong>来源</strong>: 36氪24h热榜 · <a href="https://www.36kr.com/p/4097103784330247" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h3>8. [科技商业] 独家｜字节Seed首次分享大模型技术思考和路线</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: 一线大模型团队公开技术路线，是理解国内模型演进方向与职业机会（招聘/技能）的高信息密度材料。</li>
+<li><strong>可行动作</strong>: 精读并提炼其技术路线要点，作为学习主题与求职谈资</li>
+<li><strong>来源</strong>: 36氪24h热榜 · <a href="https://www.36kr.com/p/4096279477109254" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h3>9. [技术趋势] Agent Harness 也有 benchmark：评分榜与评测工作台现状</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: Agent 工程化评测是当前落地最缺的一环，对做 Agent 开发的用户可直接复用方法论。</li>
+<li><strong>可行动作</strong>: 收藏并对照搭建自己的 Agent 评测基线</li>
+<li><strong>来源</strong>: 掘金热文 · <a href="https://juejin.cn/post/7712786049819377664" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h3>10. [新闻时政] 经纬度｜不能只看见岗位替代，看不见 AI 带来的就业重构</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: 从就业结构而非岗位替代角度分析 AI 影响，对职业规划与技能投资方向有长期参考价值。</li>
+<li><strong>可行动作</strong>: 仅观察，提炼对自身技能组合的启示</li>
+<li><strong>来源</strong>: 澎湃热榜 · <a href="https://www.thepaper.cn/newsDetail_forward_34613757" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h2>📉 排除说明</h2>
+<p>排除了明星八卦与 AI 蹭词热搜（娜扎、谢娜盗图）、纯行情播报与雪球投资感悟、航展/枪械等军事猎奇、以及同一加密恐慌与黄仁勋听证会的重复条目。</p>
+<h2>📖 深读摘要</h2>
+<h3>1. 美国政府突发预警、九大科技巨头罕见联署：AI 正在终结互联网的「十年换锁期」</h3>
+<h3>摘要</h3>
+<p>文章围绕美国NSA突发预警、九大科技巨头罕见联署支持后量子密码迁移一事展开，核心是AI正在加速发现现行公钥密码体系的数学弱点，使全球“换锁”节奏被迫提前。原文梳理了互联网依赖RSA和椭圆曲线密码的底层逻辑、NIST已发布的后量子密码标准（以格密码为主），以及Anthropic等前沿AI实验室近期在格密码和计算复杂度上的研究进展。同时指出，公开成果目前仍属“银河算法”级别，未真正攻破现行加密，真正引发警报的是尚未公开的机密发现。文章还讨论了政府与AI公司闭门通报引发的透明度争议。</p>
+<h3>为什么重要</h3>
+<p>对关注科技与投资的人来说，这条消息提示“密码敏捷性”和PQC迁移可能成为未来数年网络安全与基础设施的确定性支出方向；对个人而言，理解RSA/ECC与格密码的替换逻辑，有助于判断数字资产和加密通信的长期风险边界。</p>
+<h3>值得记住</h3>
+<p>关键机制：NIST 2024年8月发布的首批后量子密码标准中，主力密钥封装ML-KEM和主力签名ML-DSA均基于格密码，过渡期业内采用“传统椭圆曲线+格密码”混合部署，以降低单点被攻破的风险。</p>
+<hr>
+<h3>2. 突发：Anthropic、OpenAI等八大科技巨头罕见联合声明，HTTPS、SSH背后加密方法恐被破解</h3>
+<h3>摘要</h3>
+<p>Anthropic、OpenAI、谷歌、苹果、亚马逊、Cloudflare、微软、甲骨文八大科技巨头罕见联合发布声明，支持美国国家安全局（NSA）的紧急公告，呼吁全行业加速向后量子密码标准迁移。声明指出，当前公钥加密技术虽未被破解，但一旦具备容错能力的量子计算机出现再行动，后果将是灾难性的。HTTPS、SSH等日常依赖的加密方法正面临“先存后破”的潜在威胁。</p>
+<h3>为什么重要</h3>
+<p>对从事技术或数字化工作的你，这意味着现有系统与产品的加密基础设施需要提前规划迁移路径；对关注投资理财的你，后量子密码（PQC）相关安全产业可能成为长期主题，但需警惕概念炒作，关注实际落地节奏。</p>
+<h3>值得记住</h3>
+<p>“先存后破”：攻击者可能现在截获并存储加密数据，等量子计算机成熟后再解密——因此迁移的紧迫性不在于“今天被破解”，而在于“今天的数据未来会被破解”。</p>
+<hr>
+<h3>3. 营收增长失速！OpenAI 11月年化收入500亿美元，比预期少20%</h3>
+<h3>摘要</h3>
+<p>OpenAI 11月年化收入约500亿美元，与9月底基本持平，比第四季度内部预期低近20%，增长在第三季度末后陷入停滞。主因是GPT-6.2市场反响平淡，叠加token价格与使用量“量价齐跌”，企业客户支出停滞。公司同时面临Anthropic的竞争压力、2026年预计450亿美元现金消耗以及约7500亿美元算力承诺，明年IPO计划因此承压。</p>
+<h3>为什么重要</h3>
+<p>如果你关注科技行业或投资理财，这是观察AI商业化真实温度的关键信号：OpenAI是整个AI算力链的“锚定租户”，其增长失速会传导至英伟达、甲骨文及云厂商的资本回报预期；对职场人而言，也提示AI工具市场的竞争格局和价格战正在加速演化。</p>
+<h3>值得记住</h3>
+<p>OpenAI当前token价格约0.42美元/百万token，已低于高盛测算的0.44美元（仅覆盖折旧和运营成本）和0.67美元（实现15%回报）两个盈亏平衡门槛——即“卖得越多、越难赚钱”的价格结构已经出现。</p></main>
+<footer>自动生成 · 数据来自公开信息源 · 仅供个人学习研究，不构成投资建议</footer>
+</body></html>
