@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#c96845">
+<link rel="manifest" href="../manifest.json">
+<link rel="icon" href="../icon.svg">
+<title>radar-2026-12-05 · 信息差雷达</title>
+<style>
+:root{
+  color-scheme:light;
+  --paper:#f7f4ef;
+  --paper-deep:#eee9e1;
+  --surface:#fffdfa;
+  --surface-soft:#fbf8f3;
+  --ink:#2f2a26;
+  --ink-soft:#766d65;
+  --line:#e6dfd6;
+  --line-strong:#d8cec3;
+  --accent:#c96845;
+  --accent-deep:#a94f32;
+  --accent-soft:#f5e5dc;
+  --shadow:0 18px 50px rgba(72,53,39,.08),0 2px 8px rgba(72,53,39,.04);
+}
+*{box-sizing:border-box}
+html{background:var(--paper);scroll-behavior:smooth}
+body{
+  max-width:1080px;
+  margin:0 auto;
+  padding:28px clamp(18px,4vw,56px) 52px;
+  background:var(--paper);
+  color:var(--ink);
+  font-family:Inter,ui-sans-serif,system-ui,-apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  font-size:16px;
+  line-height:1.78;
+  word-break:break-word;
+  -webkit-font-smoothing:antialiased;
+}
+header{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:20px;
+  margin-bottom:30px;
+}
+header h1{
+  margin:0;
+  color:var(--ink);
+  font-size:1.05rem;
+  font-weight:700;
+  letter-spacing:.01em;
+  line-height:1.3;
+}
+nav{
+  display:flex;
+  flex-wrap:wrap;
+  gap:4px;
+  margin:0;
+  padding:4px;
+  background:rgba(255,253,250,.72);
+  border:1px solid var(--line);
+  border-radius:999px;
+  box-shadow:0 2px 7px rgba(72,53,39,.04);
+}
+nav a{
+  padding:5px 15px;
+  border:1px solid transparent;
+  border-radius:999px;
+  color:var(--ink-soft);
+  font-size:.88rem;
+  font-weight:600;
+  line-height:1.25;
+  text-decoration:none;
+  transition:background .18s ease,color .18s ease,border-color .18s ease;
+}
+nav a:hover{color:var(--accent-deep);background:var(--accent-soft)}
+nav a.on{background:var(--accent);border-color:var(--accent);color:#fffaf6}
+main{
+  min-height:360px;
+  padding:clamp(24px,5vw,58px);
+  background:var(--surface);
+  border:1px solid rgba(216,206,195,.72);
+  border-radius:24px;
+  box-shadow:var(--shadow);
+}
+h1,h2,h3{color:var(--ink);text-wrap:balance}
+main h1{
+  margin:0 0 1.35rem;
+  font-family:Georgia,"Songti SC","Noto Serif CJK SC",serif;
+  font-size:clamp(1.8rem,3vw,2.45rem);
+  font-weight:600;
+  letter-spacing:-.025em;
+  line-height:1.28;
+}
+h2{
+  display:flex;
+  align-items:center;
+  gap:11px;
+  margin:2.35rem 0 .9rem;
+  padding-bottom:.62rem;
+  border-bottom:1px solid var(--line);
+  font-size:1.16rem;
+  font-weight:700;
+  letter-spacing:-.01em;
+  line-height:1.4;
+}
+h2::before{
+  width:5px;
+  height:1.05em;
+  flex:0 0 5px;
+  border-radius:999px;
+  background:var(--accent);
+  content:"";
+}
+h3{
+  margin:1.5rem 0 .45rem;
+  font-size:1rem;
+  font-weight:700;
+  line-height:1.55;
+}
+p{margin:.72rem 0}
+a{color:var(--accent-deep);text-decoration-thickness:1px;text-underline-offset:3px}
+a:hover{color:var(--accent);text-decoration-thickness:2px}
+blockquote{
+  margin:0 0 1.8rem;
+  padding:12px 16px;
+  background:var(--accent-soft);
+  border:1px solid #edcfc1;
+  border-left:4px solid var(--accent);
+  border-radius:0 12px 12px 0;
+  color:#70574c;
+  font-size:.93rem;
+}
+li{margin:7px 0;padding-left:3px}
+li::marker{color:var(--accent);font-weight:700}
+ul,ol{padding-left:24px}
+strong{color:var(--ink);font-weight:750}
+code{
+  padding:.14em .42em;
+  background:var(--paper-deep);
+  border:1px solid var(--line);
+  border-radius:5px;
+  color:var(--accent-deep);
+  font-size:.9em;
+}
+hr{margin:2.2rem 0;border:0;border-top:1px solid var(--line)}
+footer{
+  margin:24px 6px 0;
+  padding-top:16px;
+  color:var(--ink-soft);
+  border-top:1px solid var(--line-strong);
+  font-size:.78rem;
+  letter-spacing:.01em;
+  text-align:center;
+}
+.meta{margin:-.55rem 0 2rem;color:var(--ink-soft);font-size:.85rem}
+.cover{
+  overflow:hidden;
+  margin:0 0 22px;
+  background:var(--surface);
+  border:1px solid rgba(216,206,195,.72);
+  border-radius:24px;
+  box-shadow:var(--shadow);
+}
+.cover img{
+  display:block;
+  width:100%;
+  aspect-ratio:16/9;
+  object-fit:cover;
+}
+@media (max-width:700px){
+  body{padding:18px 12px 32px;font-size:15px}
+  header{align-items:flex-start;flex-direction:column;gap:12px;margin:0 4px 18px}
+  nav{width:100%}
+  nav a{flex:1;text-align:center}
+  .cover{margin-bottom:14px;border-radius:18px}
+  main{padding:24px 20px;border-radius:18px}
+  main h1{font-size:1.8rem}
+  h2{margin-top:2rem}
+}
+</style></head>
+<body>
+<header><h1>📡 信息差雷达</h1><nav><a href="../index.html">今日</a><a href="../archive.html" class=on>归档</a></nav></header>
+
+<main><h1>信息差雷达日报 · 2026-12-05</h1>
+<blockquote>数据时间: 2026-12-05T05:40:01 · 新增 392 / 变化 60 / 告警 165 · 自动生成(0 成本模式)</blockquote>
+<h2>🚨 告警信号</h2>
+<ul>
+<li>[舆情热点] <a href="https://www.zhihu.com/question/2112199119024427845" target="_blank" rel="noopener">谷歌突然宣布淘汰 P-256 CA 证书，只留下三个多月的迁移时间，为什么会这样？AI 到底发现了什么？</a> — 命中关键词 ai</li>
+<li>[舆情热点] <a href="https://www.zhihu.com/question/2112231007864803989" target="_blank" rel="noopener">怎么看 OpenAI 业绩暴雷不及预期，2026 Q4 营收比预期低了 20%，连续两月没增长？</a> — 命中关键词 ai</li>
+<li>[舆情热点] <a href="https://www.baidu.com/s?wd=%E5%85%A8%E7%90%83%E9%A6%96%E8%89%98%E3%80%81%E5%88%B7%E6%96%B0%E7%BA%AA%E5%BD%95%EF%BC%81%E5%A4%9A%E9%A2%86%E5%9F%9F%E8%8E%B7%E6%96%B0%E7%AA%81%E7%A0%B4&amp;sa=fyb_news&amp;rsv_dl=fyb_news" target="_blank" rel="noopener">全球首艘、刷新纪录！多领域获新突破</a> — 命中关键词 突破</li>
+<li>[舆情热点] <a href="https://www.baidu.com/s?wd=%E9%92%9F%E5%8D%97%E5%B1%B1%EF%BC%9AAI%E4%BC%AA%E9%80%A0%E6%88%91%E7%9A%84%E5%A3%B0%E9%9F%B3%E3%80%81%E6%88%91%E7%9A%84%E6%A0%B7%E5%AD%90&amp;sa=fyb_news&amp;rsv_dl=fyb_news" target="_blank" rel="noopener">钟南山：AI伪造我的声音、我的样子</a> — 命中关键词 ai</li>
+<li>[舆情热点] <a href="https://www.bilibili.com/video/av117727100476138/" target="_blank" rel="noopener">在B站就能玩到的爆破和搜打撤，点击即玩！【B站AI创造公开赛】</a> — 命中关键词 ai</li>
+<li>[财经] <a href="https://wallstreetcn.com/articles/3787343" target="_blank" rel="noopener">AI交易再受冲击，芯片股杀跌拖垮纳指，英伟达重挫8%，黄金走V，比特币跌破5万关口</a> — 命中关键词 ai；优先领域</li>
+<li>[财经] <a href="https://wallstreetcn.com/articles/3787396" target="_blank" rel="noopener">英伟达推迟提交季报，发现财务内控“存在重大缺陷”，股价重挫“几乎抹去黄仁勋复职涨幅”</a> — 优先领域</li>
+<li>[财经] <a href="https://wallstreetcn.com/articles/3787395" target="_blank" rel="noopener">美国11月非农远逊预期！就业人数下降0.6万人，前两月合计下修7.8万人，美债收益率走低</a> — 优先领域</li>
+<li>[财经] <a href="https://wallstreetcn.com/articles/3787400" target="_blank" rel="noopener">非农负增长未改下周加息预判、市场不再预期50基点加息！“新美联储通讯社”：就业令人困惑，通胀仍是焦点</a> — 命中关键词 加息；优先领域</li>
+<li>[财经] <a href="https://wallstreetcn.com/articles/3787388" target="_blank" rel="noopener">特斯拉FSD在中国大陆正式推送：首批适配10款车型</a> — 优先领域</li>
+<li>[财经] <a href="https://wallstreetcn.com/articles/3787338" target="_blank" rel="noopener">A股全天放量调整，创业板跌超4%，白酒逆势大涨，算力硬件齐跌，恒科指跌超1%，MiniMax涨幅收窄至17%</a> — 优先领域</li>
+<li>[财经] <a href="https://wallstreetcn.com/articles/3787411" target="_blank" rel="noopener">华尔街见闻早餐FM-Radio \| 2026年12月5日</a> — 优先领域</li>
+<li>[科技商业] <a href="https://www.36kr.com/p/4097547031168005" target="_blank" rel="noopener">AI能破解密码了？我的财产和隐私都要打水漂了吗？</a> — 命中关键词 ai</li>
+<li>[科技商业] <a href="https://www.36kr.com/p/4097710604322051" target="_blank" rel="noopener">陶哲轩国会演讲预警，当AI解开黎曼猜想，人类最后只剩这两个字</a> — 命中关键词 ai</li>
+<li>[科技商业] <a href="https://www.36kr.com/p/4097782067102721" target="_blank" rel="noopener">AI 已经能「开盒」所有人</a> — 命中关键词 ai</li>
+<li>[科技商业] <a href="https://www.mittrchina.com/news/detail/17338" target="_blank" rel="noopener">Gingko 拿下自动化实验室大单，AI 制药催生了一门新生意</a> — 命中关键词 ai</li>
+<li>[科技商业] <a href="https://openai.com/index/expanding-ai-access-california-government" target="_blank" rel="noopener">Expanding AI access for California’s public servants</a> — 命中关键词 ai</li>
+<li>[科技商业] <a href="https://www.gelonghui.com/live/2795906" target="_blank" rel="noopener">五角大楼首席技术官：美国超六成 AI 词元用在中国开源 AI 模型上</a> — 命中关键词 ai</li>
+<li>[科技商业] <a href="https://www.ithome.com/1/037/338.htm" target="_blank" rel="noopener">Anthropic 回应 OpenAI「AI 限速」倡议：仍难以遏制前沿 AI 风险</a> — 命中关键词 ai</li>
+<li>[科技商业] <a href="https://wallstreetcn.com/articles/3787413" target="_blank" rel="noopener">营收不及预期，OpenAI 急了：上市前夕放弃「拉新」，全力拼营收</a> — 命中关键词 ai</li>
+<li>[科技商业] <a href="https://www.gelonghui.com/live/2795900" target="_blank" rel="noopener">美国当局警示 AI 威胁，谷歌与 Mozilla 拟淘汰主流加密标准 P-256</a> — 命中关键词 ai</li>
+<li>[科技商业] <a href="https://bydrug.pharmcube.com/news/detail/bcb0ed2d13cd404da4821ac1b614a694" target="_blank" rel="noopener">初创公司 Aikido Security 融资 3.7 亿美元，估值 40 亿美元</a> — 命中关键词 ai/融资</li>
+<li>[科技数码] <a href="https://m.ithome.com/html/1037126.htm" target="_blank" rel="noopener">华为全新手表系列首销新纪录：消息称 WATCH Air 首销半日破 3 万台</a> — 命中关键词 ai</li>
+<li>[技术趋势] <a href="https://juejin.cn/post/7715067232682770474" target="_blank" rel="noopener">MiniMaxM4不用试了，已经用不起了！</a> — 优先领域</li>
+<li>[技术趋势] <a href="https://juejin.cn/post/7714979094500737059" target="_blank" rel="noopener">2027 年初，uni-app 官方停更，老项目该何去何从？</a> — 优先领域</li>
+<li>[技术趋势] <a href="https://github.com/BitterSecurity/Decepticon" target="_blank" rel="noopener">BitterSecurity / Decepticon</a> — 优先领域</li>
+<li>[技术趋势] <a href="https://github.com/BitterSecurity/Decepticon" target="_blank" rel="noopener">BitterSecurity/Decepticon</a> — 优先领域</li>
+<li>[技术趋势] <a href="https://github.com/ashwnn/pulse" target="_blank" rel="noopener">Show HN: Pulse – Give your AI harnesses subscription usage context</a> — 命中关键词 ai；优先领域</li>
+<li>[技术趋势] <a href="https://sfist.com/2026/12/04/sf-leaders-push-to-restrict-ai-labs-in-industrial-districts-after-anthropic-signs-new-lease/" target="_blank" rel="noopener">SF supe weighing limits on AI labs in indu. districts after new Anthropic lease</a> — 命中关键词 ai；优先领域</li>
+<li>[技术趋势] <a href="https://aeon.co/essays/programming-existed-before-code-it-will-survive-ai-too" target="_blank" rel="noopener">What Was Coding?</a> — 优先领域</li>
+<li>[技术趋势] <a href="https://dani.danlab.dev" target="_blank" rel="noopener">Show HN: Dani, a team of AI agents that works on your own computer</a> — 命中关键词 ai/agent；优先领域</li>
+<li>[技术趋势] <a href="https://weft.zip" target="_blank" rel="noopener">Show HN: Weft – A Harness for Creating</a> — 优先领域</li>
+<li>[技术趋势] <a href="https://www.youtube.com/watch?v=Z6_ENp_fO_Y" target="_blank" rel="noopener">Working as Intended – A pivotal moment in AI music creation?</a> — 命中关键词 ai；优先领域</li>
+<li>[技术趋势] <a href="https://www.wired.com/story/like-being-friends-with-your-drug-dealer-inside-aa-for-ai/" target="_blank" rel="noopener">&#x27;Like Being Friends with Your Drug Dealer&#x27;: Inside AA for AI</a> — 命中关键词 ai；优先领域</li>
+<li>[技术趋势] <a href="https://www.latimes.com/business/story/2026-12-04/openai-growth-stalls-reigniting-fears-about-ai-boom" target="_blank" rel="noopener">OpenAI growth stalls, reigniting fears about the AI boom</a> — 命中关键词 ai；优先领域</li>
+<li>[技术趋势] <a href="https://fortune.com/2026/12/04/toothpaste-rally-consumer-staples-ai-selloff-buffett-indicator/" target="_blank" rel="noopener">Wall St has new name for dotcom-bubble-bursting playbook: &#x27;The toothpaste rally&#x27;</a> — 优先领域</li>
+<li>[技术趋势] <a href="https://www.bloomberg.com/news/articles/2026-12-04/bitcoin-slides-below-50-000-on-ai-driven-encryption-fears" target="_blank" rel="noopener">Bitcoin Tumbles Below $42,000 on AI-Driven Encryption Fears</a> — 命中关键词 ai；优先领域</li>
+<li>[技术趋势] <a href="https://news.ycombinator.com/item?id=50770092" target="_blank" rel="noopener">Nameless.is an AI</a> — 命中关键词 ai；优先领域</li>
+<li>[技术趋势] <a href="https://l.meta.ai/?u=https%3A%2F%2Faddons.mozilla.org%2Fen-US%2Ffirefox%2Faddon%2Fyt-keys-for-streaming%2F&amp;h=AUCPzxwMO-Z5JwCkJfepFUJsuW2qQra0XzeWegPy5e8uDNjJax-fax3VpsATfvGEKwVAFEX4hFKnnuvwpZJ5yThiENgVCfUEHxvg3KzRp9OtlK720IZq8w" target="_blank" rel="noopener">YT Keys for Streaming Keyboard Shortcuts for Netflix and Prime Video</a> — 优先领域</li>
+<li>[技术趋势] <a href="https://www.reuters.com/legal/litigation/texas-supreme-court-says-state-law-allows-ai-generated-deposition-transcripts-2026-12-04/" target="_blank" rel="noopener">Texas Supreme Court says state law allows AI-generated deposition transcripts</a> — 命中关键词 ai；优先领域</li>
+</ul>
+<h2>🔥 热度 TOP15</h2>
+<ul>
+<li>[舆情热点] <a href="https://www.baidu.com/s?wd=%E4%BB%8E%E5%85%9A%E6%80%A7%E5%85%A5%E6%89%8B+%E6%8A%93%E4%BD%8F%E4%BD%9C%E9%A3%8E%E9%97%AE%E9%A2%98%E6%9C%AC%E8%B4%A8&amp;sa=fyb_news&amp;rsv_dl=fyb_news" target="_blank" rel="noopener">从党性入手 抓住作风问题本质</a> · 热度 790.47万</li>
+<li>[舆情热点] <a href="https://www.baidu.com/s?wd=%E9%9A%A7%E9%81%93%E8%B5%B7%E7%81%AB%E8%AF%A5%E5%A6%82%E4%BD%95%E9%80%83%E7%94%9F&amp;sa=fyb_news&amp;rsv_dl=fyb_news" target="_blank" rel="noopener">隧道起火该如何逃生</a> · 热度 780.91万</li>
+<li>[舆情热点] <a href="https://www.baidu.com/s?wd=%E5%88%AB%E8%AE%A9%E6%AF%9B%E5%AD%A9%E5%AD%90%E7%9A%84%E4%BE%BF%E5%88%A9%E5%95%83%E5%99%AC%E7%9C%9F%E5%AD%A9%E5%AD%90%E7%9A%84%E6%9D%83%E7%9B%8A&amp;sa=fyb_news&amp;rsv_dl=fyb_news" target="_blank" rel="noopener">别让毛孩子的便利啃噬真孩子的权益</a> · 热度 771.29万</li>
+<li>[舆情热点] <a href="https://www.baidu.com/s?wd=%E5%85%A8%E7%90%83%E9%A6%96%E8%89%98%E3%80%81%E5%88%B7%E6%96%B0%E7%BA%AA%E5%BD%95%EF%BC%81%E5%A4%9A%E9%A2%86%E5%9F%9F%E8%8E%B7%E6%96%B0%E7%AA%81%E7%A0%B4&amp;sa=fyb_news&amp;rsv_dl=fyb_news" target="_blank" rel="noopener">全球首艘、刷新纪录！多领域获新突破</a> · 热度 761.76万</li>
+<li>[舆情热点] <a href="https://www.baidu.com/s?wd=%E9%92%9F%E5%8D%97%E5%B1%B1%EF%BC%9AAI%E4%BC%AA%E9%80%A0%E6%88%91%E7%9A%84%E5%A3%B0%E9%9F%B3%E3%80%81%E6%88%91%E7%9A%84%E6%A0%B7%E5%AD%90&amp;sa=fyb_news&amp;rsv_dl=fyb_news" target="_blank" rel="noopener">钟南山：AI伪造我的声音、我的样子</a> · 热度 752.24万</li>
+<li>[舆情热点] <a href="https://www.baidu.com/s?wd=%E6%B2%88%E6%B5%B7%E9%AB%98%E9%80%9F%E8%B5%B7%E7%81%AB%E8%B4%A7%E8%BD%A6%E5%8F%B8%E6%9C%BA%E5%B7%B2%E8%A2%AB%E6%8E%A7%E5%88%B6&amp;sa=fyb_news&amp;rsv_dl=fyb_news" target="_blank" rel="noopener">沈海高速起火货车司机已被控制</a> · 热度 742.63万</li>
+<li>[舆情热点] <a href="https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E8%88%AA%E5%B1%95%E7%8E%B0%E6%9C%80%E8%90%8C%E5%BA%A7%E9%A9%BE&amp;sa=fyb_news&amp;rsv_dl=fyb_news" target="_blank" rel="noopener">中国航展现最萌座驾</a> · 热度 733.06万</li>
+<li>[舆情热点] <a href="https://www.baidu.com/s?wd=%E7%A6%8F%E5%BB%BA%E9%9A%A7%E9%81%93%E4%BA%8B%E6%95%85%E6%AD%BB%E8%80%85%E4%B8%BB%E8%A6%81%E4%B8%BA%E5%A4%A7%E5%B7%B4%E8%BD%A6%E4%BA%BA%E5%91%98&amp;sa=fyb_news&amp;rsv_dl=fyb_news" target="_blank" rel="noopener">福建隧道事故死者主要为大巴车人员</a> · 热度 723.30万</li>
+<li>[舆情热点] <a href="https://www.baidu.com/s?wd=%E5%8D%8E%E4%BA%BA%E5%8E%A8%E5%B8%88%E7%BA%BD%E7%BA%A6%E5%9C%B0%E9%93%81%E8%A2%AB%E6%AE%B4%E6%89%93+%E5%B7%B2%E5%AE%A3%E5%91%8A%E8%BA%AB%E4%BA%A1&amp;sa=fyb_news&amp;rsv_dl=fyb_news" target="_blank" rel="noopener">华人厨师纽约地铁被殴打 已宣告身亡</a> · 热度 713.89万</li>
+<li>[舆情热点] <a href="https://www.baidu.com/s?wd=%E5%B0%96%E5%8F%AB%E4%B9%8B%E5%A4%9C%E7%A5%9E%E4%BB%99%E6%89%93%E6%9E%B6&amp;sa=fyb_news&amp;rsv_dl=fyb_news" target="_blank" rel="noopener">尖叫之夜神仙打架</a> · 热度 704.73万</li>
+<li>[舆情热点] <a href="https://www.baidu.com/s?wd=%E6%B7%B7%E5%9B%A2%E4%B8%96%E7%95%8C%E6%9D%AF%EF%BC%9A%E6%97%A5%E6%9C%ACvs%E9%9F%A9%E5%9B%BD&amp;sa=fyb_news&amp;rsv_dl=fyb_news" target="_blank" rel="noopener">混团世界杯：日本vs韩国</a> · 热度 694.95万</li>
+<li>[舆情热点] <a href="https://www.baidu.com/s?wd=%E6%97%A5%E5%B8%B8%E6%8E%A5%E8%A7%A6%E8%B4%AD%E7%89%A9%E5%B0%8F%E7%A5%A8%E4%BC%9A%E8%87%B4%E7%99%8C%EF%BC%9F%E8%B0%A3%E8%A8%80&amp;sa=fyb_news&amp;rsv_dl=fyb_news" target="_blank" rel="noopener">日常接触购物小票会致癌？谣言</a> · 热度 685.13万</li>
+<li>[舆情热点] <a href="https://www.baidu.com/s?wd=%E7%94%B7%E5%AD%90%E8%87%AA%E6%B5%8BHIV%E9%98%B3%E6%80%A7%E9%9A%90%E7%9E%927%E5%B9%B4+%E6%AF%8D%E4%BA%B2%E5%B4%A9%E6%BA%83&amp;sa=fyb_news&amp;rsv_dl=fyb_news" target="_blank" rel="noopener">男子自测HIV阳性隐瞒7年 母亲崩溃</a> · 热度 675.65万</li>
+<li>[舆情热点] <a href="https://www.baidu.com/s?wd=%E5%92%B1%E5%AE%B6%E6%88%98%E6%9C%BA%E6%A0%B9%E6%9C%AC%E7%9C%8B%E4%B8%8D%E5%A4%9F%EF%BC%81%E7%BE%8E%E5%9B%BE%E6%9D%A5%E4%BA%86&amp;sa=fyb_news&amp;rsv_dl=fyb_news" target="_blank" rel="noopener">咱家战机根本看不够！美图来了</a> · 热度 665.49万</li>
+<li>[舆情热点] <a href="https://www.baidu.com/s?wd=%E6%AD%BC-35A%E5%BD%93%E7%9D%80%E5%85%A8%E5%9C%BA%E8%AE%B0%E8%80%85%E7%9A%84%E9%95%9C%E5%A4%B4%E9%9A%90%E8%BA%AB%E6%B6%88%E5%A4%B1&amp;sa=fyb_news&amp;rsv_dl=fyb_news" target="_blank" rel="noopener">歼-35A当着全场记者的镜头隐身消失</a> · 热度 656.18万</li>
+</ul>
+<h2>🆕 今日新增（按领域）</h2>
+<h3>舆情热点（15）</h3>
+<ul>
+<li><a href="https://s.weibo.com/weibo?q=%E7%96%91%E4%BC%BCVOGUE%E5%8F%A6%E4%B8%80%E4%B8%AA%E7%BC%96%E8%BE%91%E8%81%8A%E5%A4%A9%E8%AE%B0%E5%BD%95" target="_blank" rel="noopener">疑似VOGUE另一个编辑聊天记录</a> · 微博热搜榜</li>
+<li><a href="https://s.weibo.com/weibo?q=%E7%AC%AC%E4%B8%80%E6%AC%A1%E7%9C%8B%E5%88%B0%E6%8A%91%E9%83%81%E7%97%87%E5%8F%91%E7%97%85%E5%85%A8%E8%BF%87%E7%A8%8B" target="_blank" rel="noopener">第一次看到抑郁症发病全过程</a> · 微博热搜榜</li>
+<li><a href="https://s.weibo.com/weibo?q=%E5%BD%93%E5%89%8D%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E9%97%AE%E7%AD%94" target="_blank" rel="noopener">当前中国经济问答</a> · 微博热搜榜</li>
+<li><a href="https://s.weibo.com/weibo?q=%E6%8A%96%E9%9F%B3%E5%95%86%E5%9F%8E%E5%B9%B4%E7%BB%88%E7%8B%82%E6%AC%A2%E5%AD%A3%E5%A5%BD%E5%88%B8%E8%B6%85%E7%9C%81%E5%BF%83" target="_blank" rel="noopener">抖音商城年终狂欢季好券超省心</a> · 微博热搜榜</li>
+<li><a href="https://s.weibo.com/weibo?q=12%E5%B2%81%E5%B0%91%E5%B9%B4%E8%B8%A9%E6%96%AD%E5%8D%8E%E4%BA%BA%E5%8E%A8%E5%B8%88%E6%B0%94%E7%AE%A1" target="_blank" rel="noopener">12岁少年踩断华人厨师气管</a> · 微博热搜榜</li>
+<li><a href="https://s.weibo.com/weibo?q=%E5%B0%96%E5%8F%AB%E4%B9%8B%E5%A4%9C%E6%9D%A8%E7%B4%ABC%E4%BD%8D" target="_blank" rel="noopener">尖叫之夜杨紫C位</a> · 微博热搜榜</li>
+<li><a href="https://s.weibo.com/weibo?q=%E4%BD%93%E5%9D%9B" target="_blank" rel="noopener">体坛</a> · 微博热搜榜</li>
+<li><a href="https://s.weibo.com/weibo?q=%E6%B2%88%E6%B5%B7%E9%AB%98%E9%80%9F%E7%81%AB%E7%81%BE%E7%8E%B0%E5%9C%BA%E7%9B%91%E6%8E%A7%E7%94%BB%E9%9D%A2%E6%9B%9D%E5%85%89" target="_blank" rel="noopener">沈海高速火灾现场监控画面曝光</a> · 微博热搜榜</li>
+<li><a href="https://s.weibo.com/weibo?q=%E9%9A%A7%E9%81%93%E5%86%85%E6%AF%8F%E9%9A%94250%E7%B1%B3%E5%B0%B1%E6%9C%891%E6%9D%A1%E9%80%83%E7%94%9F%E9%80%9A%E9%81%93" target="_blank" rel="noopener">隧道内每隔250米就有1条逃生通道</a> · 微博热搜榜</li>
+<li><a href="https://s.weibo.com/weibo?q=%E7%A6%8F%E9%BC%8E%E9%9A%A7%E9%81%93%E4%BA%8B%E6%95%85%E6%9C%89%E5%8F%B8%E6%9C%BA%E5%B8%A66%E4%BA%BA%E9%80%83%E7%94%9F" target="_blank" rel="noopener">福鼎隧道事故有司机带6人逃生</a> · 微博热搜榜</li>
+<li><a href="https://s.weibo.com/weibo?q=%E5%B0%96%E5%8F%AB%E4%B9%8B%E5%A4%9C" target="_blank" rel="noopener">尖叫之夜</a> · 微博热搜榜</li>
+<li><a href="https://s.weibo.com/weibo?q=%E8%BE%A3%E5%A0%A1" target="_blank" rel="noopener">辣堡</a> · 微博热搜榜</li>
+</ul>
+<h3>新闻时政（15）</h3>
+<ul>
+<li><a href="https://www.thepaper.cn/newsDetail_forward_34624973" target="_blank" rel="noopener">言短意长｜提倡“晚十点不作业”，更要熔断心底的分数焦虑</a> · 澎湃热榜</li>
+<li><a href="https://www.thepaper.cn/newsDetail_forward_34625768" target="_blank" rel="noopener">德国前总理：美国在意分化欧洲，欧洲不能无条件顺从</a> · 澎湃热榜</li>
+<li><a href="https://www.thepaper.cn/newsDetail_forward_34625328" target="_blank" rel="noopener">疑似《封燕然山铭》私拓本现身拍卖预展，相关机构：会调查来源</a> · 澎湃热榜</li>
+<li><a href="https://www.thepaper.cn/newsDetail_forward_34624584" target="_blank" rel="noopener">证监会就《证券市场内幕交易案件行政处罚实施规则（征求意见稿）》征求意见</a> · 澎湃热榜</li>
+<li><a href="https://www.thepaper.cn/newsDetail_forward_34630503" target="_blank" rel="noopener">沈海高速一隧道发生事故致22死</a> · 澎湃热榜</li>
+<li><a href="https://www.thepaper.cn/newsDetail_forward_34624982" target="_blank" rel="noopener">国家文物局成功追索中国被盗文物</a> · 澎湃热榜</li>
+<li><a href="https://www.thepaper.cn/newsDetail_forward_34629890" target="_blank" rel="noopener">一架美F-16战机在霍尔木兹海峡附近坠毁</a> · 澎湃热榜</li>
+<li><a href="https://www.thepaper.cn/newsDetail_forward_34623244" target="_blank" rel="noopener">英法领导人涉俄通话记录引发风波，俄欧关系持续恶化</a> · 澎湃热榜</li>
+<li><a href="https://www.thepaper.cn/newsDetail_forward_34631204" target="_blank" rel="noopener">宁德福鼎隧道车辆着火事故已致26人死亡</a> · 澎湃热榜</li>
+<li><a href="https://www.thepaper.cn/newsDetail_forward_34630638" target="_blank" rel="noopener">“每天工作11小时，收入都寄回广东老家”，42岁华人厨师纽约下班途中遭青少年围殴后身亡</a> · 澎湃热榜</li>
+<li><a href="https://www.thepaper.cn/newsDetail_forward_34630047" target="_blank" rel="noopener">一周“纪”事 \| 坚决维护党的先进性和纯洁性</a> · 澎湃热榜</li>
+<li><a href="https://www.thepaper.cn/newsDetail_forward_34629889" target="_blank" rel="noopener">环球时报社评：美国议员洋相百出，并不只是笑料</a> · 澎湃热榜</li>
+</ul>
+<h3>财经（7）</h3>
+<ul>
+<li><a href="https://wallstreetcn.com/articles/3787343" target="_blank" rel="noopener">AI交易再受冲击，芯片股杀跌拖垮纳指，英伟达重挫8%，黄金走V，比特币跌破5万关口</a> · 华尔街见闻</li>
+<li><a href="https://wallstreetcn.com/articles/3787396" target="_blank" rel="noopener">英伟达推迟提交季报，发现财务内控“存在重大缺陷”，股价重挫“几乎抹去黄仁勋复职涨幅”</a> · 华尔街见闻</li>
+<li><a href="https://wallstreetcn.com/articles/3787395" target="_blank" rel="noopener">美国11月非农远逊预期！就业人数下降0.6万人，前两月合计下修7.8万人，美债收益率走低</a> · 华尔街见闻</li>
+<li><a href="https://wallstreetcn.com/articles/3787400" target="_blank" rel="noopener">非农负增长未改下周加息预判、市场不再预期50基点加息！“新美联储通讯社”：就业令人困惑，通胀仍是焦点</a> · 华尔街见闻</li>
+<li><a href="https://wallstreetcn.com/articles/3787388" target="_blank" rel="noopener">特斯拉FSD在中国大陆正式推送：首批适配10款车型</a> · 华尔街见闻</li>
+<li><a href="https://wallstreetcn.com/articles/3787338" target="_blank" rel="noopener">A股全天放量调整，创业板跌超4%，白酒逆势大涨，算力硬件齐跌，恒科指跌超1%，MiniMax涨幅收窄至17%</a> · 华尔街见闻</li>
+<li><a href="https://wallstreetcn.com/articles/3787411" target="_blank" rel="noopener">华尔街见闻早餐FM-Radio \| 2026年12月5日</a> · 华尔街见闻</li>
+</ul>
+<h3>科技商业（15）</h3>
+<ul>
+<li><a href="https://www.36kr.com/p/4097348985668867" target="_blank" rel="noopener">Claude开始克隆大脑了：三夜造出「数字鼠」，黑客帝国既视感</a> · 36氪24h热榜</li>
+<li><a href="https://www.36kr.com/p/4097547031168005" target="_blank" rel="noopener">AI能破解密码了？我的财产和隐私都要打水漂了吗？</a> · 36氪24h热榜</li>
+<li><a href="https://www.36kr.com/p/4098629352489990" target="_blank" rel="noopener">9点1氪丨小林制药毒保健品已致数百人死亡；英伟达向部分员工发放一次性股票奖励；“一代神车”宝来停产停售</a> · 36氪24h热榜</li>
+<li><a href="https://www.36kr.com/p/4097453172999424" target="_blank" rel="noopener">月薪过万后，很多事都好起来了</a> · 36氪24h热榜</li>
+<li><a href="https://www.36kr.com/p/4097392124576768" target="_blank" rel="noopener">澳门接入全国高铁网，珠海的关键一跃？</a> · 36氪24h热榜</li>
+<li><a href="https://www.36kr.com/p/4097710604322051" target="_blank" rel="noopener">陶哲轩国会演讲预警，当AI解开黎曼猜想，人类最后只剩这两个字</a> · 36氪24h热榜</li>
+<li><a href="https://www.36kr.com/p/4097782067102721" target="_blank" rel="noopener">AI 已经能「开盒」所有人</a> · 36氪24h热榜</li>
+<li><a href="https://www.huxiu.com/article/4910732.html" target="_blank" rel="noopener">黄仁勋为什么非要透露自己和黄乐睡了很多次？</a> · 虎嗅网热文</li>
+<li><a href="https://www.huxiu.com/article/4910350.html" target="_blank" rel="noopener">绝望的年轻人，正让国家变成恐惧之地</a> · 虎嗅网热文</li>
+<li><a href="https://www.huxiu.com/article/4910703.html" target="_blank" rel="noopener">湖南零食帮：把价格打穿，然后被价格困住</a> · 虎嗅网热文</li>
+<li><a href="https://www.mittrchina.com/news/detail/17338" target="_blank" rel="noopener">Gingko 拿下自动化实验室大单，AI 制药催生了一门新生意</a> · Readhub</li>
+<li><a href="https://openai.com/index/expanding-ai-access-california-government" target="_blank" rel="noopener">Expanding AI access for California’s public servants</a> · Readhub</li>
+</ul>
+<h3>科技数码（9）</h3>
+<ul>
+<li><a href="https://m.ithome.com/html/1037171.htm" target="_blank" rel="noopener">金山软件：雷军与求伯君终止投票同意协议，终止后雷军持股约 23.41%</a> · IT之家</li>
+<li><a href="https://m.ithome.com/html/1037316.htm" target="_blank" rel="noopener">黄仁勋证实其婚外情“女主”黄乐曾向英伟达求职，但最终未获录用</a> · IT之家</li>
+<li><a href="https://m.ithome.com/html/1037241.htm" target="_blank" rel="noopener">“特斯拉辅助驾驶”中国道路实测视频上线官网：首页第一屏展示，FSD 入华在即</a> · IT之家</li>
+<li><a href="https://m.ithome.com/html/1037284.htm" target="_blank" rel="noopener">腾讯向员工致歉：取消对外部模型额度比例限制，承认前期调研不充分</a> · IT之家</li>
+<li><a href="https://m.ithome.com/html/1037302.htm" target="_blank" rel="noopener">税务部门明确：个人折价出售闲置物品无需缴纳个税</a> · IT之家</li>
+<li><a href="https://m.ithome.com/html/1037126.htm" target="_blank" rel="noopener">华为全新手表系列首销新纪录：消息称 WATCH Air 首销半日破 3 万台</a> · IT之家</li>
+<li><a href="https://m.ithome.com/html/1037364.htm" target="_blank" rel="noopener">华为鸿蒙一亿感恩有礼实体纪念章领取活动开启报名</a> · IT之家</li>
+<li><a href="https://m.ithome.com/html/1037125.htm" target="_blank" rel="noopener">国产第三代电磁枪首次亮相中国航展：口径加大，能自动测距</a> · IT之家</li>
+<li><a href="https://m.ithome.com/html/1037290.htm" target="_blank" rel="noopener">农夫山泉：钟睒睒捐赠 100 亿元股份，建设钱塘大学</a> · IT之家</li>
+</ul>
+<h3>技术趋势（15）</h3>
+<ul>
+<li><a href="https://juejin.cn/post/7715067232682770474" target="_blank" rel="noopener">MiniMaxM4不用试了，已经用不起了！</a> · 掘金热文</li>
+<li><a href="https://juejin.cn/post/7714979094500737059" target="_blank" rel="noopener">2027 年初，uni-app 官方停更，老项目该何去何从？</a> · 掘金热文</li>
+<li><a href="https://github.com/BitterSecurity/Decepticon" target="_blank" rel="noopener">BitterSecurity / Decepticon</a> · GitHub热榜</li>
+<li><a href="https://github.com/BitterSecurity/Decepticon" target="_blank" rel="noopener">BitterSecurity/Decepticon</a> · GitHub Trending</li>
+<li><a href="https://github.com/ashwnn/pulse" target="_blank" rel="noopener">Show HN: Pulse – Give your AI harnesses subscription usage context</a> · HackerNews·AI</li>
+<li><a href="https://sfist.com/2026/12/04/sf-leaders-push-to-restrict-ai-labs-in-industrial-districts-after-anthropic-signs-new-lease/" target="_blank" rel="noopener">SF supe weighing limits on AI labs in indu. districts after new Anthropic lease</a> · HackerNews·AI</li>
+<li><a href="https://aeon.co/essays/programming-existed-before-code-it-will-survive-ai-too" target="_blank" rel="noopener">What Was Coding?</a> · HackerNews·AI</li>
+<li><a href="https://dani.danlab.dev" target="_blank" rel="noopener">Show HN: Dani, a team of AI agents that works on your own computer</a> · HackerNews·AI</li>
+<li><a href="https://weft.zip" target="_blank" rel="noopener">Show HN: Weft – A Harness for Creating</a> · HackerNews·AI</li>
+<li><a href="https://www.youtube.com/watch?v=Z6_ENp_fO_Y" target="_blank" rel="noopener">Working as Intended – A pivotal moment in AI music creation?</a> · HackerNews·AI</li>
+<li><a href="https://www.wired.com/story/like-being-friends-with-your-drug-dealer-inside-aa-for-ai/" target="_blank" rel="noopener">&#x27;Like Being Friends with Your Drug Dealer&#x27;: Inside AA for AI</a> · HackerNews·AI</li>
+<li><a href="https://www.latimes.com/business/story/2026-12-04/openai-growth-stalls-reigniting-fears-about-ai-boom" target="_blank" rel="noopener">OpenAI growth stalls, reigniting fears about the AI boom</a> · HackerNews·AI</li>
+</ul>
+<h3>国际（1）</h3>
+<ul>
+<li><a href="https://www.bbc.com/zhongwen/articles/cmy86yzz68jyo/trad?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">調查：越來越多非洲年輕人欲赴中國留學就業</a> · BBC中文</li>
+</ul>
+<h3>科技·海外（15）</h3>
+<ul>
+<li><a href="https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/" target="_blank" rel="noopener">In new SEC filing, Nvidia faults its own bosses as Huang probe continues</a> · TechCrunch</li>
+<li><a href="https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/" target="_blank" rel="noopener">OpenAI’s annualized revenue reportedly hovers at $50B</a> · TechCrunch</li>
+<li><a href="https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun/" target="_blank" rel="noopener">Yo is back to remind us of a time when the internet was fun</a> · TechCrunch</li>
+<li><a href="https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/" target="_blank" rel="noopener">TSMC adds $100B to Arizona factory because everyone is thirsty for chips</a> · TechCrunch</li>
+<li><a href="https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/" target="_blank" rel="noopener">OpenAI is restricting its independent evaluators, Apollo Research exec says</a> · TechCrunch</li>
+<li><a href="https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/" target="_blank" rel="noopener">India gives global startup investors a clearer tax playbook after Tiger Global setback</a> · TechCrunch</li>
+<li><a href="https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/" target="_blank" rel="noopener">Jensen Huang’s testimony has made Nvidia’s mess a lot bigger</a> · TechCrunch</li>
+<li><a href="https://techcrunch.com/2026/12/04/no-amazon-didnt-lay-off-goodreads-entire-engineering-team-just-some-of-them/" target="_blank" rel="noopener">No, Amazon didn’t lay off Goodreads’ entire engineering team (just some of them)</a> · TechCrunch</li>
+<li><a href="https://techcrunch.com/2026/12/04/data-centers-and-startups-face-big-changes-with-new-permitting-bill/" target="_blank" rel="noopener">Data centers and startups face big changes with new permitting bill</a> · TechCrunch</li>
+<li><a href="https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/" target="_blank" rel="noopener">The biggest obstacle to runaway AI is paying for compute</a> · TechCrunch</li>
+<li><a href="https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license" target="_blank" rel="noopener">Chamberlain is giving itself a permanent license to your data and may use it to train AI</a> · The Verge</li>
+<li><a href="https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm" target="_blank" rel="noopener">TSMC breaks ground on fifth Arizona chipmaking plant</a> · The Verge</li>
+</ul>
+<h3>国际·英文（15）</h3>
+<ul>
+<li><a href="https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">Huang said &#x27;I do not recall&#x27; and &#x27;I don&#x27;t know&#x27; more than 250 times in closed-door testimony</a> · BBC News</li>
+<li><a href="https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">Pilot rescued after US fighter jet downed in Strait of Hormuz</a> · BBC News</li>
+<li><a href="https://www.bbc.co.uk/news/articles/c98r7mne5pxyo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">Man jailed for murdering woman, 24, in attack copying Dexter TV show</a> · BBC News</li>
+<li><a href="https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">Ex-Trump adviser John Bolton jailed for mishandling classified material</a> · BBC News</li>
+<li><a href="https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">What we know about deadly accident at Russian nuclear centre</a> · BBC News</li>
+<li><a href="https://www.bbc.co.uk/news/articles/cx4gn01ypemno?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">Girl dies after Channel small boat crossing attempt</a> · BBC News</li>
+<li><a href="https://www.bbc.co.uk/news/articles/ckdd1g1l4zg4o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">Woman claims £12m lottery prize six months after ticket thrown in bin</a> · BBC News</li>
+<li><a href="https://www.bbc.co.uk/news/articles/c6gr8814lzxeo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">15 pop culture moments that defined 2026 - from Bad Bunny to Brooklyn Beckham</a> · BBC News</li>
+<li><a href="https://www.bbc.co.uk/news/articles/crgqxlq810glo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">The air in our city is now so toxic, we limit our three-year-old&#x27;s time outside</a> · BBC News</li>
+<li><a href="https://www.bbc.co.uk/news/articles/ck879lwz3xl9o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">Warren Buffett made billions - here&#x27;s what you can learn from his approach to money</a> · BBC News</li>
+<li><a href="https://www.bbc.co.uk/news/articles/cqm25j2dv11yo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">Anthony Zurcher: Trump&#x27;s total backing for Nvidia&#x27;s boss comes with stark political risk</a> · BBC News</li>
+<li><a href="https://www.bbc.co.uk/news/articles/cw987pe0mj3go?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">She spent millions on her ex-husband and his family - then they brutally killed her</a> · BBC News</li>
+</ul>
+<h3>财经·海外（15）</h3>
+<ul>
+<li><a href="https://www.cnbc.com/2026/12/04/bitcoin-faces-a-race-against-time-to-prepare-for-quantum-threat.html" target="_blank" rel="noopener">Bitcoin faces a race against time to prepare for quantum threat</a> · CNBC Markets</li>
+<li><a href="https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html" target="_blank" rel="noopener">Jensen Huang to testify at closed-door House Intelligence hearing Dec. 10, committee says</a> · CNBC Markets</li>
+<li><a href="https://www.cnbc.com/2026/12/04/openai-tells-employees-it-must-lean-into-the-pressures-of-being-public-company.html" target="_blank" rel="noopener">OpenAI tells employees it must ‘lean into the pressures’ of being public company</a> · CNBC Markets</li>
+<li><a href="https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html" target="_blank" rel="noopener">10-year Treasury yield slides after unexpected November decline in jobs</a> · CNBC Markets</li>
+<li><a href="https://www.cnbc.com/2026/12/04/john-bolton-sentencing-trump-defense-information.html" target="_blank" rel="noopener">John Bolton, former Trump advisor, sentenced to six months in prison for retaining defense info</a> · CNBC Markets</li>
+<li><a href="https://www.cnbc.com/2026/12/04/cryptography-explainer.html" target="_blank" rel="noopener">How cryptography guards what matters most: Visualization</a> · CNBC Markets</li>
+<li><a href="https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html" target="_blank" rel="noopener">Bitcoin drops below $50,000 for the first time in 2 years on fears AI will crack its encryption</a> · CNBC Markets</li>
+<li><a href="https://www.cnbc.com/2026/12/04/jensen-huang-security-clearance-meeks-nvidia.html" target="_blank" rel="noopener">Jensen Huang had high-level security clearance until November: Rep. Meeks</a> · CNBC Markets</li>
+<li><a href="https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html" target="_blank" rel="noopener">TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech</a> · CNBC Markets</li>
+<li><a href="https://www.cnbc.com/2026/09/29/2027-cnbc-changemakers-nominate-leader-women-transforming-business.html" target="_blank" rel="noopener">Deadline extended: Nominate a leader for the 2027 CNBC Changemakers list of women transforming business</a> · CNBC Markets</li>
+<li><a href="https://www.cnbc.com/make-it/2026/12/04/allulose-sugar-free-sweetener-health.html" target="_blank" rel="noopener">Are ‘zero-sugar’ foods actually healthier? What nutrition experts say</a> · CNBC Markets</li>
+<li><a href="https://www.cnbc.com/2026/12/04/ai-black-workers-jobs.html" target="_blank" rel="noopener">Business leaders warn AI boom could be leaving Black Americans behind</a> · CNBC Markets</li>
+</ul>
+<h3>AI前沿（15）</h3>
+<ul>
+<li><a href="https://news.google.com/rss/articles/CBMihwFBVV95cUxQOFlTVDhxSHJHLTRKX20xWmZxMFRQRm1VMG9oQ1RQS1A5OVplWVJTMGlheGd4aXZHcWNFMkMwN05rajN5QzhRcmdwRlJDTFZnSzRrZUNJekd5b1J4Qk1tN3lqT0VXUm00UWE2QTlzcjNrWjR4N19lX2lQaEhBSlBpbmRGT3NJaDQ?oc=5" target="_blank" rel="noopener">First-ever fully AI movie hits theaters as Hollywood grapples with the technology&#x27;s growing use - CBS News</a> · GoogleNews·AI</li>
+<li><a href="https://news.google.com/rss/articles/CBMigAFBVV95cUxQcV95dFdCMEVzWTFULTBJN25wMHltTGNtVkpoMTJsakZoZ1ZkVDdrQmdpWjg5RWJkV1NzWFB3UzRoekVjTUpYRTl5dV9OU05fNW5VLTNSblBnUTJrNm9tTkhtVER3S2dsdGVzV0cyTURaaDdGOXk4UHpzV2d0WWt4bg?oc=5" target="_blank" rel="noopener">UH Mānoa researchers use AI to measure the surface tension of droplets 100 times faster - University of Hawaii System</a> · GoogleNews·AI</li>
+<li><a href="https://news.google.com/rss/articles/CBMijgFBVV95cUxQMmdId0RvQ0VWX25MSVpRdXA3d3FYemZGR2FfVzhOSDh3bUJjU19uSDU1Y01RcHNzZ0NFN1c3V3ZuRDJNSUowRHNadEF2Xy1ZQk8zRE1FUHU2bG9rQjRpLUphMGR2WG9kSVBuVjk5NmhxcnhaU1FUc1dCd3dnNG85bmhZR2Y0QVZjNWZwblB3?oc=5" target="_blank" rel="noopener">AI Literacy Is Not the Same as AI Education - The Oberlin Review</a> · GoogleNews·AI</li>
+<li><a href="https://news.google.com/rss/articles/CBMivgFBVV95cUxQN2hOY2VaZ2lTelNBeEY2UW9VY2tBUEttVU9Mal9mdmFvTVdJaUdTaS01Z1dmZnhabmluc2JNcDNWQVpWb2VBWkVTS044SGRyeEpheHBFazJEbThvejZfZGxhWG56RDlEeXB2cWo5Ty1XS2x2eDluSXZFOFJ2cVhCazBJalk2a3VLMWFkTERHRFZFbUw2ZHF6TEhvUlZiTnl3SEszRFFPOGZSbGNtdmVibk91NmJKS3h0NUNPUDBR?oc=5" target="_blank" rel="noopener">China-linked hackers used AI to breach US agencies, NYT reports - Reuters</a> · GoogleNews·AI</li>
+<li><a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxPYVhFc3pYa2VIbFBTbEZDcm14dzBjZC1haDBGMGZpLWZnWkN3dFBDc21Vb1p4aEJnUlZ2T19LUnVXd2JCVm92N1FIdFFGMS10S1RkVmxzdHZycHNSY1VqdDVwT1l4T2V3SXpLa1RuZWJaOU9ZRm5aaUxmNjRVaG1aZzdHTWU?oc=5" target="_blank" rel="noopener">Aided by A.I., China Is Said to Have Hacked Several U.S. Agencies - The New York Times</a> · GoogleNews·AI</li>
+<li><a href="https://news.google.com/rss/articles/CBMigAFBVV95cUxOWmZyWU1ySzRyMTFKUVpYTFZ6UGFlLWpKNnRGaC1WZGFqSEh3bnV0bEtPY1ZoTEVXWThJNmcxWVgwVmdaYkZKczF2bGZnc1BuOTN0bU5BOE9NUWJ1NWV1dEFkQ3lmd3hoVkYwTHB6WkY1UEh4TnhyVmRLZk1sZG5LXw?oc=5" target="_blank" rel="noopener">YouTube to Demonetize AI-Generated Music Across Platform, Introduce Tool to Detect Vocal Deepfakes - Variety</a> · GoogleNews·AI</li>
+<li><a href="https://news.google.com/rss/articles/CBMinwFBVV95cUxONV9PNGlxYXQ2UXlXUlVpOXpXRTNtM2ZoamxoYi1ETjlvd3NXSGZrNW84VS15QmFJblRTT0NtRC1PR25PYk5hM0pNNmFxRHZTdS1NYzlCMzRKU0FzM1RWZVNCR2ZLUzZiTUY4bDhuVDJVU2FqeWNmZTRWUVdSR3ZfbGF3Y0p5VVVraWl1bWNLdThoTVFJZnpyczk0VlBVN3M?oc=5" target="_blank" rel="noopener">NBC News speaks to chatbot ‘AI Emma’ after viral glitches - NBC News</a> · GoogleNews·AI</li>
+<li><a href="https://news.google.com/rss/articles/CBMivwFBVV95cUxOSGh4ZUc3V25vS0lWYlBFcjRncHRIemZHR0x5WjE1eWdzdGRiVUNWTDdKYWs0SHdJbC1BV2tQMXBlZkl5NnVRNTdxNENfVFRlUE84N2RyVDVsbjlHTE9OOV9QcE1GNUhnVUx4RkpuS2dUWWtPQ2dhcFREblQ4LXdkclFoWmsyZl94SkdqcWtDRG9iRmtZOTJvWlN4ckpPTG9vbVo0aGl4YTl2eGZhTFdFVl9VUHVpRS1XMWliSllhMA?oc=5" target="_blank" rel="noopener">AI stocks slide on OpenAI growth jitters. Plus, the latest on Salesforce - CNBC</a> · GoogleNews·AI</li>
+<li><a href="https://news.google.com/rss/articles/CBMizwFBVV95cUxPYW80Z2U0LVprN3ZSZ0N4VVRDRkFfQ3V1dTRhSk03bExjSHZrazVtVUdvSFB3bzFOZWE1Uko3dlM5R1hJaGc4MTRHRi1NSndYSWVNWElfTUg0THlCS3ZEVExVcENzNmJFUDlZVkdSZFYwYWZSS0pkVTVueVVudXdrbkRnVFFaT1dxYi1JVlB0T0FtQ3RZNTFSYWlmVTdVY0Eyc2VkdnFLaWdRSmxpMnRlbDJqYmtjNlMwWlNiVnBtajlWZTF5d1FOeEh1R3RGMG8?oc=5" target="_blank" rel="noopener">Meet The Woman Behind Emma AI, Courtney Goffney. She’s Much Smarter Than Her Avatar. - Forbes</a> · GoogleNews·AI</li>
+<li><a href="https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBBV2Q4THRPN0JiRG5SWWZ2Tm5oV3BVb1N0Q1p1RktsdkViMndmZWdSSFhxcHN4TDU1a3RKS0stOVItXzhrZDZHMWFKdzJwOWtTbFUwa1NlRDl6ZjVDUUktX3VOOHVIZE0?oc=5" target="_blank" rel="noopener">Google filed a patent application for an AI TV channel starring you - Mashable</a> · GoogleNews·AI</li>
+<li><a href="https://news.google.com/rss/articles/CBMikgFBVV95cUxPVEE1Tml2azJ3ZURuVGpSdWZPSkQzejR1V2NqR3c2Y2RwSjViY3dwSm5HMFpTZ1FxTWhqcnpRMm9wM1BNYmprMWR3Nm1TNkRpd3AyU3dNZExNbFhhbzNQOFUxenUxU2NacHdrbHVlSEZac2NoUWpySWdPc0lsZngwS0JjcWtnc0lkQlR6LVdYanlNdw?oc=5" target="_blank" rel="noopener">Essay \| The Literary World Is in Denial About AI - WSJ</a> · GoogleNews·AI</li>
+<li><a href="https://news.google.com/rss/articles/CBMid0FVX3lxTFA3Zy04cmZKelN5MW9qQXVvU216azhpekFhTXRwUE5NOTFCSWdRNXRjTDRleXZlVGxYdWNqa0YxZk9STHgwb1g0aVcwcTFzQkNSdVNGU2hlTnNVbkJjVUxEX3NsREp1TmNfTmp5ZDU4NzVtY0NMQ25F?oc=5" target="_blank" rel="noopener">YouTube cracks down on AI-generated music - Axios</a> · GoogleNews·AI</li>
+</ul>
+<h2>📌 变化条目</h2>
+<ul>
+<li>[AI前沿] 青年科学家数量创新高！35位新一期“新基石研究员”获资助</li>
+<li>[AI前沿] 从推荐算法优化到AI4S、Pico和大模型，杨震原长文揭秘字节跳动的技术探索</li>
+<li>[AI前沿] 哈工大深圳团队推出Uni-MoE-2.0-Omni：全模态理解、推理及生成新SOTA</li>
+<li>[AI前沿] 特朗普签署创世纪计划——指示科学机构拥抱人工智能</li>
+<li>[AI前沿] Gemini 3，是谢尔盖・布林「骂」出来的？</li>
+<li>[AI前沿] 与Banana Pro过过招，国产Libcom图像合成工作台开启Labubu漫游记</li>
+<li>[AI前沿] 吴恩达发布论文自动审阅器，ICLR上达到接近人类水平</li>
+<li>[AI前沿] AAAI 2026 Oral \| 悉尼科技大学联合港理工打破「一刀切」，联邦推荐如何实现「千人千面」的图文融合？</li>
+<li>[AI前沿] 用 AI 发明下一代巧克力：Barry Callebaut 与 NotCo 的技术联盟，甜品产业的可持续路线悄然改变</li>
+<li>[AI前沿] 刚刚，智能体&amp;编程新王Claude Opus 4.5震撼登场，定价大降2/3</li>
+</ul>
+<hr>
+<p>*本报告由雷达脚本自动生成；如需 LLM 深度解读，在 DSH 中说「用 radar-report skill 解读今日雷达」。*</p>
+<h2>🧭 雷达解读（LLM）</h2>
+<h1>雷达解读（2026-12-05）</h1>
+<h2>一、被低估的变化：加密标准与AI安全的连锁反应</h2>
+<p><strong>谷歌淘汰P-256 CA证书</strong>（知乎热榜/Readhub）与<strong>比特币跌破5万美元、市场归因&quot;AI破解加密担忧&quot;</strong>（CNBC/华尔街见闻）是同一根链条的两端。主流讨论停留在&quot;AI能不能破解密码&quot;，但真正的信号是：<strong>基础设施层已开始按&quot;后量子/抗AI&quot;假设做迁移决策</strong>，而迁移窗口只有三个多月。多数人还在争论技术可行性，机构已经在改配置了。</p>
+<p><strong>可行动作</strong>：若涉及证书/密钥管理，本周内核查P-256依赖清单；加密资产相关仅观察，不追叙事。</p>
+<h2>二、与主流叙事相反：AI繁荣叙事的裂缝</h2>
+<p>三条信号互相印证，且方向一致向下：</p>
+<ul>
+<li><strong>OpenAI Q4营收低于预期20%、连续两月零增长</strong>（知乎/Readhub/LA Times）</li>
+<li><strong>英伟达推迟季报、自曝财务内控&quot;重大缺陷&quot;</strong>（华尔街见闻/TechCrunch）</li>
+<li><strong>黄仁勋闭门听证250余次&quot;不记得/不知道&quot;</strong>（BBC）</li>
+</ul>
+<p>主流仍在讲&quot;AI资本开支扩张&quot;（TSMC亚利桑那追加1000亿），但<strong>收入端与治理端同时出问题</strong>，这是叙事反转的典型结构。注意：单日股价波动不足以定性，需观察下周英伟达季报是否落地。</p>
+<p><strong>仅观察</strong>，不据此做仓位判断；数据仅覆盖单日，趋势未确认。</p>
+<h2>三、未来7天可能发酵</h2>
+<ol>
+<li><strong>P-256迁移倒计时</strong>成为技术社区持续议题，可能出现迁移踩坑案例。<strong>可行动作</strong>：关注官方迁移文档更新。</li>
+<li><strong>英伟达季报/听证后续</strong>（12月10日众议院听证，CNBC）——治理问题若升级，波及面大于股价。<strong>仅观察</strong>。</li>
+<li><strong>AI深度伪造治理</strong>：钟南山发声（百度）+ YouTube对AI音乐去变现（Variety）+ 加州政府AI接入（OpenAI）——监管与平台规则同步收紧。<strong>可行动作</strong>：内容/合规团队预判平台规则变化。</li>
+<li><strong>腾讯取消外部模型额度限制并致歉</strong>（IT之家）——国内大模型采购策略可能松动，<strong>仅观察</strong>。</li>
+</ol>
+<hr>
+<p>*数据说明：以上基于单日快照，财经信号多为盘中/单条报道，未做跨日验证；&quot;AI破解加密&quot;为市场归因表述，非技术定论。*</p></main>
+<footer>自动生成 · 数据来自公开信息源 · 仅供个人学习研究，不构成投资建议</footer>
+</body></html>

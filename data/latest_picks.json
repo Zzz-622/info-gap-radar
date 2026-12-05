@@ -1,97 +1,97 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "mode": "LLM 精选",
   "picks": [
     {
-      "title": "美国政府突发预警、九大科技巨头罕见联署：AI 正在终结互联网的「十年换锁期」",
-      "link": "https://www.mittrchina.com/news/detail/17337",
-      "source": "Readhub",
-      "domain": "科技商业",
+      "title": "英伟达推迟提交季报，发现财务内控“存在重大缺陷”，股价重挫“几乎抹去黄仁勋复职涨幅”",
+      "link": "https://wallstreetcn.com/articles/3787396",
+      "source": "华尔街见闻",
+      "domain": "财经",
       "score": 95,
-      "reason": "AI 对 RSA/ECC 等公钥加密的威胁已从理论走向产业共识，九大巨头联署意味着 HTTPS/SSH 的迁移窗口被压缩，直接影响每个开发者的技术选型与安全架构。",
-      "action": "把「后量子密码迁移」列入学习主题，关注团队所用 TLS 库/证书链是否已支持 PQC 混合密钥交换"
+      "reason": "英伟达财务内控重大缺陷叠加黄仁勋国会作证风波，是AI算力主线最核心标的的基本面风险信号，直接影响持仓与行业判断。",
+      "action": "核查自身英伟达及AI芯片相关持仓/基金敞口，关注12月10日国会听证进展"
     },
     {
-      "title": "突发：Anthropic、OpenAI等八大科技巨头罕见联合声明，HTTPS、SSH背后加密方法恐被破解",
-      "link": "https://www.36kr.com/p/4096230457262848",
-      "source": "36氪24h热榜",
-      "domain": "科技商业",
+      "title": "AI交易再受冲击，芯片股杀跌拖垮纳指，英伟达重挫8%，黄金走V，比特币跌破5万关口",
+      "link": "https://wallstreetcn.com/articles/3787343",
+      "source": "华尔街见闻",
+      "domain": "财经",
       "score": 92,
-      "reason": "与上条为同一强信号的多源交叉，补充了具体受影响协议与厂商立场，信息差强度高。",
-      "action": "仅观察，与上条合并阅读"
+      "reason": "AI交易集体回调+比特币因加密担忧跌破5万，是资产配置层面的系统性信号，多源交叉（CNBC/Bloomberg/HN）确认。",
+      "action": "评估AI主题仓位集中度，观察是否为短期情绪还是趋势转折"
     },
     {
-      "title": "营收增长失速！OpenAI 11月年化收入500亿美元，比预期少20%",
-      "link": "https://wallstreetcn.com/articles/3787342",
+      "title": "美国11月非农远逊预期！就业人数下降0.6万人，前两月合计下修7.8万人，美债收益率走低",
+      "link": "https://wallstreetcn.com/articles/3787395",
       "source": "华尔街见闻",
       "domain": "财经",
       "score": 90,
-      "reason": "AI 龙头营收低于内部预期 20%，是「AI 信仰松动」的核心数据点，直接牵动算力/芯片/Neocloud 估值链条，对投资判断价值极高。",
-      "action": "复盘持仓中 AI 算力链敞口，关注后续 Neocloud 与芯片股财报指引"
+      "reason": "非农负增长+大幅下修是美联储路径的关键输入，直接关系降息/加息预期与债券、股票定价。",
+      "action": "结合下条加息预期文章一起读，调整对利率敏感资产的判断"
     },
     {
-      "title": "Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
-      "link": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
-      "source": "CNBC Markets",
-      "domain": "财经·海外",
-      "score": 88,
-      "reason": "海外视角交叉验证 OpenAI 营收不及预期如何传导至 Neocloud 与芯片股，给出可跟踪的具体标的类别。",
-      "action": "仅观察，记录 Neocloud 板块作为 AI 资本开支的先行指标"
-    },
-    {
-      "title": "首度公开听证！黄仁勋“再战”国会，会后特朗普“态度松动”，Warren提出“拆分英伟达”",
-      "link": "https://wallstreetcn.com/articles/3787316",
+      "title": "非农负增长未改下周加息预判、市场不再预期50基点加息！“新美联储通讯社”：就业令人困惑，通胀仍是焦点",
+      "link": "https://wallstreetcn.com/articles/3787400",
       "source": "华尔街见闻",
       "domain": "财经",
+      "score": 88,
+      "reason": "数据弱但加息预期未变，这种“反直觉”信息差对投资决策价值最高，且与上条非农形成完整链条。",
+      "action": "关注下周议息会议，勿单凭就业数据做降息交易"
+    },
+    {
+      "title": "OpenAI 急了：营收不及预期，上市前夕放弃「拉新」，全力拼营收",
+      "link": "https://wallstreetcn.com/articles/3787413",
+      "source": "Readhub",
+      "domain": "科技商业",
       "score": 86,
-      "reason": "英伟达面临拆分提议与芯片走私指控，是算力龙头最大的政策尾部风险，多源（BBC/TechCrunch/CNBC）同时报道=强信号。",
-      "action": "关注英伟达监管进展，评估政策风险对算力板块估值的折价影响"
+      "reason": "OpenAI增长停滞是今日AI板块杀跌的导火索，多源交叉（知乎热榜、LA Times、CNBC、TechCrunch），是判断AI泡沫叙事的核心事实。",
+      "action": "跟踪OpenAI IPO进程与年化营收数据，作为AI应用层估值锚"
     },
     {
-      "title": "MiniMax 旗舰模型 M4 发布：长程编码性能明显提升，适配华为 950DT 及平头哥真武 M890 等国产芯片",
-      "link": "https://m.ithome.com/html/1036619.htm",
-      "source": "IT之家",
-      "domain": "科技数码",
+      "title": "五角大楼首席技术官：美国超六成 AI 词元用在中国开源 AI 模型上",
+      "link": "https://www.gelonghui.com/live/2795906",
+      "source": "Readhub",
+      "domain": "科技商业",
       "score": 84,
-      "reason": "国产大模型在长程编码上追进且适配国产芯片，对开发者选型与国产算力生态判断都有直接参考价值。",
-      "action": "在编码类任务上实测 M4 与现有模型对比，评估是否可替换日常开发工作流"
+      "reason": "中国开源模型占据美国六成token用量，是少有人注意但极具信息差的产业格局信号，关系开源生态与国产模型机会。",
+      "action": "关注国产开源模型（DeepSeek/Qwen等）生态与相关标的，纳入学习主题"
     },
     {
-      "title": "DeepSeek改写规则，不是所有模型都能开源",
-      "link": "https://www.36kr.com/p/4097103784330247",
-      "source": "36氪24h热榜",
+      "title": "谷歌与 Mozilla 拟淘汰主流加密标准 P-256，只留三个多月迁移时间",
+      "link": "https://www.gelonghui.com/live/2795900",
+      "source": "Readhub",
       "domain": "科技商业",
       "score": 82,
-      "reason": "开源许可策略变化会直接影响开发者能否商用与二次分发，属于容易被忽略但影响长期技术选型的规则性变化。",
-      "action": "核查团队所用开源模型的许可证条款，避免商用合规风险"
+      "reason": "加密标准因AI威胁被紧急淘汰，对开发者是可行动的技术迁移任务，且与比特币暴跌同源，多源交叉（知乎、Bloomberg、CNBC）。",
+      "action": "排查自有系统/证书中P-256依赖，制定迁移计划"
     },
     {
-      "title": "独家｜字节Seed首次分享大模型技术思考和路线",
-      "link": "https://www.36kr.com/p/4096279477109254",
-      "source": "36氪24h热榜",
-      "domain": "科技商业",
+      "title": "TSMC adds $100B to Arizona chipmaking buildout ahead of Trump speech",
+      "link": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+      "source": "TechCrunch",
+      "domain": "科技·海外",
       "score": 80,
-      "reason": "一线大模型团队公开技术路线，是理解国内模型演进方向与职业机会（招聘/技能）的高信息密度材料。",
-      "action": "精读并提炼其技术路线要点，作为学习主题与求职谈资"
+      "reason": "台积电追加千亿美元美国扩产，是算力芯片供应链长期格局的关键变量，与英伟达风波形成对照。",
+      "action": "关注半导体设备/材料及台积电产业链相关投资机会"
     },
     {
-      "title": "Agent Harness 也有 benchmark：评分榜与评测工作台现状",
-      "link": "https://juejin.cn/post/7712786049819377664",
+      "title": "腾讯向员工致歉：取消对外部模型额度比例限制，承认前期调研不充分",
+      "link": "https://m.ithome.com/html/1037284.htm",
+      "source": "IT之家",
+      "domain": "科技数码",
+      "score": 76,
+      "reason": "大厂内部AI工具政策反转，反映企业AI落地真实摩擦，对关注AI职业与工具效率的用户有直接参考价值。",
+      "action": "观察企业AI采购/自研策略变化，作为职业方向判断参考"
+    },
+    {
+      "title": "2027 年初，uni-app 官方停更，老项目该何去何从？",
+      "link": "https://juejin.cn/post/7714979094500737059",
       "source": "掘金热文",
       "domain": "技术趋势",
-      "score": 78,
-      "reason": "Agent 工程化评测是当前落地最缺的一环，对做 Agent 开发的用户可直接复用方法论。",
-      "action": "收藏并对照搭建自己的 Agent 评测基线"
-    },
-    {
-      "title": "经纬度｜不能只看见岗位替代，看不见 AI 带来的就业重构",
-      "link": "https://www.thepaper.cn/newsDetail_forward_34613757",
-      "source": "澎湃热榜",
-      "domain": "新闻时政",
-      "score": 72,
-      "reason": "从就业结构而非岗位替代角度分析 AI 影响，对职业规划与技能投资方向有长期参考价值。",
-      "action": "仅观察，提炼对自身技能组合的启示"
+      "score": 74,
+      "reason": "主流跨端框架官方停更是开发者必须提前规划的技术债信号，可行动性强。",
+      "action": "盘点现有uni-app项目，评估迁移或锁定版本方案"
     }
   ],
-  "noise_note": "排除了明星八卦与 AI 蹭词热搜（娜扎、谢娜盗图）、纯行情播报与雪球投资感悟、航展/枪械等军事猎奇、以及同一加密恐慌与黄仁勋听证会的重复条目。"
+  "noise_note": "排除了微博/百度热搜的娱乐八卦、事故灾难、体育赛事等纯流量话题，以及重复的AI概念口水文和低热度Show HN项目。"
 }
