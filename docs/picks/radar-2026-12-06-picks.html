@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#c96845">
+<link rel="manifest" href="../manifest.json">
+<link rel="icon" href="../icon.svg">
+<title>radar-2026-12-06-picks · 信息差雷达</title>
+<style>
+:root{
+  color-scheme:light;
+  --paper:#f7f4ef;
+  --paper-deep:#eee9e1;
+  --surface:#fffdfa;
+  --surface-soft:#fbf8f3;
+  --ink:#2f2a26;
+  --ink-soft:#766d65;
+  --line:#e6dfd6;
+  --line-strong:#d8cec3;
+  --accent:#c96845;
+  --accent-deep:#a94f32;
+  --accent-soft:#f5e5dc;
+  --shadow:0 18px 50px rgba(72,53,39,.08),0 2px 8px rgba(72,53,39,.04);
+}
+*{box-sizing:border-box}
+html{background:var(--paper);scroll-behavior:smooth}
+body{
+  max-width:1080px;
+  margin:0 auto;
+  padding:28px clamp(18px,4vw,56px) 52px;
+  background:var(--paper);
+  color:var(--ink);
+  font-family:Inter,ui-sans-serif,system-ui,-apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  font-size:16px;
+  line-height:1.78;
+  word-break:break-word;
+  -webkit-font-smoothing:antialiased;
+}
+header{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:20px;
+  margin-bottom:30px;
+}
+header h1{
+  margin:0;
+  color:var(--ink);
+  font-size:1.05rem;
+  font-weight:700;
+  letter-spacing:.01em;
+  line-height:1.3;
+}
+nav{
+  display:flex;
+  flex-wrap:wrap;
+  gap:4px;
+  margin:0;
+  padding:4px;
+  background:rgba(255,253,250,.72);
+  border:1px solid var(--line);
+  border-radius:999px;
+  box-shadow:0 2px 7px rgba(72,53,39,.04);
+}
+nav a{
+  padding:5px 15px;
+  border:1px solid transparent;
+  border-radius:999px;
+  color:var(--ink-soft);
+  font-size:.88rem;
+  font-weight:600;
+  line-height:1.25;
+  text-decoration:none;
+  transition:background .18s ease,color .18s ease,border-color .18s ease;
+}
+nav a:hover{color:var(--accent-deep);background:var(--accent-soft)}
+nav a.on{background:var(--accent);border-color:var(--accent);color:#fffaf6}
+main{
+  min-height:360px;
+  padding:clamp(24px,5vw,58px);
+  background:var(--surface);
+  border:1px solid rgba(216,206,195,.72);
+  border-radius:24px;
+  box-shadow:var(--shadow);
+}
+h1,h2,h3{color:var(--ink);text-wrap:balance}
+main h1{
+  margin:0 0 1.35rem;
+  font-family:Georgia,"Songti SC","Noto Serif CJK SC",serif;
+  font-size:clamp(1.8rem,3vw,2.45rem);
+  font-weight:600;
+  letter-spacing:-.025em;
+  line-height:1.28;
+}
+h2{
+  display:flex;
+  align-items:center;
+  gap:11px;
+  margin:2.35rem 0 .9rem;
+  padding-bottom:.62rem;
+  border-bottom:1px solid var(--line);
+  font-size:1.16rem;
+  font-weight:700;
+  letter-spacing:-.01em;
+  line-height:1.4;
+}
+h2::before{
+  width:5px;
+  height:1.05em;
+  flex:0 0 5px;
+  border-radius:999px;
+  background:var(--accent);
+  content:"";
+}
+h3{
+  margin:1.5rem 0 .45rem;
+  font-size:1rem;
+  font-weight:700;
+  line-height:1.55;
+}
+p{margin:.72rem 0}
+a{color:var(--accent-deep);text-decoration-thickness:1px;text-underline-offset:3px}
+a:hover{color:var(--accent);text-decoration-thickness:2px}
+blockquote{
+  margin:0 0 1.8rem;
+  padding:12px 16px;
+  background:var(--accent-soft);
+  border:1px solid #edcfc1;
+  border-left:4px solid var(--accent);
+  border-radius:0 12px 12px 0;
+  color:#70574c;
+  font-size:.93rem;
+}
+li{margin:7px 0;padding-left:3px}
+li::marker{color:var(--accent);font-weight:700}
+ul,ol{padding-left:24px}
+strong{color:var(--ink);font-weight:750}
+code{
+  padding:.14em .42em;
+  background:var(--paper-deep);
+  border:1px solid var(--line);
+  border-radius:5px;
+  color:var(--accent-deep);
+  font-size:.9em;
+}
+hr{margin:2.2rem 0;border:0;border-top:1px solid var(--line)}
+footer{
+  margin:24px 6px 0;
+  padding-top:16px;
+  color:var(--ink-soft);
+  border-top:1px solid var(--line-strong);
+  font-size:.78rem;
+  letter-spacing:.01em;
+  text-align:center;
+}
+.meta{margin:-.55rem 0 2rem;color:var(--ink-soft);font-size:.85rem}
+.cover{
+  overflow:hidden;
+  margin:0 0 22px;
+  background:var(--surface);
+  border:1px solid rgba(216,206,195,.72);
+  border-radius:24px;
+  box-shadow:var(--shadow);
+}
+.cover img{
+  display:block;
+  width:100%;
+  aspect-ratio:16/9;
+  object-fit:cover;
+}
+@media (max-width:700px){
+  body{padding:18px 12px 32px;font-size:15px}
+  header{align-items:flex-start;flex-direction:column;gap:12px;margin:0 4px 18px}
+  nav{width:100%}
+  nav a{flex:1;text-align:center}
+  .cover{margin-bottom:14px;border-radius:18px}
+  main{padding:24px 20px;border-radius:18px}
+  main h1{font-size:1.8rem}
+  h2{margin-top:2rem}
+}
+</style></head>
+<body>
+<header><h1>📡 信息差雷达</h1><nav><a href="../index.html">今日</a><a href="../archive.html" class=on>归档</a></nav></header>
+
+<main><h1>今日精选 · 2026-12-06</h1>
+<blockquote>私人编辑 · 画像: 职业与工作/学习成长/投资理财 · 模式: LLM 精选 · 数据时间: 2026-12-06T05:22:22</blockquote>
+<h2>🎯 值得你看的 10 条</h2>
+<h3>1. [财经] OpenAI和Anthropic罕见联合确认“攻破密码学底层”，给出“后量子转移”6个月大限</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: 多源交叉（华尔街见闻、36氪、TechCrunch、The Verge、BBC、CNBC）确认的密码学级信号，6个月迁移窗口直接影响所有做加密、后端、钱包相关开发者的技术选型。</li>
+<li><strong>可行动作</strong>: 查证官方声明原文，评估自己项目/公司依赖的加密库（RSA/ECC）迁移路线，把“后量子迁移”加入学习主题</li>
+<li><strong>来源</strong>: 华尔街见闻 · <a href="https://wallstreetcn.com/articles/3787441" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h3>2. [财经] 伯恩斯坦：DeepSeek+华为联手，击穿了英伟达CUDA的在中国的护城河！</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: 与36氪“CUDA被开源平替”、字节Seed“国产算力支撑大规模训练”形成三源交叉，是算力/芯片投资与开发者生态判断的关键变量。</li>
+<li><strong>可行动作</strong>: 对照36氪CUDA平替文章一起读，梳理国产算力链标的与自研框架迁移成本</li>
+<li><strong>来源</strong>: 华尔街见闻 · <a href="https://wallstreetcn.com/articles/3787435" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h3>3. [科技商业] Anthropic罕见公开预训练Loss曲线：警告外界严重高估最强模型训练算力</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: 与量子位“Claude预训练loss曲线公开”交叉，直接修正“算力=护城河”的市场叙事，影响算力投资逻辑与模型训练成本认知。</li>
+<li><strong>可行动作</strong>: 读原文曲线数据，重估算力需求假设，记录进AI学习主题</li>
+<li><strong>来源</strong>: 36氪24h热榜 · <a href="https://www.36kr.com/p/4098562168521729" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h3>4. [AI前沿] MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: 微软亚研开源Agent框架，直接命中Agent+开源+工具兴趣，可立即上手对比官方harness。</li>
+<li><strong>可行动作</strong>: clone仓库跑benchmark，评估是否替换现有Agent编排方案</li>
+<li><strong>来源</strong>: 量子位 · <a href="https://www.qbitai.com/2026/12/515599.html" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h3>5. [科技数码] 英特尔确认多代CPU存在超线程硬件缺陷：涉及第12~14代及部分酷睿Ultra</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: 信息差强、可行动性高：影响大量开发者本机与服务器选型、性能调优与采购决策。</li>
+<li><strong>可行动作</strong>: 核对自己/团队机器型号，评估是否需关闭超线程或调整采购清单</li>
+<li><strong>来源</strong>: IT之家 · <a href="https://m.ithome.com/html/1037489.htm" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h3>6. [财经] 字节Seed：未来国产算力可能会为大规模训练提供关键支撑</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: 与DeepSeek+华为、国产GPU雪球热帖形成算力主题交叉，是判断国产芯片投资与就业方向的信号。</li>
+<li><strong>可行动作</strong>: 仅观察，跟踪后续国产算力订单与框架适配进展</li>
+<li><strong>来源</strong>: 华尔街见闻 · <a href="https://wallstreetcn.com/articles/3787439" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h3>7. [AI前沿] DeepSeek爆改成循环Transformer！4张GPU就能循环8轮</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: 低成本训练架构创新，命中大模型+算力+学习成长，长期值得进学习主题。</li>
+<li><strong>可行动作</strong>: 读论文/代码，评估循环结构对推理成本的实际影响</li>
+<li><strong>来源</strong>: 量子位 · <a href="https://www.qbitai.com/2026/12/515552.html" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h3>8. [财经] 大摩下调宁德时代目标价12%：降价换出清，2027年是盈利低点</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: 具体目标价与盈利拐点判断，对持仓/研究新能源的投资者可直接用于估值校准。</li>
+<li><strong>可行动作</strong>: 对照自身持仓与行业出清节奏，更新2027盈利假设</li>
+<li><strong>来源</strong>: 华尔街见闻 · <a href="https://wallstreetcn.com/articles/3787429" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h3>9. [财经] 全球养老金巨头正在加速撤离美国资产</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: 与法兴“危险的1999”、黄金下探3000美元等形成宏观风险交叉信号，影响资产配置判断。</li>
+<li><strong>可行动作</strong>: 仅观察，关注后续资金流数据再决定是否调整海外配置</li>
+<li><strong>来源</strong>: 华尔街见闻 · <a href="https://wallstreetcn.com/articles/3787433" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h3>10. [科技商业] Datasette Agent：用于分析SQLite数据的AI助手</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: 开源Agent+SQLite数据分析工具，命中Agent/工具/效率，可直接用于日常数据工作流。</li>
+<li><strong>可行动作</strong>: 本地部署试用，评估接入个人数据分析流程</li>
+<li><strong>来源</strong>: Readhub · <a href="https://simonwillison.net/2026/Dec/5/datasette-agent/" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h2>📉 排除说明</h2>
+<p>排除了微博/百度热搜的明星八卦、天气、省考、隧道事故等纯流量舆情，以及杨超越演技、AI恋爱代劳等与职业投资无关的话题和同主题重复的加密币爆仓快讯。</p>
+<h2>📖 深读摘要</h2>
+<h3>1. OpenAI和Anthropic罕见联合确认“攻破密码学底层”，给出“后量子转移”6个月大限</h3>
+<p>（深读失败: HTTPError, 请点链接阅读）</p>
+<hr>
+<h3>2. 伯恩斯坦：DeepSeek+华为联手，击穿了英伟达CUDA的在中国的护城河！</h3>
+<p>（深读失败: HTTPError, 请点链接阅读）</p>
+<hr>
+<h3>3. Anthropic罕见公开预训练Loss曲线：警告外界严重高估最强模型训练算力</h3>
+<p>（深读失败: HTTPError, 请点链接阅读）</p></main>
+<footer>自动生成 · 数据来自公开信息源 · 仅供个人学习研究，不构成投资建议</footer>
+</body></html>

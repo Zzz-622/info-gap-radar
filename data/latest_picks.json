@@ -1,97 +1,97 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "mode": "LLM 精选",
   "picks": [
     {
-      "title": "英伟达推迟提交季报，发现财务内控“存在重大缺陷”，股价重挫“几乎抹去黄仁勋复职涨幅”",
-      "link": "https://wallstreetcn.com/articles/3787396",
+      "title": "OpenAI和Anthropic罕见联合确认“攻破密码学底层”，给出“后量子转移”6个月大限",
+      "link": "https://wallstreetcn.com/articles/3787441",
       "source": "华尔街见闻",
       "domain": "财经",
       "score": 95,
-      "reason": "英伟达财务内控重大缺陷叠加黄仁勋国会作证风波，是AI算力主线最核心标的的基本面风险信号，直接影响持仓与行业判断。",
-      "action": "核查自身英伟达及AI芯片相关持仓/基金敞口，关注12月10日国会听证进展"
+      "reason": "多源交叉（华尔街见闻、36氪、TechCrunch、The Verge、BBC、CNBC）确认的密码学级信号，6个月迁移窗口直接影响所有做加密、后端、钱包相关开发者的技术选型。",
+      "action": "查证官方声明原文，评估自己项目/公司依赖的加密库（RSA/ECC）迁移路线，把“后量子迁移”加入学习主题"
     },
     {
-      "title": "AI交易再受冲击，芯片股杀跌拖垮纳指，英伟达重挫8%，黄金走V，比特币跌破5万关口",
-      "link": "https://wallstreetcn.com/articles/3787343",
+      "title": "伯恩斯坦：DeepSeek+华为联手，击穿了英伟达CUDA的在中国的护城河！",
+      "link": "https://wallstreetcn.com/articles/3787435",
       "source": "华尔街见闻",
       "domain": "财经",
       "score": 92,
-      "reason": "AI交易集体回调+比特币因加密担忧跌破5万，是资产配置层面的系统性信号，多源交叉（CNBC/Bloomberg/HN）确认。",
-      "action": "评估AI主题仓位集中度，观察是否为短期情绪还是趋势转折"
+      "reason": "与36氪“CUDA被开源平替”、字节Seed“国产算力支撑大规模训练”形成三源交叉，是算力/芯片投资与开发者生态判断的关键变量。",
+      "action": "对照36氪CUDA平替文章一起读，梳理国产算力链标的与自研框架迁移成本"
     },
     {
-      "title": "美国11月非农远逊预期！就业人数下降0.6万人，前两月合计下修7.8万人，美债收益率走低",
-      "link": "https://wallstreetcn.com/articles/3787395",
-      "source": "华尔街见闻",
-      "domain": "财经",
+      "title": "Anthropic罕见公开预训练Loss曲线：警告外界严重高估最强模型训练算力",
+      "link": "https://www.36kr.com/p/4098562168521729",
+      "source": "36氪24h热榜",
+      "domain": "科技商业",
       "score": 90,
-      "reason": "非农负增长+大幅下修是美联储路径的关键输入，直接关系降息/加息预期与债券、股票定价。",
-      "action": "结合下条加息预期文章一起读，调整对利率敏感资产的判断"
+      "reason": "与量子位“Claude预训练loss曲线公开”交叉，直接修正“算力=护城河”的市场叙事，影响算力投资逻辑与模型训练成本认知。",
+      "action": "读原文曲线数据，重估算力需求假设，记录进AI学习主题"
     },
     {
-      "title": "非农负增长未改下周加息预判、市场不再预期50基点加息！“新美联储通讯社”：就业令人困惑，通胀仍是焦点",
-      "link": "https://wallstreetcn.com/articles/3787400",
-      "source": "华尔街见闻",
-      "domain": "财经",
+      "title": "MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness",
+      "link": "https://www.qbitai.com/2026/12/515599.html",
+      "source": "量子位",
+      "domain": "AI前沿",
       "score": 88,
-      "reason": "数据弱但加息预期未变，这种“反直觉”信息差对投资决策价值最高，且与上条非农形成完整链条。",
-      "action": "关注下周议息会议，勿单凭就业数据做降息交易"
+      "reason": "微软亚研开源Agent框架，直接命中Agent+开源+工具兴趣，可立即上手对比官方harness。",
+      "action": "clone仓库跑benchmark，评估是否替换现有Agent编排方案"
     },
     {
-      "title": "OpenAI 急了：营收不及预期，上市前夕放弃「拉新」，全力拼营收",
-      "link": "https://wallstreetcn.com/articles/3787413",
-      "source": "Readhub",
-      "domain": "科技商业",
-      "score": 86,
-      "reason": "OpenAI增长停滞是今日AI板块杀跌的导火索，多源交叉（知乎热榜、LA Times、CNBC、TechCrunch），是判断AI泡沫叙事的核心事实。",
-      "action": "跟踪OpenAI IPO进程与年化营收数据，作为AI应用层估值锚"
-    },
-    {
-      "title": "五角大楼首席技术官：美国超六成 AI 词元用在中国开源 AI 模型上",
-      "link": "https://www.gelonghui.com/live/2795906",
-      "source": "Readhub",
-      "domain": "科技商业",
-      "score": 84,
-      "reason": "中国开源模型占据美国六成token用量，是少有人注意但极具信息差的产业格局信号，关系开源生态与国产模型机会。",
-      "action": "关注国产开源模型（DeepSeek/Qwen等）生态与相关标的，纳入学习主题"
-    },
-    {
-      "title": "谷歌与 Mozilla 拟淘汰主流加密标准 P-256，只留三个多月迁移时间",
-      "link": "https://www.gelonghui.com/live/2795900",
-      "source": "Readhub",
-      "domain": "科技商业",
-      "score": 82,
-      "reason": "加密标准因AI威胁被紧急淘汰，对开发者是可行动的技术迁移任务，且与比特币暴跌同源，多源交叉（知乎、Bloomberg、CNBC）。",
-      "action": "排查自有系统/证书中P-256依赖，制定迁移计划"
-    },
-    {
-      "title": "TSMC adds $100B to Arizona chipmaking buildout ahead of Trump speech",
-      "link": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
-      "source": "TechCrunch",
-      "domain": "科技·海外",
-      "score": 80,
-      "reason": "台积电追加千亿美元美国扩产，是算力芯片供应链长期格局的关键变量，与英伟达风波形成对照。",
-      "action": "关注半导体设备/材料及台积电产业链相关投资机会"
-    },
-    {
-      "title": "腾讯向员工致歉：取消对外部模型额度比例限制，承认前期调研不充分",
-      "link": "https://m.ithome.com/html/1037284.htm",
+      "title": "英特尔确认多代CPU存在超线程硬件缺陷：涉及第12~14代及部分酷睿Ultra",
+      "link": "https://m.ithome.com/html/1037489.htm",
       "source": "IT之家",
       "domain": "科技数码",
-      "score": 76,
-      "reason": "大厂内部AI工具政策反转，反映企业AI落地真实摩擦，对关注AI职业与工具效率的用户有直接参考价值。",
-      "action": "观察企业AI采购/自研策略变化，作为职业方向判断参考"
+      "score": 85,
+      "reason": "信息差强、可行动性高：影响大量开发者本机与服务器选型、性能调优与采购决策。",
+      "action": "核对自己/团队机器型号，评估是否需关闭超线程或调整采购清单"
     },
     {
-      "title": "2027 年初，uni-app 官方停更，老项目该何去何从？",
-      "link": "https://juejin.cn/post/7714979094500737059",
-      "source": "掘金热文",
-      "domain": "技术趋势",
+      "title": "字节Seed：未来国产算力可能会为大规模训练提供关键支撑",
+      "link": "https://wallstreetcn.com/articles/3787439",
+      "source": "华尔街见闻",
+      "domain": "财经",
+      "score": 83,
+      "reason": "与DeepSeek+华为、国产GPU雪球热帖形成算力主题交叉，是判断国产芯片投资与就业方向的信号。",
+      "action": "仅观察，跟踪后续国产算力订单与框架适配进展"
+    },
+    {
+      "title": "DeepSeek爆改成循环Transformer！4张GPU就能循环8轮",
+      "link": "https://www.qbitai.com/2026/12/515552.html",
+      "source": "量子位",
+      "domain": "AI前沿",
+      "score": 80,
+      "reason": "低成本训练架构创新，命中大模型+算力+学习成长，长期值得进学习主题。",
+      "action": "读论文/代码，评估循环结构对推理成本的实际影响"
+    },
+    {
+      "title": "大摩下调宁德时代目标价12%：降价换出清，2027年是盈利低点",
+      "link": "https://wallstreetcn.com/articles/3787429",
+      "source": "华尔街见闻",
+      "domain": "财经",
+      "score": 78,
+      "reason": "具体目标价与盈利拐点判断，对持仓/研究新能源的投资者可直接用于估值校准。",
+      "action": "对照自身持仓与行业出清节奏，更新2027盈利假设"
+    },
+    {
+      "title": "全球养老金巨头正在加速撤离美国资产",
+      "link": "https://wallstreetcn.com/articles/3787433",
+      "source": "华尔街见闻",
+      "domain": "财经",
+      "score": 76,
+      "reason": "与法兴“危险的1999”、黄金下探3000美元等形成宏观风险交叉信号，影响资产配置判断。",
+      "action": "仅观察，关注后续资金流数据再决定是否调整海外配置"
+    },
+    {
+      "title": "Datasette Agent：用于分析SQLite数据的AI助手",
+      "link": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+      "source": "Readhub",
+      "domain": "科技商业",
       "score": 74,
-      "reason": "主流跨端框架官方停更是开发者必须提前规划的技术债信号，可行动性强。",
-      "action": "盘点现有uni-app项目，评估迁移或锁定版本方案"
+      "reason": "开源Agent+SQLite数据分析工具，命中Agent/工具/效率，可直接用于日常数据工作流。",
+      "action": "本地部署试用，评估接入个人数据分析流程"
     }
   ],
-  "noise_note": "排除了微博/百度热搜的娱乐八卦、事故灾难、体育赛事等纯流量话题，以及重复的AI概念口水文和低热度Show HN项目。"
+  "noise_note": "排除了微博/百度热搜的明星八卦、天气、省考、隧道事故等纯流量舆情，以及杨超越演技、AI恋爱代劳等与职业投资无关的话题和同主题重复的加密币爆仓快讯。"
 }
