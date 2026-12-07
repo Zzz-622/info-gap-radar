@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#c96845">
+<link rel="manifest" href="../manifest.json">
+<link rel="icon" href="../icon.svg">
+<title>radar-2026-12-07-picks · 信息差雷达</title>
+<style>
+:root{
+  color-scheme:light;
+  --paper:#f7f4ef;
+  --paper-deep:#eee9e1;
+  --surface:#fffdfa;
+  --surface-soft:#fbf8f3;
+  --ink:#2f2a26;
+  --ink-soft:#766d65;
+  --line:#e6dfd6;
+  --line-strong:#d8cec3;
+  --accent:#c96845;
+  --accent-deep:#a94f32;
+  --accent-soft:#f5e5dc;
+  --shadow:0 18px 50px rgba(72,53,39,.08),0 2px 8px rgba(72,53,39,.04);
+}
+*{box-sizing:border-box}
+html{background:var(--paper);scroll-behavior:smooth}
+body{
+  max-width:1080px;
+  margin:0 auto;
+  padding:28px clamp(18px,4vw,56px) 52px;
+  background:var(--paper);
+  color:var(--ink);
+  font-family:Inter,ui-sans-serif,system-ui,-apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  font-size:16px;
+  line-height:1.78;
+  word-break:break-word;
+  -webkit-font-smoothing:antialiased;
+}
+header{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:20px;
+  margin-bottom:30px;
+}
+header h1{
+  margin:0;
+  color:var(--ink);
+  font-size:1.05rem;
+  font-weight:700;
+  letter-spacing:.01em;
+  line-height:1.3;
+}
+nav{
+  display:flex;
+  flex-wrap:wrap;
+  gap:4px;
+  margin:0;
+  padding:4px;
+  background:rgba(255,253,250,.72);
+  border:1px solid var(--line);
+  border-radius:999px;
+  box-shadow:0 2px 7px rgba(72,53,39,.04);
+}
+nav a{
+  padding:5px 15px;
+  border:1px solid transparent;
+  border-radius:999px;
+  color:var(--ink-soft);
+  font-size:.88rem;
+  font-weight:600;
+  line-height:1.25;
+  text-decoration:none;
+  transition:background .18s ease,color .18s ease,border-color .18s ease;
+}
+nav a:hover{color:var(--accent-deep);background:var(--accent-soft)}
+nav a.on{background:var(--accent);border-color:var(--accent);color:#fffaf6}
+main{
+  min-height:360px;
+  padding:clamp(24px,5vw,58px);
+  background:var(--surface);
+  border:1px solid rgba(216,206,195,.72);
+  border-radius:24px;
+  box-shadow:var(--shadow);
+}
+h1,h2,h3{color:var(--ink);text-wrap:balance}
+main h1{
+  margin:0 0 1.35rem;
+  font-family:Georgia,"Songti SC","Noto Serif CJK SC",serif;
+  font-size:clamp(1.8rem,3vw,2.45rem);
+  font-weight:600;
+  letter-spacing:-.025em;
+  line-height:1.28;
+}
+h2{
+  display:flex;
+  align-items:center;
+  gap:11px;
+  margin:2.35rem 0 .9rem;
+  padding-bottom:.62rem;
+  border-bottom:1px solid var(--line);
+  font-size:1.16rem;
+  font-weight:700;
+  letter-spacing:-.01em;
+  line-height:1.4;
+}
+h2::before{
+  width:5px;
+  height:1.05em;
+  flex:0 0 5px;
+  border-radius:999px;
+  background:var(--accent);
+  content:"";
+}
+h3{
+  margin:1.5rem 0 .45rem;
+  font-size:1rem;
+  font-weight:700;
+  line-height:1.55;
+}
+p{margin:.72rem 0}
+a{color:var(--accent-deep);text-decoration-thickness:1px;text-underline-offset:3px}
+a:hover{color:var(--accent);text-decoration-thickness:2px}
+blockquote{
+  margin:0 0 1.8rem;
+  padding:12px 16px;
+  background:var(--accent-soft);
+  border:1px solid #edcfc1;
+  border-left:4px solid var(--accent);
+  border-radius:0 12px 12px 0;
+  color:#70574c;
+  font-size:.93rem;
+}
+li{margin:7px 0;padding-left:3px}
+li::marker{color:var(--accent);font-weight:700}
+ul,ol{padding-left:24px}
+strong{color:var(--ink);font-weight:750}
+code{
+  padding:.14em .42em;
+  background:var(--paper-deep);
+  border:1px solid var(--line);
+  border-radius:5px;
+  color:var(--accent-deep);
+  font-size:.9em;
+}
+hr{margin:2.2rem 0;border:0;border-top:1px solid var(--line)}
+footer{
+  margin:24px 6px 0;
+  padding-top:16px;
+  color:var(--ink-soft);
+  border-top:1px solid var(--line-strong);
+  font-size:.78rem;
+  letter-spacing:.01em;
+  text-align:center;
+}
+.meta{margin:-.55rem 0 2rem;color:var(--ink-soft);font-size:.85rem}
+.cover{
+  overflow:hidden;
+  margin:0 0 22px;
+  background:var(--surface);
+  border:1px solid rgba(216,206,195,.72);
+  border-radius:24px;
+  box-shadow:var(--shadow);
+}
+.cover img{
+  display:block;
+  width:100%;
+  aspect-ratio:16/9;
+  object-fit:cover;
+}
+@media (max-width:700px){
+  body{padding:18px 12px 32px;font-size:15px}
+  header{align-items:flex-start;flex-direction:column;gap:12px;margin:0 4px 18px}
+  nav{width:100%}
+  nav a{flex:1;text-align:center}
+  .cover{margin-bottom:14px;border-radius:18px}
+  main{padding:24px 20px;border-radius:18px}
+  main h1{font-size:1.8rem}
+  h2{margin-top:2rem}
+}
+</style></head>
+<body>
+<header><h1>📡 信息差雷达</h1><nav><a href="../index.html">今日</a><a href="../archive.html" class=on>归档</a></nav></header>
+
+<main><h1>今日精选 · 2026-12-07</h1>
+<blockquote>私人编辑 · 画像: 职业与工作/学习成长/投资理财 · 模式: LLM 精选 · 数据时间: 2026-12-07T05:45:08</blockquote>
+<h2>🎯 值得你看的 10 条</h2>
+<h3>1. [财经] 美国国家安全局拟对AI密码学研究设限，谷歌、OpenAI、Anthropic已暂停相关工作</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: AI安全监管首次直接触及前沿模型能力边界，多源交叉（36氪、雪球、CNBC均报道），对AI从业者判断技术路线与合规风险有直接价值。</li>
+<li><strong>可行动作</strong>: 跟踪NSA政策细则与各实验室恢复时间表，评估自身AI项目是否涉及密码学相关能力</li>
+<li><strong>来源</strong>: 华尔街见闻 · <a href="https://wallstreetcn.com/articles/3787463" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h3>2. [科技商业] 突发！OpenAI、Anthropic被曝叫停密码学研究，最强模型已被紧急撤回</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: 与华尔街见闻同一事件但提供更细的模型撤回细节，是今日AI领域信息差最强的一条。</li>
+<li><strong>可行动作</strong>: 阅读原文确认被撤回模型型号与影响范围</li>
+<li><strong>来源</strong>: 36氪24h热榜 · <a href="https://www.36kr.com/p/4101424672802050" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h3>3. [技术趋势] 写给前后端工程师的 AI Agent 学习全景图：从碎片概念到 0-1 上线交付</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: 直接命中用户Agent/编程/学习成长用途，提供从概念到交付的系统路径，长期可进学习主题。</li>
+<li><strong>可行动作</strong>: 收藏并按其路线图制定本周Agent学习计划</li>
+<li><strong>来源</strong>: 掘金热文 · <a href="https://juejin.cn/post/7715083820814778402" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h3>4. [财经] 美银警告：美联储想要重新降息，市场可能得先经历一轮阵痛</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: 降息路径判断直接影响股票/债券/基金配置，且与本周美联储议息日程形成行动窗口。</li>
+<li><strong>可行动作</strong>: 结合本周议息结果调整债券久期与权益仓位预期</li>
+<li><strong>来源</strong>: 华尔街见闻 · <a href="https://wallstreetcn.com/articles/3787451" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h3>5. [财经] 本周重磅日程：美联储加不加？加多少？</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: 本周核心宏观事件日历，是投资决策的时间锚点，信息差在于市场对加息幅度分歧。</li>
+<li><strong>可行动作</strong>: 标记议息会议时间，提前设定各情景应对</li>
+<li><strong>来源</strong>: 华尔街见闻 · <a href="https://wallstreetcn.com/articles/3787359" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h3>6. [财经] 今天，美股开始“23小时交易”</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: 交易制度结构性变化，多源交叉（新浪、澎湃、BBC、CNBC），对亚洲时段投资者交易策略有实际影响。</li>
+<li><strong>可行动作</strong>: 评估延长交易时段对自身美股/A股联动策略的影响</li>
+<li><strong>来源</strong>: 华尔街见闻 · <a href="https://wallstreetcn.com/articles/3787459" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h3>7. [技术趋势] JetBrains 启动自愿离职计划：AI 冲击下，Kotlin 的未来在哪里</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: 命中职业/裁员/技能关键词，反映AI对开发者工具链与语言生态的真实冲击，对职业规划有参考价值。</li>
+<li><strong>可行动作</strong>: 关注Kotlin生态动向，评估自身技术栈的AI抗替代性</li>
+<li><strong>来源</strong>: 掘金热文 · <a href="https://juejin.cn/post/7714924176699818019" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h3>8. [科技·海外] 苹果可能为AI Agent建应用商店</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: Agent分发渠道若成立将重塑AI产品商业化路径，对Agent方向从业者有前瞻价值。</li>
+<li><strong>可行动作</strong>: 仅观察，跟踪苹果官方是否确认</li>
+<li><strong>来源</strong>: The Verge · <a href="https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h3>9. [科技·海外] Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: AI编程工具赛道泡沫信号，对判断AI应用层创业与就业风险有警示意义。</li>
+<li><strong>可行动作</strong>: 复盘vibe-coding赛道竞争格局，警惕同类工具选型风险</li>
+<li><strong>来源</strong>: TechCrunch · <a href="https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h3>10. [新闻时政] “国家队”入市护盘信号明显，股票型ETF总规模增至3.1万亿元</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: 与上证报头版稳市政策形成多源交叉，对A股仓位与ETF配置有直接参考。</li>
+<li><strong>可行动作</strong>: 关注宽基ETF资金流向作为短期仓位信号</li>
+<li><strong>来源</strong>: 澎湃热榜 · <a href="https://www.thepaper.cn/newsDetail_forward_34641267" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h2>📉 排除说明</h2>
+<p>排除了微博/百度热搜的娱乐八卦与社会琐事、B站二次元视频、纯行情播报（黄金油价比特币单日涨跌）、以及同一事件重复报道（英伟达质询、23小时交易仅留信息量最大的一条）。</p>
+<h2>📖 深读摘要</h2>
+<h3>1. 美国国家安全局拟对AI密码学研究设限，谷歌、OpenAI、Anthropic已暂停相关工作</h3>
+<h3>摘要</h3>
+<p>美国国家安全局（NSA）正考虑对AI企业的密码学研究施加全面限制，拟要求研究人员取得安全许可、限制商业AI用户发现加密弱点的能力，且AI辅助破译的重大发现须经NSA先行审阅。谷歌、OpenAI和Anthropic已应NSA要求暂停相关工作，谷歌研究11月基本停摆，Anthropic自10月起搁置。若规则落地，将是美国自上世纪90年代以来最严格的密码技术管控。两家公司在声明中警告，放缓合法研究并不能阻止对手取得类似发现。</p>
+<h3>为什么重要</h3>
+<p>对关注科技与投资理财的读者而言，这直接关系到AI头部公司的研发节奏与政策风险，也牵动加密资产市场情绪（消息传出前NSA刚联合企业宣布部分加密协议安全性弱于此前认知，比特币随即大跌）。对学习成长与职业判断来说，这是一个&quot;安全监管如何介入前沿技术&quot;的典型样本，值得跟踪其是否成为正式规则。</p>
+<h3>值得记住</h3>
+<p>最反常识的一点：独立安全专家指出&quot;没有办法对数学保持垄断&quot;——NSA试图将AI驱动的加密研究国有化，但外国AI企业仍可自由开展美国人无法进行的研究，限制效果存疑。</p>
+<hr>
+<h3>2. 突发！OpenAI、Anthropic被曝叫停密码学研究，最强模型已被紧急撤回</h3>
+<h3>摘要</h3>
+<p>36氪转载报道称，美国政府秘密驳回或撤回了多款尚未发布的AI模型，OpenAI、Anthropic、谷歌三大AI实验室据报相继暂停AI密码学研究。报道称，三大实验室今年夏天曾向相关机构透露，只要投入足够算力，AI就有可能破解现有部分加密技术。NSA据称不仅叫停研究，还在酝酿要求密码学AI研究人员持安全许可、限制模型发现加密弱点的能力、重大发现须经NSA优先审查等新规。报道同时提到，奥特曼公开表示现代加密从未被数学证明绝对安全，而比特币下跌、AI巨头股价上涨，风投人Bill Gurley则公开批评AI巨头夸大其词。</p>
+<h3>为什么重要</h3>
+<p>对关注AI行业与投资理财的读者，这条消息涉及头部AI公司的监管风险与市场情绪波动，值得留意后续对AI板块估值和加密资产价格的传导；对技术从业者，则提示AI安全能力边界正被纳入政府审查框架。</p>
+<h3>值得记住</h3>
+<p>报道称，三大AI实验室向相关机构透露的核心判断是：只要投入足够算力，AI就可能破解现有部分加密技术——这是此次监管急刹车的直接触发点。</p>
+<hr>
+<h3>3. 写给前后端工程师的 AI Agent 学习全景图：从碎片概念到 0-1 上线交付</h3>
+<h3>摘要</h3>
+<p>这篇文章面向想从传统前后端转向 AI Agent 开发的工程师，试图把零散的概念、框架名词和工程能力串成一条从 0 到 1 上线的完整学习路径。作者把路线拆成四个递进阶段：先想清目标与边界，再不用框架手写单 Agent 最小链路，然后进入生产级工程（控制与编排、量化与测评、通用工程底座），最后理解模型与 Agent 的能力边界。核心主张是先吃透前三阶段即可覆盖大部分真实交付，框架按需引入，不要为 Agent 而 Agent。文中还用一张对照表把 Agent 概念映射到传统前后端经验（如结构化输出对应 DTO 校验、Checkpoint 对应断点续传）。</p>
+<h3>为什么重要</h3>
+<p>对前后端工程师来说，这篇文章的价值在于把“要不要转、怎么转 AI Agent”从焦虑变成可执行的路线图，尤其适合工作或学习中需要判断先学什么、哪些可以暂缓的人。对关注技术趋势与职业配置的读者，它也提示了工程底座和测评能力才是传统工程师的迁移优势所在。</p>
+<h3>值得记住</h3>
+<p>一个反常识点：仅靠 Prompt 约束结构化输出只能“提高合规概率”，无法提供百分之百的语法保证，因为模型采样过程未被干预；真正稳定的方案要理解约束解码等机制。</p></main>
+<footer>自动生成 · 数据来自公开信息源 · 仅供个人学习研究，不构成投资建议</footer>
+</body></html>
