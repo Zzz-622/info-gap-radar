@@ -1,97 +1,97 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "mode": "LLM 精选",
   "picks": [
     {
-      "title": "美国国家安全局拟对AI密码学研究设限，谷歌、OpenAI、Anthropic已暂停相关工作",
-      "link": "https://wallstreetcn.com/articles/3787463",
+      "title": "每个人都在讨论“AI资本开支下调”，彭博率先“开炮”：“AI云”大砍40%，削减5000亿美元",
+      "link": "https://wallstreetcn.com/articles/3787507",
       "source": "华尔街见闻",
       "domain": "财经",
       "score": 95,
-      "reason": "AI安全监管首次直接触及前沿模型能力边界，多源交叉（36氪、雪球、CNBC均报道），对AI从业者判断技术路线与合规风险有直接价值。",
-      "action": "跟踪NSA政策细则与各实验室恢复时间表，评估自身AI项目是否涉及密码学相关能力"
+      "reason": "AI资本开支下修是当前算力、芯片、AI云产业链最核心的定价变量，直接决定相关股票与融资环境走向。",
+      "action": "对照自己持仓/关注清单里的算力、存储、AI云标的，评估资本开支下修对估值的影响"
     },
     {
-      "title": "突发！OpenAI、Anthropic被曝叫停密码学研究，最强模型已被紧急撤回",
-      "link": "https://www.36kr.com/p/4101424672802050",
-      "source": "36氪24h热榜",
-      "domain": "科技商业",
-      "score": 92,
-      "reason": "与华尔街见闻同一事件但提供更细的模型撤回细节，是今日AI领域信息差最强的一条。",
-      "action": "阅读原文确认被撤回模型型号与影响范围"
-    },
-    {
-      "title": "写给前后端工程师的 AI Agent 学习全景图：从碎片概念到 0-1 上线交付",
-      "link": "https://juejin.cn/post/7715083820814778402",
-      "source": "掘金热文",
-      "domain": "技术趋势",
-      "score": 88,
-      "reason": "直接命中用户Agent/编程/学习成长用途，提供从概念到交付的系统路径，长期可进学习主题。",
-      "action": "收藏并按其路线图制定本周Agent学习计划"
-    },
-    {
-      "title": "美银警告：美联储想要重新降息，市场可能得先经历一轮阵痛",
-      "link": "https://wallstreetcn.com/articles/3787451",
+      "title": "国产之光！全世界都在抢显存，MiniMax 却找到了便宜 99% 的「平替」",
+      "link": "https://wallstreetcn.com/articles/3787548",
       "source": "华尔街见闻",
+      "domain": "财经",
+      "score": 92,
+      "reason": "KV Cache成本降99%若成立，会显著改变大模型推理成本曲线与显存/存储需求结构，是少有人注意但影响深远的技术信号。",
+      "action": "读原文确认技术路径（SSD/昇腾适配），关注对存储股与推理成本的影响"
+    },
+    {
+      "title": "MiniMax 开源 MFlashKV：用国产 SSD 将 KV Cache 成本降低约 99%，已适配华为昇腾 950DT",
+      "link": "https://m.ithome.com/html/1038307.htm",
+      "source": "IT之家",
+      "domain": "科技数码",
+      "score": 90,
+      "reason": "与上条同一信号的多源交叉验证，且明确开源+国产芯片适配，对开发者可直接上手。",
+      "action": "查看开源仓库，评估能否用于自己的推理部署降本"
+    },
+    {
+      "title": "段永平：Claude已经写了99%的代码了，码农的工作大概是没了",
+      "link": "https://finance.sina.com.cn/roll/2026-12-08/doc-inkckpfy2994745.shtml",
+      "source": "新浪财经新闻",
       "domain": "财经",
       "score": 85,
-      "reason": "降息路径判断直接影响股票/债券/基金配置，且与本周美联储议息日程形成行动窗口。",
-      "action": "结合本周议息结果调整债券久期与权益仓位预期"
+      "reason": "直接命中职业与技能焦虑，是判断编程岗位长期走向的一个高关注度观点信号。",
+      "action": "结合自身技能栈，思考把AI编码工具纳入日常工作流的具体切入点"
     },
     {
-      "title": "本周重磅日程：美联储加不加？加多少？",
-      "link": "https://wallstreetcn.com/articles/3787359",
-      "source": "华尔街见闻",
-      "domain": "财经",
+      "title": "大厂开始“滚动式裁员”",
+      "link": "https://www.huxiu.com/article/4910793.html",
+      "source": "虎嗅网热文",
+      "domain": "科技商业",
       "score": 83,
-      "reason": "本周核心宏观事件日历，是投资决策的时间锚点，信息差在于市场对加息幅度分歧。",
-      "action": "标记议息会议时间，提前设定各情景应对"
+      "reason": "“滚动式裁员”是新形态的用工收缩信号，对职业规划与行业选择有直接参考价值。",
+      "action": "读原文了解哪些业务线/岗位受影响最大，评估自身行业风险"
     },
     {
-      "title": "今天，美股开始“23小时交易”",
-      "link": "https://wallstreetcn.com/articles/3787459",
+      "title": "英伟达、微软、OpenAI 与 Notion 组建 Interoperable Context 工作组 推动 AI 智能体上下文互通",
+      "link": "https://www.pingwest.com/w/320337",
+      "source": "Readhub",
+      "domain": "科技商业",
+      "score": 82,
+      "reason": "Agent上下文互通标准若落地，会重塑Agent开发范式，属于长期值得跟踪的技术主题。",
+      "action": "关注工作组进展，评估自己Agent项目未来兼容该标准的成本"
+    },
+    {
+      "title": "中国11月出口同比增30.2%，进口同比增41.8%，创逾五年新高，前11个月集成电路出口实现倍增",
+      "link": "https://wallstreetcn.com/articles/3787563",
       "source": "华尔街见闻",
       "domain": "财经",
       "score": 80,
-      "reason": "交易制度结构性变化，多源交叉（新浪、澎湃、BBC、CNBC），对亚洲时段投资者交易策略有实际影响。",
-      "action": "评估延长交易时段对自身美股/A股联动策略的影响"
+      "reason": "集成电路出口倍增是芯片产业链景气度的硬数据，对投资判断有直接价值。",
+      "action": "对照半导体板块基本面，判断出口数据是否已被price in"
     },
     {
-      "title": "JetBrains 启动自愿离职计划：AI 冲击下，Kotlin 的未来在哪里",
-      "link": "https://juejin.cn/post/7714924176699818019",
-      "source": "掘金热文",
-      "domain": "技术趋势",
+      "title": "两部门：社保基金境内投资股票等权益类资产比例合计不得超过40%",
+      "link": "https://wallstreetcn.com/articles/3787506",
+      "source": "华尔街见闻",
+      "domain": "财经",
       "score": 78,
-      "reason": "命中职业/裁员/技能关键词，反映AI对开发者工具链与语言生态的真实冲击，对职业规划有参考价值。",
-      "action": "关注Kotlin生态动向，评估自身技术栈的AI抗替代性"
+      "reason": "社保基金权益上限新规影响长期资金入市节奏，是A股资金面的结构性变量。",
+      "action": "仅观察，跟踪后续细则与市场解读"
     },
     {
-      "title": "苹果可能为AI Agent建应用商店",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
-      "source": "The Verge",
-      "domain": "科技·海外",
+      "title": "广发郭磊：政治局会议的六个政策信号",
+      "link": "https://wallstreetcn.com/articles/3787515",
+      "source": "华尔街见闻",
+      "domain": "财经",
       "score": 76,
-      "reason": "Agent分发渠道若成立将重塑AI产品商业化路径，对Agent方向从业者有前瞻价值。",
-      "action": "仅观察，跟踪苹果官方是否确认"
+      "reason": "政治局会议“稳市机制”首提，是年末政策定调的关键解读，影响明年资产配置判断。",
+      "action": "读六个信号要点，更新对明年政策与市场的主线判断"
     },
     {
-      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
-      "link": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+      "link": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
       "source": "TechCrunch",
       "domain": "科技·海外",
       "score": 74,
-      "reason": "AI编程工具赛道泡沫信号，对判断AI应用层创业与就业风险有警示意义。",
-      "action": "复盘vibe-coding赛道竞争格局，警惕同类工具选型风险"
-    },
-    {
-      "title": "“国家队”入市护盘信号明显，股票型ETF总规模增至3.1万亿元",
-      "link": "https://www.thepaper.cn/newsDetail_forward_34641267",
-      "source": "澎湃热榜",
-      "domain": "新闻时政",
-      "score": 72,
-      "reason": "与上证报头版稳市政策形成多源交叉，对A股仓位与ETF配置有直接参考。",
-      "action": "关注宽基ETF资金流向作为短期仓位信号"
+      "reason": "英伟达与监管的隐秘交易解释了国产AI追赶的底层原因，是少有人注意的信息差。",
+      "action": "读原文，补充对中美算力博弈格局的认知"
     }
   ],
-  "noise_note": "排除了微博/百度热搜的娱乐八卦与社会琐事、B站二次元视频、纯行情播报（黄金油价比特币单日涨跌）、以及同一事件重复报道（英伟达质询、23小时交易仅留信息量最大的一条）。"
+  "noise_note": "排除了大量舆情热点（梁杰财案、明星捐款、机票跳水等纯流量话题）、雪球情绪化标题帖、Product Hunt新品罗列及与画像无关的日常琐事，同主题（特斯拉/SpaceX合并、AI资本开支）只保留信息量最大的一条。"
 }
