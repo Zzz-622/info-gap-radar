@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#c96845">
+<link rel="manifest" href="../manifest.json">
+<link rel="icon" href="../icon.svg">
+<title>radar-2026-12-09-picks · 信息差雷达</title>
+<style>
+:root{
+  color-scheme:light;
+  --paper:#f7f4ef;
+  --paper-deep:#eee9e1;
+  --surface:#fffdfa;
+  --surface-soft:#fbf8f3;
+  --ink:#2f2a26;
+  --ink-soft:#766d65;
+  --line:#e6dfd6;
+  --line-strong:#d8cec3;
+  --accent:#c96845;
+  --accent-deep:#a94f32;
+  --accent-soft:#f5e5dc;
+  --shadow:0 18px 50px rgba(72,53,39,.08),0 2px 8px rgba(72,53,39,.04);
+}
+*{box-sizing:border-box}
+html{background:var(--paper);scroll-behavior:smooth}
+body{
+  max-width:1080px;
+  margin:0 auto;
+  padding:28px clamp(18px,4vw,56px) 52px;
+  background:var(--paper);
+  color:var(--ink);
+  font-family:Inter,ui-sans-serif,system-ui,-apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  font-size:16px;
+  line-height:1.78;
+  word-break:break-word;
+  -webkit-font-smoothing:antialiased;
+}
+header{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:20px;
+  margin-bottom:30px;
+}
+header h1{
+  margin:0;
+  color:var(--ink);
+  font-size:1.05rem;
+  font-weight:700;
+  letter-spacing:.01em;
+  line-height:1.3;
+}
+nav{
+  display:flex;
+  flex-wrap:wrap;
+  gap:4px;
+  margin:0;
+  padding:4px;
+  background:rgba(255,253,250,.72);
+  border:1px solid var(--line);
+  border-radius:999px;
+  box-shadow:0 2px 7px rgba(72,53,39,.04);
+}
+nav a{
+  padding:5px 15px;
+  border:1px solid transparent;
+  border-radius:999px;
+  color:var(--ink-soft);
+  font-size:.88rem;
+  font-weight:600;
+  line-height:1.25;
+  text-decoration:none;
+  transition:background .18s ease,color .18s ease,border-color .18s ease;
+}
+nav a:hover{color:var(--accent-deep);background:var(--accent-soft)}
+nav a.on{background:var(--accent);border-color:var(--accent);color:#fffaf6}
+main{
+  min-height:360px;
+  padding:clamp(24px,5vw,58px);
+  background:var(--surface);
+  border:1px solid rgba(216,206,195,.72);
+  border-radius:24px;
+  box-shadow:var(--shadow);
+}
+h1,h2,h3{color:var(--ink);text-wrap:balance}
+main h1{
+  margin:0 0 1.35rem;
+  font-family:Georgia,"Songti SC","Noto Serif CJK SC",serif;
+  font-size:clamp(1.8rem,3vw,2.45rem);
+  font-weight:600;
+  letter-spacing:-.025em;
+  line-height:1.28;
+}
+h2{
+  display:flex;
+  align-items:center;
+  gap:11px;
+  margin:2.35rem 0 .9rem;
+  padding-bottom:.62rem;
+  border-bottom:1px solid var(--line);
+  font-size:1.16rem;
+  font-weight:700;
+  letter-spacing:-.01em;
+  line-height:1.4;
+}
+h2::before{
+  width:5px;
+  height:1.05em;
+  flex:0 0 5px;
+  border-radius:999px;
+  background:var(--accent);
+  content:"";
+}
+h3{
+  margin:1.5rem 0 .45rem;
+  font-size:1rem;
+  font-weight:700;
+  line-height:1.55;
+}
+p{margin:.72rem 0}
+a{color:var(--accent-deep);text-decoration-thickness:1px;text-underline-offset:3px}
+a:hover{color:var(--accent);text-decoration-thickness:2px}
+blockquote{
+  margin:0 0 1.8rem;
+  padding:12px 16px;
+  background:var(--accent-soft);
+  border:1px solid #edcfc1;
+  border-left:4px solid var(--accent);
+  border-radius:0 12px 12px 0;
+  color:#70574c;
+  font-size:.93rem;
+}
+li{margin:7px 0;padding-left:3px}
+li::marker{color:var(--accent);font-weight:700}
+ul,ol{padding-left:24px}
+strong{color:var(--ink);font-weight:750}
+code{
+  padding:.14em .42em;
+  background:var(--paper-deep);
+  border:1px solid var(--line);
+  border-radius:5px;
+  color:var(--accent-deep);
+  font-size:.9em;
+}
+hr{margin:2.2rem 0;border:0;border-top:1px solid var(--line)}
+footer{
+  margin:24px 6px 0;
+  padding-top:16px;
+  color:var(--ink-soft);
+  border-top:1px solid var(--line-strong);
+  font-size:.78rem;
+  letter-spacing:.01em;
+  text-align:center;
+}
+.meta{margin:-.55rem 0 2rem;color:var(--ink-soft);font-size:.85rem}
+.cover{
+  overflow:hidden;
+  margin:0 0 22px;
+  background:var(--surface);
+  border:1px solid rgba(216,206,195,.72);
+  border-radius:24px;
+  box-shadow:var(--shadow);
+}
+.cover img{
+  display:block;
+  width:100%;
+  aspect-ratio:16/9;
+  object-fit:cover;
+}
+@media (max-width:700px){
+  body{padding:18px 12px 32px;font-size:15px}
+  header{align-items:flex-start;flex-direction:column;gap:12px;margin:0 4px 18px}
+  nav{width:100%}
+  nav a{flex:1;text-align:center}
+  .cover{margin-bottom:14px;border-radius:18px}
+  main{padding:24px 20px;border-radius:18px}
+  main h1{font-size:1.8rem}
+  h2{margin-top:2rem}
+}
+</style></head>
+<body>
+<header><h1>📡 信息差雷达</h1><nav><a href="../index.html">今日</a><a href="../archive.html" class=on>归档</a></nav></header>
+
+<main><h1>今日精选 · 2026-12-09</h1>
+<blockquote>私人编辑 · 画像: 职业与工作/学习成长/投资理财 · 模式: LLM 精选 · 数据时间: 2026-12-09T09:04:12</blockquote>
+<h2>🎯 值得你看的 10 条</h2>
+<h3>1. [财经] 新“美联储通讯社”：周四加息“板上钉钉”，问题是明年还加几次？</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: 加息路径直接决定债券、基金与股票估值，是今天对投资最有杠杆的一条信息。</li>
+<li><strong>可行动作</strong>: 关注周四决议与点阵图，提前检查持仓久期与利率敏感板块</li>
+<li><strong>来源</strong>: 华尔街见闻 · <a href="https://wallstreetcn.com/articles/3787615" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h3>2. [财经] 中国11月CPI同比增长0.6%，数据存储设备同比上涨40.3%，PPI同比增长5.3%</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: 存储设备涨价40%是算力/芯片产业链的硬数据信号，比概念炒作更可验证。</li>
+<li><strong>可行动作</strong>: 跟踪存储与算力硬件相关标的与产业链公司</li>
+<li><strong>来源</strong>: 华尔街见闻 · <a href="https://wallstreetcn.com/articles/3787661" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h3>3. [财经] Token用量暴涨，收入却停滞！美银警告AI投资或更早见顶</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: 用量涨而收入不涨是AI商业模式的关键裂缝，对AI相关投资判断有前瞻价值。</li>
+<li><strong>可行动作</strong>: 复盘AI持仓的变现逻辑，警惕只讲用量的叙事</li>
+<li><strong>来源</strong>: 华尔街见闻 · <a href="https://wallstreetcn.com/articles/3787607" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h3>4. [科技商业] 字节组织巨震，一切都指向“在AI上必须要赢”</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: 字节CEO兼任大模型负责人，多源交叉出现，是AI组织与职业机会的强信号。</li>
+<li><strong>可行动作</strong>: 关注字节AI岗位与业务线调整，评估跳槽/合作机会</li>
+<li><strong>来源</strong>: 36氪24h热榜 · <a href="https://www.36kr.com/p/4104383594759937" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h3>5. [科技数码] 消息称余承东已不再直接负责华为 AI 大模型业务，盘古大模型重回 2012 实验室</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: 华为大模型权责回归研究院，影响国内大模型竞争格局与相关岗位走向。</li>
+<li><strong>可行动作</strong>: 仅观察，留意盘古后续发布节奏变化</li>
+<li><strong>来源</strong>: IT之家 · <a href="https://m.ithome.com/html/1039076.htm" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h3>6. [技术趋势] 停更半年，从前端转到 Agent 的真实经历与思考</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: 一线开发者转型Agent的实操复盘，直接对应技能升级与职业路径。</li>
+<li><strong>可行动作</strong>: 读完提炼可复用的学习路线，评估自身转型窗口</li>
+<li><strong>来源</strong>: 掘金热文 · <a href="https://juejin.cn/post/7716000771234611226" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h3>7. [技术趋势] 怎么让 AI 写十万行代码不腐化：我的 AGENTS.md、Pre-Push 门禁与活体 Wiki</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: 可直接落地的AI编码工程规范，提升开发效率且长期可复用。</li>
+<li><strong>可行动作</strong>: 把AGENTS.md与门禁方案试用到自己的项目</li>
+<li><strong>来源</strong>: 掘金热文 · <a href="https://juejin.cn/post/7715588442160742440" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h3>8. [技术趋势] JetBrains宣布启动自愿离职计划，五味杂陈。</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: 开发工具头部公司裁员信号，反映编程工具行业与开发者就业环境变化。</li>
+<li><strong>可行动作</strong>: 关注所在技术栈的行业景气度，更新简历与技能储备</li>
+<li><strong>来源</strong>: 掘金热文 · <a href="https://juejin.cn/post/7716860704653426739" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h3>9. [财经] 逆势吸金！11月全球投资者净买入67亿美元中国股票</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: 外资流向是A股配置的可行动信号，与稳市机制形成交叉验证。</li>
+<li><strong>可行动作</strong>: 结合稳市政策评估A股仓位，关注外资偏好板块</li>
+<li><strong>来源</strong>: 新浪财经新闻 · <a href="https://finance.sina.com.cn/stock/marketresearch/2026-12-09/doc-inkcnsey2490524.shtml" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h3>10. [财经] Anthropic收紧Claude使用规则：禁止所有用户利用AI开发密码破解方法</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: 头部模型厂商合规收紧，影响开发者使用边界与AI安全类产品方向。</li>
+<li><strong>可行动作</strong>: 检查自己基于Claude的产品是否触碰新规</li>
+<li><strong>来源</strong>: 华尔街见闻 · <a href="https://wallstreetcn.com/articles/3787634" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h2>📉 排除说明</h2>
+<p>排除了百度/微博娱乐与社会琐事热搜、航展与影视八卦、雪球个股情绪帖及同主题重复的AI泡沫与美联储评论。</p>
+<h2>📖 深读摘要</h2>
+<h3>1. 新“美联储通讯社”：周四加息“板上钉钉”，问题是明年还加几次？</h3>
+<h3>摘要</h3>
+<p>文章围绕美联储即将于周四宣布的加息决定展开，指出加息25个基点已“板上钉钉”，但真正的悬念在于明年还会加几次。有“新美联储通讯社”之称的记者Nick Timiraos认为，美联储主席沃什的发布会未必能给出明确指引，官员的经济预测、声明修改和反对票才是更清晰的信号。文章还提到近期通胀数据表现糟糕、企业涨价压力未消，而美联储内部对后续紧缩路径分歧加剧，市场则已出现油价、铜价和科技股下跌等降温迹象。</p>
+<h3>为什么重要</h3>
+<p>对投资理财而言，这篇文章直接关系到利率敏感型资产的定价逻辑：明年加息次数的不确定性会影响股票、债券和汇率的走势判断。对工作与学习成长来说，它也提供了一个观察央行沟通策略与市场预期如何互动的典型案例。</p>
+<h3>值得记住</h3>
+<p>一个关键数据：剔除食品和能源后，截至10月的三个月通胀年率为3.6%，高于过去12个月的3.3%——通胀不仅没降，反而在加速，这是官员们担忧继续加息的核心原因。</p>
+<hr>
+<h3>2. 中国11月CPI同比增长0.6%，数据存储设备同比上涨40.3%，PPI同比增长5.3%</h3>
+<h3>摘要</h3>
+<p>2026年11月中国CPI同比上涨0.6%，涨幅较上月收窄0.1个百分点，环比由平转降0.2%；核心CPI同比涨0.8%与上月持平。PPI同比上涨5.3%，涨幅回落0.4个百分点，环比由涨0.7%转为降0.3%。结构上呈现明显分化：国际有色金属、原油价格下行拖累上游行业及汽油、黄金饰品价格，而数据存储设备（同比+40.3%）、平板电脑（+27.6%）、计算机（+22.9%）、移动电话机（+18.3%）等高端制造产品大幅涨价，四项合计拉动CPI同比约0.28个百分点。统计局解读称，CPI环比转降主要受食品和服务价格回落影响，PPI环比转降则主要源于输入性因素带动相关行业价格回落。</p>
+<h3>为什么重要</h3>
+<p>对投资理财而言，这组数据揭示了当前通胀的&quot;冷热不均&quot;：传统上游与消费端偏弱，而AI/存储驱动的电子硬件涨价成为结构性主线，值得关注相关产业链的景气度与配置机会。对职业与学习成长而言，数据存储设备40%以上的同比涨幅是理解&quot;AI需求如何传导至终端价格&quot;的直观样本。</p>
+<h3>值得记住</h3>
+<p>数据存储设备价格同比上涨40.3%，与平板电脑、计算机、移动电话机四项合计仅拉动CPI同比约0.28个百分点——说明单一品类涨幅虽惊人，但在CPI篮子中权重有限，整体通胀仍被食品（鲜菜同比-23.6%）和能源价格拖累。</p>
+<hr>
+<h3>3. Token用量暴涨，收入却停滞！美银警告AI投资或更早见顶</h3>
+<h3>摘要</h3>
+<p>美银证券策略主管Raedler警告，AI资本支出周期的顶部可能比市场预期更早到来。核心依据是：AI token价格自今夏以来下跌约50%，token用量虽大幅攀升，但整体AI营收自6月底以来实际陷入停滞，价格战导致“增量不增收”。市场已出现结构性分化——AI受益标的近期大幅走弱，量子计算、网络安全及防御性板块反而领涨。美银建议投资者向防御性股票轮动，并将美国高收益信用利差视为关键风险观察指标。</p>
+<h3>为什么重要</h3>
+<p>对投资理财而言，这篇文章提示AI主题的“叙事”与“商业化现实”之间可能存在巨大落差，估值高企的AI标的风险在累积；对职业与学习成长而言，它提醒关注AI产业链中真正能变现的环节，而非盲目追逐算力与模型热度。</p>
+<h3>值得记住</h3>
+<p>关键测算：相关公司需在未来三年内将AI营收提升约10倍，才能实现合理回报——这一数字直观暴露了当前估值与商业化进展之间的鸿沟。</p></main>
+<footer>自动生成 · 数据来自公开信息源 · 仅供个人学习研究，不构成投资建议</footer>
+</body></html>

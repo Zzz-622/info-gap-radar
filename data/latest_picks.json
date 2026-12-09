@@ -1,97 +1,97 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "mode": "LLM 精选",
   "picks": [
     {
-      "title": "每个人都在讨论“AI资本开支下调”，彭博率先“开炮”：“AI云”大砍40%，削减5000亿美元",
-      "link": "https://wallstreetcn.com/articles/3787507",
+      "title": "新“美联储通讯社”：周四加息“板上钉钉”，问题是明年还加几次？",
+      "link": "https://wallstreetcn.com/articles/3787615",
       "source": "华尔街见闻",
       "domain": "财经",
       "score": 95,
-      "reason": "AI资本开支下修是当前算力、芯片、AI云产业链最核心的定价变量，直接决定相关股票与融资环境走向。",
-      "action": "对照自己持仓/关注清单里的算力、存储、AI云标的，评估资本开支下修对估值的影响"
+      "reason": "加息路径直接决定债券、基金与股票估值，是今天对投资最有杠杆的一条信息。",
+      "action": "关注周四决议与点阵图，提前检查持仓久期与利率敏感板块"
     },
     {
-      "title": "国产之光！全世界都在抢显存，MiniMax 却找到了便宜 99% 的「平替」",
-      "link": "https://wallstreetcn.com/articles/3787548",
+      "title": "中国11月CPI同比增长0.6%，数据存储设备同比上涨40.3%，PPI同比增长5.3%",
+      "link": "https://wallstreetcn.com/articles/3787661",
       "source": "华尔街见闻",
       "domain": "财经",
       "score": 92,
-      "reason": "KV Cache成本降99%若成立，会显著改变大模型推理成本曲线与显存/存储需求结构，是少有人注意但影响深远的技术信号。",
-      "action": "读原文确认技术路径（SSD/昇腾适配），关注对存储股与推理成本的影响"
+      "reason": "存储设备涨价40%是算力/芯片产业链的硬数据信号，比概念炒作更可验证。",
+      "action": "跟踪存储与算力硬件相关标的与产业链公司"
     },
     {
-      "title": "MiniMax 开源 MFlashKV：用国产 SSD 将 KV Cache 成本降低约 99%，已适配华为昇腾 950DT",
-      "link": "https://m.ithome.com/html/1038307.htm",
+      "title": "Token用量暴涨，收入却停滞！美银警告AI投资或更早见顶",
+      "link": "https://wallstreetcn.com/articles/3787607",
+      "source": "华尔街见闻",
+      "domain": "财经",
+      "score": 90,
+      "reason": "用量涨而收入不涨是AI商业模式的关键裂缝，对AI相关投资判断有前瞻价值。",
+      "action": "复盘AI持仓的变现逻辑，警惕只讲用量的叙事"
+    },
+    {
+      "title": "字节组织巨震，一切都指向“在AI上必须要赢”",
+      "link": "https://www.36kr.com/p/4104383594759937",
+      "source": "36氪24h热榜",
+      "domain": "科技商业",
+      "score": 88,
+      "reason": "字节CEO兼任大模型负责人，多源交叉出现，是AI组织与职业机会的强信号。",
+      "action": "关注字节AI岗位与业务线调整，评估跳槽/合作机会"
+    },
+    {
+      "title": "消息称余承东已不再直接负责华为 AI 大模型业务，盘古大模型重回 2012 实验室",
+      "link": "https://m.ithome.com/html/1039076.htm",
       "source": "IT之家",
       "domain": "科技数码",
-      "score": 90,
-      "reason": "与上条同一信号的多源交叉验证，且明确开源+国产芯片适配，对开发者可直接上手。",
-      "action": "查看开源仓库，评估能否用于自己的推理部署降本"
+      "score": 85,
+      "reason": "华为大模型权责回归研究院，影响国内大模型竞争格局与相关岗位走向。",
+      "action": "仅观察，留意盘古后续发布节奏变化"
     },
     {
-      "title": "段永平：Claude已经写了99%的代码了，码农的工作大概是没了",
-      "link": "https://finance.sina.com.cn/roll/2026-12-08/doc-inkckpfy2994745.shtml",
+      "title": "停更半年，从前端转到 Agent 的真实经历与思考",
+      "link": "https://juejin.cn/post/7716000771234611226",
+      "source": "掘金热文",
+      "domain": "技术趋势",
+      "score": 84,
+      "reason": "一线开发者转型Agent的实操复盘，直接对应技能升级与职业路径。",
+      "action": "读完提炼可复用的学习路线，评估自身转型窗口"
+    },
+    {
+      "title": "怎么让 AI 写十万行代码不腐化：我的 AGENTS.md、Pre-Push 门禁与活体 Wiki",
+      "link": "https://juejin.cn/post/7715588442160742440",
+      "source": "掘金热文",
+      "domain": "技术趋势",
+      "score": 82,
+      "reason": "可直接落地的AI编码工程规范，提升开发效率且长期可复用。",
+      "action": "把AGENTS.md与门禁方案试用到自己的项目"
+    },
+    {
+      "title": "JetBrains宣布启动自愿离职计划，五味杂陈。",
+      "link": "https://juejin.cn/post/7716860704653426739",
+      "source": "掘金热文",
+      "domain": "技术趋势",
+      "score": 78,
+      "reason": "开发工具头部公司裁员信号，反映编程工具行业与开发者就业环境变化。",
+      "action": "关注所在技术栈的行业景气度，更新简历与技能储备"
+    },
+    {
+      "title": "逆势吸金！11月全球投资者净买入67亿美元中国股票",
+      "link": "https://finance.sina.com.cn/stock/marketresearch/2026-12-09/doc-inkcnsey2490524.shtml",
       "source": "新浪财经新闻",
       "domain": "财经",
-      "score": 85,
-      "reason": "直接命中职业与技能焦虑，是判断编程岗位长期走向的一个高关注度观点信号。",
-      "action": "结合自身技能栈，思考把AI编码工具纳入日常工作流的具体切入点"
-    },
-    {
-      "title": "大厂开始“滚动式裁员”",
-      "link": "https://www.huxiu.com/article/4910793.html",
-      "source": "虎嗅网热文",
-      "domain": "科技商业",
-      "score": 83,
-      "reason": "“滚动式裁员”是新形态的用工收缩信号，对职业规划与行业选择有直接参考价值。",
-      "action": "读原文了解哪些业务线/岗位受影响最大，评估自身行业风险"
-    },
-    {
-      "title": "英伟达、微软、OpenAI 与 Notion 组建 Interoperable Context 工作组 推动 AI 智能体上下文互通",
-      "link": "https://www.pingwest.com/w/320337",
-      "source": "Readhub",
-      "domain": "科技商业",
-      "score": 82,
-      "reason": "Agent上下文互通标准若落地，会重塑Agent开发范式，属于长期值得跟踪的技术主题。",
-      "action": "关注工作组进展，评估自己Agent项目未来兼容该标准的成本"
-    },
-    {
-      "title": "中国11月出口同比增30.2%，进口同比增41.8%，创逾五年新高，前11个月集成电路出口实现倍增",
-      "link": "https://wallstreetcn.com/articles/3787563",
-      "source": "华尔街见闻",
-      "domain": "财经",
-      "score": 80,
-      "reason": "集成电路出口倍增是芯片产业链景气度的硬数据，对投资判断有直接价值。",
-      "action": "对照半导体板块基本面，判断出口数据是否已被price in"
-    },
-    {
-      "title": "两部门：社保基金境内投资股票等权益类资产比例合计不得超过40%",
-      "link": "https://wallstreetcn.com/articles/3787506",
-      "source": "华尔街见闻",
-      "domain": "财经",
-      "score": 78,
-      "reason": "社保基金权益上限新规影响长期资金入市节奏，是A股资金面的结构性变量。",
-      "action": "仅观察，跟踪后续细则与市场解读"
-    },
-    {
-      "title": "广发郭磊：政治局会议的六个政策信号",
-      "link": "https://wallstreetcn.com/articles/3787515",
-      "source": "华尔街见闻",
-      "domain": "财经",
       "score": 76,
-      "reason": "政治局会议“稳市机制”首提，是年末政策定调的关键解读，影响明年资产配置判断。",
-      "action": "读六个信号要点，更新对明年政策与市场的主线判断"
+      "reason": "外资流向是A股配置的可行动信号，与稳市机制形成交叉验证。",
+      "action": "结合稳市政策评估A股仓位，关注外资偏好板块"
     },
     {
-      "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
-      "link": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
-      "source": "TechCrunch",
-      "domain": "科技·海外",
-      "score": 74,
-      "reason": "英伟达与监管的隐秘交易解释了国产AI追赶的底层原因，是少有人注意的信息差。",
-      "action": "读原文，补充对中美算力博弈格局的认知"
+      "title": "Anthropic收紧Claude使用规则：禁止所有用户利用AI开发密码破解方法",
+      "link": "https://wallstreetcn.com/articles/3787634",
+      "source": "华尔街见闻",
+      "domain": "财经",
+      "score": 72,
+      "reason": "头部模型厂商合规收紧，影响开发者使用边界与AI安全类产品方向。",
+      "action": "检查自己基于Claude的产品是否触碰新规"
     }
   ],
-  "noise_note": "排除了大量舆情热点（梁杰财案、明星捐款、机票跳水等纯流量话题）、雪球情绪化标题帖、Product Hunt新品罗列及与画像无关的日常琐事，同主题（特斯拉/SpaceX合并、AI资本开支）只保留信息量最大的一条。"
+  "noise_note": "排除了百度/微博娱乐与社会琐事热搜、航展与影视八卦、雪球个股情绪帖及同主题重复的AI泡沫与美联储评论。"
 }
