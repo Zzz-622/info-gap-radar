@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#c96845">
+<link rel="manifest" href="../manifest.json">
+<link rel="icon" href="../icon.svg">
+<title>radar-2026-12-11-picks · 信息差雷达</title>
+<style>
+:root{
+  color-scheme:light;
+  --paper:#f7f4ef;
+  --paper-deep:#eee9e1;
+  --surface:#fffdfa;
+  --surface-soft:#fbf8f3;
+  --ink:#2f2a26;
+  --ink-soft:#766d65;
+  --line:#e6dfd6;
+  --line-strong:#d8cec3;
+  --accent:#c96845;
+  --accent-deep:#a94f32;
+  --accent-soft:#f5e5dc;
+  --shadow:0 18px 50px rgba(72,53,39,.08),0 2px 8px rgba(72,53,39,.04);
+}
+*{box-sizing:border-box}
+html{background:var(--paper);scroll-behavior:smooth}
+body{
+  max-width:1080px;
+  margin:0 auto;
+  padding:28px clamp(18px,4vw,56px) 52px;
+  background:var(--paper);
+  color:var(--ink);
+  font-family:Inter,ui-sans-serif,system-ui,-apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  font-size:16px;
+  line-height:1.78;
+  word-break:break-word;
+  -webkit-font-smoothing:antialiased;
+}
+header{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:20px;
+  margin-bottom:30px;
+}
+header h1{
+  margin:0;
+  color:var(--ink);
+  font-size:1.05rem;
+  font-weight:700;
+  letter-spacing:.01em;
+  line-height:1.3;
+}
+nav{
+  display:flex;
+  flex-wrap:wrap;
+  gap:4px;
+  margin:0;
+  padding:4px;
+  background:rgba(255,253,250,.72);
+  border:1px solid var(--line);
+  border-radius:999px;
+  box-shadow:0 2px 7px rgba(72,53,39,.04);
+}
+nav a{
+  padding:5px 15px;
+  border:1px solid transparent;
+  border-radius:999px;
+  color:var(--ink-soft);
+  font-size:.88rem;
+  font-weight:600;
+  line-height:1.25;
+  text-decoration:none;
+  transition:background .18s ease,color .18s ease,border-color .18s ease;
+}
+nav a:hover{color:var(--accent-deep);background:var(--accent-soft)}
+nav a.on{background:var(--accent);border-color:var(--accent);color:#fffaf6}
+main{
+  min-height:360px;
+  padding:clamp(24px,5vw,58px);
+  background:var(--surface);
+  border:1px solid rgba(216,206,195,.72);
+  border-radius:24px;
+  box-shadow:var(--shadow);
+}
+h1,h2,h3{color:var(--ink);text-wrap:balance}
+main h1{
+  margin:0 0 1.35rem;
+  font-family:Georgia,"Songti SC","Noto Serif CJK SC",serif;
+  font-size:clamp(1.8rem,3vw,2.45rem);
+  font-weight:600;
+  letter-spacing:-.025em;
+  line-height:1.28;
+}
+h2{
+  display:flex;
+  align-items:center;
+  gap:11px;
+  margin:2.35rem 0 .9rem;
+  padding-bottom:.62rem;
+  border-bottom:1px solid var(--line);
+  font-size:1.16rem;
+  font-weight:700;
+  letter-spacing:-.01em;
+  line-height:1.4;
+}
+h2::before{
+  width:5px;
+  height:1.05em;
+  flex:0 0 5px;
+  border-radius:999px;
+  background:var(--accent);
+  content:"";
+}
+h3{
+  margin:1.5rem 0 .45rem;
+  font-size:1rem;
+  font-weight:700;
+  line-height:1.55;
+}
+p{margin:.72rem 0}
+a{color:var(--accent-deep);text-decoration-thickness:1px;text-underline-offset:3px}
+a:hover{color:var(--accent);text-decoration-thickness:2px}
+blockquote{
+  margin:0 0 1.8rem;
+  padding:12px 16px;
+  background:var(--accent-soft);
+  border:1px solid #edcfc1;
+  border-left:4px solid var(--accent);
+  border-radius:0 12px 12px 0;
+  color:#70574c;
+  font-size:.93rem;
+}
+li{margin:7px 0;padding-left:3px}
+li::marker{color:var(--accent);font-weight:700}
+ul,ol{padding-left:24px}
+strong{color:var(--ink);font-weight:750}
+code{
+  padding:.14em .42em;
+  background:var(--paper-deep);
+  border:1px solid var(--line);
+  border-radius:5px;
+  color:var(--accent-deep);
+  font-size:.9em;
+}
+hr{margin:2.2rem 0;border:0;border-top:1px solid var(--line)}
+footer{
+  margin:24px 6px 0;
+  padding-top:16px;
+  color:var(--ink-soft);
+  border-top:1px solid var(--line-strong);
+  font-size:.78rem;
+  letter-spacing:.01em;
+  text-align:center;
+}
+.meta{margin:-.55rem 0 2rem;color:var(--ink-soft);font-size:.85rem}
+.cover{
+  overflow:hidden;
+  margin:0 0 22px;
+  background:var(--surface);
+  border:1px solid rgba(216,206,195,.72);
+  border-radius:24px;
+  box-shadow:var(--shadow);
+}
+.cover img{
+  display:block;
+  width:100%;
+  aspect-ratio:16/9;
+  object-fit:cover;
+}
+@media (max-width:700px){
+  body{padding:18px 12px 32px;font-size:15px}
+  header{align-items:flex-start;flex-direction:column;gap:12px;margin:0 4px 18px}
+  nav{width:100%}
+  nav a{flex:1;text-align:center}
+  .cover{margin-bottom:14px;border-radius:18px}
+  main{padding:24px 20px;border-radius:18px}
+  main h1{font-size:1.8rem}
+  h2{margin-top:2rem}
+}
+</style></head>
+<body>
+<header><h1>📡 信息差雷达</h1><nav><a href="../index.html">今日</a><a href="../archive.html" class=on>归档</a></nav></header>
+
+<main><h1>今日精选 · 2026-12-11</h1>
+<blockquote>私人编辑 · 画像: 职业与工作/学习成长/投资理财 · 模式: LLM 精选 · 数据时间: 2026-12-11T13:14:05</blockquote>
+<h2>🎯 值得你看的 10 条</h2>
+<h3>1. [财经] 鹰派美联储叠加算力债务危机！美股指重挫3%，英伟达跌超5%，AI云崩跌，美元创21个月新高</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: 加息预期+算力债务两条主线同日共振，直接决定AI产业链与美股持仓的风险敞口。</li>
+<li><strong>可行动作</strong>: 复盘持仓中AI算力/AI云相关标的，评估是否需降低beta；关注后续Nscale等算力商融资进展。</li>
+<li><strong>来源</strong>: 华尔街见闻 · <a href="https://wallstreetcn.com/articles/3787760" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h3>2. [财经] 狼真的来了！Nscale拉响算力债务危机警报，“资本开支收缩”叙事冲击AI产业链</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: 算力资本开支收缩是AI叙事的关键转折信号，与马斯克、CNBC多源交叉印证，信息差强。</li>
+<li><strong>可行动作</strong>: 把“AI资本开支周期”加入学习主题，跟踪英伟达/云厂商下季度capex指引。</li>
+<li><strong>来源</strong>: 华尔街见闻 · <a href="https://wallstreetcn.com/articles/3787852" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h3>3. [财经] DeepSeek谋IPO 估值或冲破1.6万亿超越阿里巴巴</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: 国产大模型龙头IPO是AI+投资双命中事件，估值锚将重塑整个国产AI板块。</li>
+<li><strong>可行动作</strong>: 关注招股节奏与定价区间，作为国产AI资产估值参照；仅观察，勿追高。</li>
+<li><strong>来源</strong>: 新浪财经新闻 · <a href="https://finance.sina.com.cn/roll/2026-12-11/doc-inkcsppx3636239.shtml" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h3>4. [财经] 中芯国际联创：中国不需要千百家公司做AI芯片，把华为、寒武纪用好</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: 产业权威对国产AI芯片格局的定调，直接影响芯片赛道投资逻辑与从业者方向选择。</li>
+<li><strong>可行动作</strong>: 梳理华为昇腾/寒武纪产业链标的，回避同质化AI芯片初创叙事。</li>
+<li><strong>来源</strong>: 华尔街见闻 · <a href="https://wallstreetcn.com/articles/3787862" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h3>5. [科技商业] 美国国会提出《TRACE 法案》，要求 Hugging Face、GitHub 下载开源 AI 模型实名制</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: 开源模型下载实名制若落地将改变开发者工作流与合规成本，少有人注意但影响深远。</li>
+<li><strong>可行动作</strong>: 评估团队开源模型获取流程的合规风险，关注法案进展。</li>
+<li><strong>来源</strong>: Readhub · <a href="https://www.leiphone.com/category/yanxishe/pMV2W2IzXlLIhNsX.html" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h3>6. [财经] 美国11月CPI环比下降0.1%符合预期，核心CPI同比升至2.9%创14个月新高</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: 核心CPI创14个月新高是加息预期升温的数据根源，是理解今日全球资产定价的关键。</li>
+<li><strong>可行动作</strong>: 对照美联储1月议息预期调整债券/黄金仓位假设。</li>
+<li><strong>来源</strong>: 华尔街见闻 · <a href="https://wallstreetcn.com/articles/3787821" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h3>7. [科技商业] Anthropic内部模型Model 7曝光，28年AI或干完人类10万年任务</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: 与知乎热榜“Model 7自主研发AI+上调灾难性风险评估”交叉出现，是AI能力跃迁的强信号。</li>
+<li><strong>可行动作</strong>: 把“AI自我研发/递归改进”加入学习主题，跟踪Anthropic官方评估报告。</li>
+<li><strong>来源</strong>: 36氪24h热榜 · <a href="https://www.36kr.com/p/4107079231751936" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h3>8. [AI前沿] 黄仁勋年薪被降至1美元，奖金停发，新股票激励也没了</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: 与英伟达股价回吐、国会质询多源呼应，是英伟达治理与监管压力的信号。</li>
+<li><strong>可行动作</strong>: 结合英伟达近期股价与监管动态，评估持仓风险；仅观察。</li>
+<li><strong>来源</strong>: 量子位 · <a href="https://www.qbitai.com/2026/12/516403.html" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h3>9. [技术趋势] 被裁、转 AI 这一年：AI 坐上主驾后，普通程序员怎么稳住自己</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: 直接命中职业/技能/裁员兴趣，提供程序员转型AI的一线经验，可行动性强。</li>
+<li><strong>可行动作</strong>: 提炼文中转型路径，对照自身技能栈制定3个月学习计划。</li>
+<li><strong>来源</strong>: 掘金热文 · <a href="https://juejin.cn/post/7716009341855039498" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h3>10. [技术趋势] 用 agent swarm 调度 20 个 codex 同时运行 rust 重写 sqlite 和 redis</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: Agent编排+多模型并行的实战案例，命中Agent/编程/效率，具长期学习价值。</li>
+<li><strong>可行动作</strong>: 复现其agent swarm调度思路，评估用于自身开发流程提效。</li>
+<li><strong>来源</strong>: 掘金热文 · <a href="https://juejin.cn/post/7716808229380997147" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h2>📉 排除说明</h2>
+<p>排除了百度/微博纯流量娱乐八卦、体育赛事、明星琐事、重复的美股暴跌与以色列政局报道，以及无信息量的雪球情绪帖和Product Hunt新品罗列。</p>
+<h2>📖 深读摘要</h2>
+<h3>1. 鹰派美联储叠加算力债务危机！美股指重挫3%，英伟达跌超5%，AI云崩跌，美元创21个月新高</h3>
+<h3>摘要</h3>
+<p>文章报道了一次由“鹰派美联储”与“AI算力融资危机”共同触发的全球风险资产抛售：英伟达支持的AI云公司Nscale因融资未落实，暂停了为Anthropic建设、造价450亿美元的数据中心项目，并传出董事会考虑出售该站点，令市场对AI循环融资的担忧重燃。叠加前一日美联储加息后的余波和仍高于预期的核心通胀，美股三大指数尾盘跳水、均跌约3%，英伟达跌5.46%，抛售从芯片股蔓延至数据中心建造商和银行股，数据中心相关信用违约互换价差升至纪录高位。避险资金推升美元指数创21个月新高，黄金跌破3700美元、白银跌逾7%，比特币回吐前日全部涨幅，美债则在股市抛售中转为避险买盘。</p>
+<h3>为什么重要</h3>
+<p>对投资理财而言，这是一次“AI叙事+高杠杆融资+紧缩货币”三重共振的风险演示：AI资本开支链条一旦融资收紧，冲击会从芯片龙头迅速扩散到工业、租赁和信用市场，提醒关注持仓中AI主题的集中度与信用利差信号。对职业与学习成长而言，它说明判断行业景气不能只看订单和股价，还要跟踪项目融资落地与债务定价这类“底层管道”。</p>
+<h3>值得记住</h3>
+<p>关键机制是“循环融资”的脆弱性：Nscale的450亿美元数据中心仅因融资安排未落实就进入“有序缩减”，而数据中心相关CDS价差随即升至纪录高位——AI基建的股价风险会先于基本面，通过信用市场被重新定价。</p>
+<hr>
+<h3>2. 狼真的来了！Nscale拉响算力债务危机警报，“资本开支收缩”叙事冲击AI产业链</h3>
+<h3>摘要</h3>
+<p>文章以英国新云服务商Nscale暂停美国西弗吉尼亚州450亿美元数据中心园区施工为导火索，串联起东南亚数据中心因美国芯片管制新规陷入停工潮、Blue Owl搁置250亿美元亚太数据中心资产出售三起事件，指出AI算力基建在融资端、合规租户端和资产退出端同时卡壳。高盛与彭博经济研究警告，依赖供应商信贷担保与高杠杆扩张的“循环融资”链条正显现停滞迹象，超半数AI上市公司财务脆弱。受此冲击，纳指大跌超3%，英伟达自11月4日以来累计跌幅扩大至33.6%，新云服务股跌幅最大。市场对“资本开支收缩”的担忧正从个案演变为对整个AI产业链的估值重估压力。</p>
+<h3>为什么重要</h3>
+<p>对投资理财而言，这篇文章提示AI算力叙事可能正从“无限扩张”转向“资本开支收缩”，高杠杆中小算力商是风险最集中的环节，需警惕AI板块估值重估的传导效应；对职业与工作而言，数据中心建设放缓会沿供应链波及电力、温控设备等工业领域，相关行业从业者应关注项目节奏变化。</p>
+<h3>值得记住</h3>
+<p>高盛AI龙头篮子的远期市盈率已从10月初的25.1倍回落至17.7倍，若压力进一步传导，板块估值恐再跌8%至10%，极端情景下美股广义AI篮子较当前水平仍有30%的下行空间。</p>
+<hr>
+<h3>3. DeepSeek谋IPO 估值或冲破1.6万亿超越阿里巴巴</h3>
+<p>（深读失败: HTTPError, 请点链接阅读）</p></main>
+<footer>自动生成 · 数据来自公开信息源 · 仅供个人学习研究，不构成投资建议</footer>
+</body></html>

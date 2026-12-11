@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#c96845">
+<link rel="manifest" href="../manifest.json">
+<link rel="icon" href="../icon.svg">
+<title>radar-2026-12-11 · 信息差雷达</title>
+<style>
+:root{
+  color-scheme:light;
+  --paper:#f7f4ef;
+  --paper-deep:#eee9e1;
+  --surface:#fffdfa;
+  --surface-soft:#fbf8f3;
+  --ink:#2f2a26;
+  --ink-soft:#766d65;
+  --line:#e6dfd6;
+  --line-strong:#d8cec3;
+  --accent:#c96845;
+  --accent-deep:#a94f32;
+  --accent-soft:#f5e5dc;
+  --shadow:0 18px 50px rgba(72,53,39,.08),0 2px 8px rgba(72,53,39,.04);
+}
+*{box-sizing:border-box}
+html{background:var(--paper);scroll-behavior:smooth}
+body{
+  max-width:1080px;
+  margin:0 auto;
+  padding:28px clamp(18px,4vw,56px) 52px;
+  background:var(--paper);
+  color:var(--ink);
+  font-family:Inter,ui-sans-serif,system-ui,-apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  font-size:16px;
+  line-height:1.78;
+  word-break:break-word;
+  -webkit-font-smoothing:antialiased;
+}
+header{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:20px;
+  margin-bottom:30px;
+}
+header h1{
+  margin:0;
+  color:var(--ink);
+  font-size:1.05rem;
+  font-weight:700;
+  letter-spacing:.01em;
+  line-height:1.3;
+}
+nav{
+  display:flex;
+  flex-wrap:wrap;
+  gap:4px;
+  margin:0;
+  padding:4px;
+  background:rgba(255,253,250,.72);
+  border:1px solid var(--line);
+  border-radius:999px;
+  box-shadow:0 2px 7px rgba(72,53,39,.04);
+}
+nav a{
+  padding:5px 15px;
+  border:1px solid transparent;
+  border-radius:999px;
+  color:var(--ink-soft);
+  font-size:.88rem;
+  font-weight:600;
+  line-height:1.25;
+  text-decoration:none;
+  transition:background .18s ease,color .18s ease,border-color .18s ease;
+}
+nav a:hover{color:var(--accent-deep);background:var(--accent-soft)}
+nav a.on{background:var(--accent);border-color:var(--accent);color:#fffaf6}
+main{
+  min-height:360px;
+  padding:clamp(24px,5vw,58px);
+  background:var(--surface);
+  border:1px solid rgba(216,206,195,.72);
+  border-radius:24px;
+  box-shadow:var(--shadow);
+}
+h1,h2,h3{color:var(--ink);text-wrap:balance}
+main h1{
+  margin:0 0 1.35rem;
+  font-family:Georgia,"Songti SC","Noto Serif CJK SC",serif;
+  font-size:clamp(1.8rem,3vw,2.45rem);
+  font-weight:600;
+  letter-spacing:-.025em;
+  line-height:1.28;
+}
+h2{
+  display:flex;
+  align-items:center;
+  gap:11px;
+  margin:2.35rem 0 .9rem;
+  padding-bottom:.62rem;
+  border-bottom:1px solid var(--line);
+  font-size:1.16rem;
+  font-weight:700;
+  letter-spacing:-.01em;
+  line-height:1.4;
+}
+h2::before{
+  width:5px;
+  height:1.05em;
+  flex:0 0 5px;
+  border-radius:999px;
+  background:var(--accent);
+  content:"";
+}
+h3{
+  margin:1.5rem 0 .45rem;
+  font-size:1rem;
+  font-weight:700;
+  line-height:1.55;
+}
+p{margin:.72rem 0}
+a{color:var(--accent-deep);text-decoration-thickness:1px;text-underline-offset:3px}
+a:hover{color:var(--accent);text-decoration-thickness:2px}
+blockquote{
+  margin:0 0 1.8rem;
+  padding:12px 16px;
+  background:var(--accent-soft);
+  border:1px solid #edcfc1;
+  border-left:4px solid var(--accent);
+  border-radius:0 12px 12px 0;
+  color:#70574c;
+  font-size:.93rem;
+}
+li{margin:7px 0;padding-left:3px}
+li::marker{color:var(--accent);font-weight:700}
+ul,ol{padding-left:24px}
+strong{color:var(--ink);font-weight:750}
+code{
+  padding:.14em .42em;
+  background:var(--paper-deep);
+  border:1px solid var(--line);
+  border-radius:5px;
+  color:var(--accent-deep);
+  font-size:.9em;
+}
+hr{margin:2.2rem 0;border:0;border-top:1px solid var(--line)}
+footer{
+  margin:24px 6px 0;
+  padding-top:16px;
+  color:var(--ink-soft);
+  border-top:1px solid var(--line-strong);
+  font-size:.78rem;
+  letter-spacing:.01em;
+  text-align:center;
+}
+.meta{margin:-.55rem 0 2rem;color:var(--ink-soft);font-size:.85rem}
+.cover{
+  overflow:hidden;
+  margin:0 0 22px;
+  background:var(--surface);
+  border:1px solid rgba(216,206,195,.72);
+  border-radius:24px;
+  box-shadow:var(--shadow);
+}
+.cover img{
+  display:block;
+  width:100%;
+  aspect-ratio:16/9;
+  object-fit:cover;
+}
+@media (max-width:700px){
+  body{padding:18px 12px 32px;font-size:15px}
+  header{align-items:flex-start;flex-direction:column;gap:12px;margin:0 4px 18px}
+  nav{width:100%}
+  nav a{flex:1;text-align:center}
+  .cover{margin-bottom:14px;border-radius:18px}
+  main{padding:24px 20px;border-radius:18px}
+  main h1{font-size:1.8rem}
+  h2{margin-top:2rem}
+}
+</style></head>
+<body>
+<header><h1>📡 信息差雷达</h1><nav><a href="../index.html">今日</a><a href="../archive.html" class=on>归档</a></nav></header>
+
+<main><h1>信息差雷达日报 · 2026-12-11</h1>
+<blockquote>数据时间: 2026-12-11T13:14:05 · 新增 556 / 变化 60 / 告警 250 · 自动生成(0 成本模式)</blockquote>
+<h2>🚨 告警信号</h2>
+<ul>
+<li>[舆情热点] <a href="https://s.weibo.com/weibo?q=OpenAI%E5%9C%A8%E5%8D%8E%E6%88%90%E7%AB%8B%E9%A6%96%E5%AE%B6%E5%AD%90%E5%85%AC%E5%8F%B8" target="_blank" rel="noopener">OpenAI在华成立首家子公司</a> — 命中关键词 ai</li>
+<li>[舆情热点] <a href="https://www.zhihu.com/question/2084297424378640301" target="_blank" rel="noopener">为什么人们会对 AI 生成的文章产生厌恶感？</a> — 命中关键词 ai</li>
+<li>[舆情热点] <a href="https://www.zhihu.com/question/2114669405368076052" target="_blank" rel="noopener">Anthropic 内部模型 Model 7 能自主研发 AI，官方上调灾难性风险评估，这意味着什么？</a> — 命中关键词 ai</li>
+<li>[舆情热点] <a href="https://www.zhihu.com/question/2114328287409467941" target="_blank" rel="noopener">大众汽车目标裁员 10 万人，员工离职除赔偿外还能再拿 36 万补偿，大众为何会走到砸钱请员工离职这一步？</a> — 命中关键词 裁员</li>
+<li>[新闻时政] <a href="https://www.thepaper.cn/newsDetail_forward_34670612" target="_blank" rel="noopener">经典歌曲未经授权被使用，谷建芬起诉抖音：AI翻唱版权边界在哪？平台应承担哪些责任？</a> — 命中关键词 ai</li>
+<li>[新闻时政] <a href="https://www.thepaper.cn/newsDetail_forward_34670608" target="_blank" rel="noopener">美国11月CPI同比上涨3.7%，美联储明年1月加息预期升温</a> — 命中关键词 加息</li>
+<li>[新闻时政] <a href="https://www.thepaper.cn/newsDetail_forward_34503692" target="_blank" rel="noopener">AI可以给你答案，但它懂什么是“良好生活”吗？</a> — 命中关键词 ai</li>
+<li>[财经] <a href="https://wallstreetcn.com/articles/3787760" target="_blank" rel="noopener">鹰派美联储叠加算力债务危机！美股指重挫3%，英伟达跌超5%，AI云崩跌，美元创21个月新高，金银大跌</a> — 命中关键词 ai；优先领域</li>
+<li>[财经] <a href="https://wallstreetcn.com/articles/3787821" target="_blank" rel="noopener">美国11月CPI环比下降0.1%符合预期，核心CPI同比升至2.9%创14个月新高</a> — 优先领域</li>
+<li>[财经] <a href="https://wallstreetcn.com/articles/3787848" target="_blank" rel="noopener">华尔街见闻早餐FM-Radio \| 2026年12月11日</a> — 优先领域</li>
+<li>[财经] <a href="https://wallstreetcn.com/articles/3787857" target="_blank" rel="noopener">全线重挫，美股“这一次跌得不一样”！华尔街担心“美联储终结牛市”</a> — 优先领域</li>
+<li>[财经] <a href="https://wallstreetcn.com/articles/3787824" target="_blank" rel="noopener">数据中心债务危机要来了吗？马斯克：已经来了</a> — 优先领域</li>
+<li>[财经] <a href="https://wallstreetcn.com/articles/3787862" target="_blank" rel="noopener">中芯国际联创：中国不需要千百家公司做AI芯片，把华为、寒武纪用好</a> — 命中关键词 ai；优先领域</li>
+<li>[财经] <a href="https://wallstreetcn.com/articles/3787856" target="_blank" rel="noopener">内塔尼亚胡下台！埃森科特出任以色列总理，他发表讲话：承诺扩大征兵规模，调查2023年10月7日事件，加强与美国联盟关系</a> — 优先领域</li>
+<li>[财经] <a href="https://wallstreetcn.com/articles/3787852" target="_blank" rel="noopener">狼真的来了！Nscale拉响算力债务危机警报，“资本开支收缩”叙事冲击AI产业链</a> — 命中关键词 ai；优先领域</li>
+<li>[财经] <a href="https://wallstreetcn.com/articles/3787832" target="_blank" rel="noopener">特朗普对沃什不满升级！批评其不愿与理事会交锋以降低利率，将美股下跌归咎于美联储</a> — 优先领域</li>
+<li>[财经] <a href="https://wallstreetcn.com/articles/3787894" target="_blank" rel="noopener">油价重挫！内塔尼亚胡下台、美国会施压，伊朗战事降级预期重燃</a> — 优先领域</li>
+<li>[财经] <a href="https://finance.sina.com.cn/jjxw/2026-12-11/doc-inkctemu6024078.shtml" target="_blank" rel="noopener">重磅，内塔尼亚胡下台！埃森科特出任以色列总理，他发表讲话：承诺扩大征兵规模，调查2023年10月7日事件，加强与美国联盟关系</a> — 优先领域</li>
+<li>[财经] <a href="https://finance.sina.com.cn/wm/2026-12-11/doc-inkctqzq5978061.shtml" target="_blank" rel="noopener">校园举报乱象曝光：家长投诉称女儿学号14号不吉利，教师不夸奖学生遭举报，有老师为自证清白写3万字材料</a> — 优先领域</li>
+<li>[财经] <a href="https://finance.sina.com.cn/roll/2026-12-11/doc-inkctemu6049386.shtml" target="_blank" rel="noopener">中央经济工作会议五大看点权威解读</a> — 优先领域</li>
+<li>[财经] <a href="https://finance.sina.com.cn/roll/2026-12-11/doc-inkctktv4971644.shtml" target="_blank" rel="noopener">什么信号？马斯克重磅警告：AI数据中心债务危机已至！</a> — 命中关键词 ai；优先领域</li>
+<li>[财经] <a href="https://finance.sina.com.cn/roll/2026-12-11/doc-inkctemr3436030.shtml" target="_blank" rel="noopener">清晨！全线大跳水！资金大规模出逃，美股发生了啥？</a> — 优先领域</li>
+<li>[财经] <a href="https://finance.sina.com.cn/roll/2026-12-11/doc-inkcsppx3636239.shtml" target="_blank" rel="noopener">DeepSeek谋IPO 估值或冲破1.6万亿超越阿里巴巴</a> — 优先领域</li>
+<li>[财经] <a href="https://finance.sina.com.cn/stock/usstock/c/2026-12-11/doc-inkcsyec6408686.shtml" target="_blank" rel="noopener">特朗普再度炮轰美联储：疯狂的利率政策导致美股市值蒸发2.3万亿美元!</a> — 优先领域</li>
+<li>[财经] <a href="https://finance.sina.com.cn/stock/usstock/c/2026-12-11/doc-inkcsyct3474452.shtml" target="_blank" rel="noopener">以色列告别内塔尼亚胡时代：艾森科特是谁？他将把以色列带向何方？</a> — 优先领域</li>
+<li>[财经] <a href="https://finance.sina.com.cn/roll/2026-12-11/doc-inkctvin5929181.shtml" target="_blank" rel="noopener">人民日报：国产算力，撑起中国AI下一程</a> — 命中关键词 ai；优先领域</li>
+<li>[财经] <a href="http://www.xueqiu.com/1438190065/420643550" target="_blank" rel="noopener">随想408 内外环境不同，短期风偏主导</a> — 优先领域</li>
+<li>[财经] <a href="http://www.xueqiu.com/2426670165/420706209" target="_blank" rel="noopener">利好麻木，是个股底部特征之一。</a> — 优先领域</li>
+<li>[财经] <a href="http://www.xueqiu.com/4095935775/420665792" target="_blank" rel="noopener">我们是不是来到了内需924时刻（下）</a> — 优先领域</li>
+<li>[财经] <a href="http://www.xueqiu.com/9129183937/420689169" target="_blank" rel="noopener">对估值周期的一点理解</a> — 优先领域</li>
+<li>[财经] <a href="http://www.xueqiu.com/9222280625/420731082" target="_blank" rel="noopener">美元流动性的观察与思考（2）</a> — 优先领域</li>
+<li>[财经] <a href="http://www.xueqiu.com/4381703788/420612083" target="_blank" rel="noopener">消费股投资中的周期思维</a> — 优先领域</li>
+<li>[财经] <a href="http://www.xueqiu.com/2239264341/420581252" target="_blank" rel="noopener">云铝股份、神火股份、天山铝业三家铝企对比分析</a> — 优先领域</li>
+<li>[财经] <a href="http://www.xueqiu.com/9317949837/420456907" target="_blank" rel="noopener">写在宁德时代跌破200元</a> — 优先领域</li>
+<li>[科技商业] <a href="https://www.36kr.com/p/4107079231751936" target="_blank" rel="noopener">刚刚，Anthropic内部模型Model 7曝光，28年AI或干完人类10万年任务</a> — 命中关键词 ai</li>
+<li>[科技商业] <a href="https://www.36kr.com/p/4107188777092608" target="_blank" rel="noopener">今天，Claude王牌新功能全面开放了，OpenAI反手狙击</a> — 命中关键词 ai</li>
+<li>[科技商业] <a href="https://www.36kr.com/p/4106351175604097" target="_blank" rel="noopener">新手机用上“二手内存”，手机厂商被存储涨价潮彻底逼疯了</a> — 命中关键词 涨价</li>
+<li>[科技商业] <a href="https://www.mittrchina.com/news/detail/17372" target="_blank" rel="noopener">AI 还没攻破密码，人类先陷入了一场信任危机</a> — 命中关键词 ai</li>
+<li>[科技商业] <a href="https://www.leiphone.com/category/yanxishe/pMV2W2IzXlLIhNsX.html" target="_blank" rel="noopener">美国国会提出《TRACE 法案》，要求 Hugging Face、GitHub 下载开源 AI 模型实名制</a> — 命中关键词 ai</li>
+<li>[科技商业] <a href="https://www.mittrchina.com/news/detail/17369" target="_blank" rel="noopener">AI 巨头们的「刹车」游戏：安全觉醒还是集体表演？</a> — 命中关键词 ai</li>
+</ul>
+<h2>🔥 热度 TOP15</h2>
+<ul>
+<li>[舆情热点] <a href="https://www.baidu.com/s?wd=%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%B0%86%E8%B5%B4%E7%BE%8E%E5%9B%BD%E5%87%BA%E5%B8%ADG20%E5%B3%B0%E4%BC%9A&amp;sa=fyb_news&amp;rsv_dl=fyb_news" target="_blank" rel="noopener">习近平将赴美国出席G20峰会</a> · 热度 790.43万</li>
+<li>[舆情热点] <a href="https://www.baidu.com/s?wd=%E4%B8%AD%E7%BA%AA%E5%A7%94%E8%BF%9E%E6%89%93%E4%B8%A4%E2%80%9C%E8%99%8E%E2%80%9D&amp;sa=fyb_news&amp;rsv_dl=fyb_news" target="_blank" rel="noopener">中纪委连打两“虎”</a> · 热度 780.88万</li>
+<li>[舆情热点] <a href="https://www.baidu.com/s?wd=2%E5%9D%97%E9%92%B1%E4%B8%80%E5%8C%85%E5%8D%A1+%E5%AD%A9%E5%AD%90%E6%8A%BD%E6%8E%89%E4%B8%80%E4%B8%87%E5%A4%9A&amp;sa=fyb_news&amp;rsv_dl=fyb_news" target="_blank" rel="noopener">2块钱一包卡 孩子抽掉一万多</a> · 热度 771.34万</li>
+<li>[舆情热点] <a href="https://www.baidu.com/s?wd=%E5%A4%A7%E5%9B%BD%E7%B2%AE%E4%BB%93%E6%98%AF%E5%A6%82%E4%BD%95%E4%BA%A4%E5%87%BA%E9%AB%98%E5%88%86%E7%AD%94%E5%8D%B7%E7%9A%84&amp;sa=fyb_news&amp;rsv_dl=fyb_news" target="_blank" rel="noopener">大国粮仓是如何交出高分答卷的</a> · 热度 761.70万</li>
+<li>[舆情热点] <a href="https://www.baidu.com/s?wd=%E6%B3%A2%E5%8F%B8%E7%99%BB%E6%92%A4%E4%B8%8B%E8%B0%B7%E7%88%B1%E5%87%8C%E5%B0%81%E9%9D%A2%E5%B9%BF%E5%91%8A&amp;sa=fyb_news&amp;rsv_dl=fyb_news" target="_blank" rel="noopener">波司登撤下谷爱凌封面广告</a> · 热度 752.20万</li>
+<li>[舆情热点] <a href="https://www.baidu.com/s?wd=%E5%B1%A0%E5%AE%B0%E5%9C%BA%E7%BB%99%E7%8C%AA%E6%89%93%E6%8A%A2%E6%95%91%E7%97%85%E4%BA%BA%E7%94%A8%E7%9A%84%E8%8D%AF&amp;sa=fyb_news&amp;rsv_dl=fyb_news" target="_blank" rel="noopener">屠宰场给猪打抢救病人用的药</a> · 热度 742.65万</li>
+<li>[舆情热点] <a href="https://www.baidu.com/s?wd=%E6%9C%B1%E6%98%8C%E6%9D%B0%E4%B8%A5%E9%87%8D%E8%BF%9D%E7%BA%AA%E8%BF%9D%E6%B3%95%E8%A2%AB%E5%BC%80%E9%99%A4%E5%85%9A%E7%B1%8D&amp;sa=fyb_news&amp;rsv_dl=fyb_news" target="_blank" rel="noopener">朱昌杰严重违纪违法被开除党籍</a> · 热度 732.75万</li>
+<li>[舆情热点] <a href="https://www.baidu.com/s?wd=%E9%99%AA%E7%9C%8B%EF%BC%9A%E7%8E%8B%E6%A5%9A%E9%92%A6vs%E5%A4%A7%E5%8B%92%E5%B8%83%E4%BC%A6&amp;sa=fyb_news&amp;rsv_dl=fyb_news" target="_blank" rel="noopener">陪看：王楚钦vs大勒布伦</a> · 热度 723.49万</li>
+<li>[舆情热点] <a href="https://www.baidu.com/s?wd=%E2%80%9C%E5%9B%9B%E5%A4%A7%E5%A4%A9%E7%8E%8B%E2%80%9D%E5%85%A8%E9%83%A8%E6%AD%A5%E5%85%A560%2B&amp;sa=fyb_news&amp;rsv_dl=fyb_news" target="_blank" rel="noopener">“四大天王”全部步入60+</a> · 热度 713.64万</li>
+<li>[舆情热点] <a href="https://www.baidu.com/s?wd=%E7%8E%8B%E8%8F%B2%E8%B0%A2%E9%9C%86%E9%94%8B%E4%B8%80%E8%B5%B7%E4%BB%8E%E9%A6%99%E6%B8%AF%E8%BF%94%E4%BA%AC&amp;sa=fyb_news&amp;rsv_dl=fyb_news" target="_blank" rel="noopener">王菲谢霆锋一起从香港返京</a> · 热度 704.46万</li>
+<li>[舆情热点] <a href="https://www.baidu.com/s?wd=%E9%9B%A8%E5%90%8E%E7%A5%9E%E5%9B%BE%EF%BC%81%E5%A4%A7%E5%9B%BD%E9%87%8D%E5%99%A8%E5%B8%A6%E6%9D%A5%E5%8F%8C%E5%80%8D%E9%9C%87%E6%92%BC&amp;sa=fyb_news&amp;rsv_dl=fyb_news" target="_blank" rel="noopener">雨后神图！大国重器带来双倍震撼</a> · 热度 695.12万</li>
+<li>[舆情热点] <a href="https://www.baidu.com/s?wd=%E2%80%9C%E6%96%B0%E7%96%86%E4%B9%8C%E9%B2%81%E6%9C%A8%E9%BD%90%E5%81%9C%E8%BD%A6%E8%B4%B9%E6%97%A0%E4%B8%8A%E9%99%90%E2%80%9D%E4%B8%8D%E5%AE%9E&amp;sa=fyb_news&amp;rsv_dl=fyb_news" target="_blank" rel="noopener">“新疆乌鲁木齐停车费无上限”不实</a> · 热度 685.06万</li>
+<li>[舆情热点] <a href="https://www.baidu.com/s?wd=%E5%93%94%E5%93%A9%E5%93%94%E5%93%A9%E8%A2%AB%E7%BA%A6%E8%B0%88&amp;sa=fyb_news&amp;rsv_dl=fyb_news" target="_blank" rel="noopener">哔哩哔哩被约谈</a> · 热度 675.38万</li>
+<li>[舆情热点] <a href="https://www.baidu.com/s?wd=%E7%88%B1%E5%90%83%E8%8B%B9%E6%9E%9C%E7%B3%96%E7%9A%84%E4%BA%BA%E5%A4%A9%E5%A1%8C%E4%BA%86&amp;sa=fyb_news&amp;rsv_dl=fyb_news" target="_blank" rel="noopener">爱吃苹果糖的人天塌了</a> · 热度 665.90万</li>
+<li>[舆情热点] <a href="https://www.baidu.com/s?wd=%E7%8E%8B%E6%99%93%E4%B8%9C%E8%A2%AB%E2%80%9C%E5%8F%8C%E5%BC%80%E2%80%9D&amp;sa=fyb_news&amp;rsv_dl=fyb_news" target="_blank" rel="noopener">王晓东被“双开”</a> · 热度 656.36万</li>
+</ul>
+<h2>🆕 今日新增（按领域）</h2>
+<h3>舆情热点（15）</h3>
+<ul>
+<li><a href="https://s.weibo.com/weibo?q=%E6%B5%99%E6%B1%9F%E5%A4%A7%E5%A7%90%E5%9C%A8%E5%B7%B4%E5%9F%BA%E6%96%AF%E5%9D%A618%E5%B9%B4%E6%AF%8F%E5%A4%A9%E5%90%8E%E6%82%94" target="_blank" rel="noopener">浙江大姐在巴基斯坦18年每天后悔</a> · 微博热搜榜</li>
+<li><a href="https://s.weibo.com/weibo?q=%E7%AB%A5%E5%AE%B6%E5%A0%A1" target="_blank" rel="noopener">童家堡</a> · 微博热搜榜</li>
+<li><a href="https://s.weibo.com/weibo?q=%E4%B8%80%E6%96%87%E9%80%9F%E8%A7%88%E4%B8%AD%E5%A4%AE%E7%BB%8F%E6%B5%8E%E5%B7%A5%E4%BD%9C%E4%BC%9A%E8%AE%AE%E8%A6%81%E7%82%B9" target="_blank" rel="noopener">一文速览中央经济工作会议要点</a> · 微博热搜榜</li>
+<li><a href="https://s.weibo.com/weibo?q=%E5%BE%AE%E5%8D%9A%E6%98%9F%E7%AB%9E%E5%B7%85%E5%B3%B0%E4%B9%8B%E5%A4%9C%E6%B5%99%E6%B1%9F%E7%AB%99" target="_blank" rel="noopener">微博星竞巅峰之夜浙江站</a> · 微博热搜榜</li>
+<li><a href="https://s.weibo.com/weibo?q=%E4%BA%91%E5%88%9D%E4%BB%A4%E7%83%AD%E5%BA%A6" target="_blank" rel="noopener">云初令热度</a> · 微博热搜榜</li>
+<li><a href="https://s.weibo.com/weibo?q=%E7%8E%8B%E6%99%93%E4%B8%9C%E8%A2%AB%E5%8F%8C%E5%BC%80" target="_blank" rel="noopener">王晓东被双开</a> · 微博热搜榜</li>
+<li><a href="https://s.weibo.com/weibo?q=%E5%A3%B0%E7%94%9F%E4%B8%8D%E6%81%AF%E5%85%A8%E5%91%98%E4%B8%B2%E8%AE%B8%E9%A3%9E" target="_blank" rel="noopener">声生不息全员串许飞</a> · 微博热搜榜</li>
+<li><a href="https://s.weibo.com/weibo?q=%E5%85%A8%E7%BA%BF%E6%8E%A7%E4%B8%89%E6%BF%80%E5%85%89%E5%85%A8%E6%96%B0%E6%99%BA%E5%B7%B1LS9%E5%BC%80%E5%94%AE" target="_blank" rel="noopener">全线控三激光全新智己LS9开售</a> · 微博热搜榜</li>
+<li><a href="https://s.weibo.com/weibo?q=B%E7%AB%99%E5%9B%A0%E7%94%B5%E8%AF%88%E9%97%AE%E9%A2%98%E8%A2%AB%E7%BA%A6%E8%B0%88" target="_blank" rel="noopener">B站因电诈问题被约谈</a> · 微博热搜榜</li>
+<li><a href="https://s.weibo.com/weibo?q=WTT%E6%80%BB%E5%86%B3%E8%B5%9B" target="_blank" rel="noopener">WTT总决赛</a> · 微博热搜榜</li>
+<li><a href="https://s.weibo.com/weibo?q=%E9%95%87%E6%94%BF%E5%BA%9C4%E5%B0%8F%E6%97%B6%E8%BF%98%E6%B8%854%E5%B9%B4%E6%AC%A0%E5%80%BA%E5%A4%AA%E8%8D%92%E8%AF%9E" target="_blank" rel="noopener">镇政府4小时还清4年欠债太荒诞</a> · 微博热搜榜</li>
+<li><a href="https://s.weibo.com/weibo?q=%E5%BC%A0%E8%90%8C%E5%90%83%E9%B1%BC%E7%94%9F%E6%84%9F%E6%9F%93%E8%82%9D%E5%90%B8%E8%99%AB" target="_blank" rel="noopener">张萌吃鱼生感染肝吸虫</a> · 微博热搜榜</li>
+</ul>
+<h3>新闻时政（15）</h3>
+<ul>
+<li><a href="https://www.thepaper.cn/newsDetail_forward_34671013" target="_blank" rel="noopener">超60万报名人次竞争国网2万个岗位：一门把“考进国网”标价的机构生意</a> · 澎湃热榜</li>
+<li><a href="https://www.thepaper.cn/newsDetail_forward_34669860" target="_blank" rel="noopener">一图速览｜中央经济工作会议定调，2027年经济工作这样干</a> · 澎湃热榜</li>
+<li><a href="https://www.thepaper.cn/newsDetail_forward_34669756" target="_blank" rel="noopener">“空中小摩托”井喷，反无装备升级：中国航展折射无人机攻防新变革</a> · 澎湃热榜</li>
+<li><a href="https://www.thepaper.cn/newsDetail_forward_34672990" target="_blank" rel="noopener">我国新增4个联合国旅游组织“最佳旅游乡村”</a> · 澎湃热榜</li>
+<li><a href="https://www.thepaper.cn/newsDetail_forward_34670612" target="_blank" rel="noopener">经典歌曲未经授权被使用，谷建芬起诉抖音：AI翻唱版权边界在哪？平台应承担哪些责任？</a> · 澎湃热榜</li>
+<li><a href="https://www.thepaper.cn/newsDetail_forward_34651526" target="_blank" rel="noopener">以色列告别内塔尼亚胡时代：从承诺安全到“全球弃儿”</a> · 澎湃热榜</li>
+<li><a href="https://www.thepaper.cn/newsDetail_forward_34554017" target="_blank" rel="noopener">大学应有的模样｜把大学体验作为奖励本身</a> · 澎湃热榜</li>
+<li><a href="https://www.thepaper.cn/newsDetail_forward_34670754" target="_blank" rel="noopener">澎湃回声｜甘肃一镇政府被指拖欠44万余元米面款，澎湃报道四小时后已全部偿还</a> · 澎湃热榜</li>
+<li><a href="https://www.thepaper.cn/newsDetail_forward_34674465" target="_blank" rel="noopener">影子调查｜追踪濒死病猪宰销产业链</a> · 澎湃热榜</li>
+<li><a href="https://www.thepaper.cn/newsDetail_forward_34672370" target="_blank" rel="noopener">中央经济工作会议深读｜明年养老金将继续提高，持续发力托举“养老底”</a> · 澎湃热榜</li>
+<li><a href="https://www.thepaper.cn/newsDetail_forward_34670582" target="_blank" rel="noopener">四川都江堰市通报“一女子在赵公山失联”：在山坳处找到，已无生命体征</a> · 澎湃热榜</li>
+<li><a href="https://www.thepaper.cn/newsDetail_forward_34673506" target="_blank" rel="noopener">特朗普5天内多次为梁杰财案发声！“这些人就是禽兽，根本不会改”</a> · 澎湃热榜</li>
+</ul>
+<h3>财经（15）</h3>
+<ul>
+<li><a href="https://wallstreetcn.com/articles/3787760" target="_blank" rel="noopener">鹰派美联储叠加算力债务危机！美股指重挫3%，英伟达跌超5%，AI云崩跌，美元创21个月新高，金银大跌</a> · 华尔街见闻</li>
+<li><a href="https://wallstreetcn.com/articles/3787821" target="_blank" rel="noopener">美国11月CPI环比下降0.1%符合预期，核心CPI同比升至2.9%创14个月新高</a> · 华尔街见闻</li>
+<li><a href="https://wallstreetcn.com/articles/3787848" target="_blank" rel="noopener">华尔街见闻早餐FM-Radio \| 2026年12月11日</a> · 华尔街见闻</li>
+<li><a href="https://wallstreetcn.com/articles/3787857" target="_blank" rel="noopener">全线重挫，美股“这一次跌得不一样”！华尔街担心“美联储终结牛市”</a> · 华尔街见闻</li>
+<li><a href="https://wallstreetcn.com/articles/3787824" target="_blank" rel="noopener">数据中心债务危机要来了吗？马斯克：已经来了</a> · 华尔街见闻</li>
+<li><a href="https://wallstreetcn.com/articles/3787862" target="_blank" rel="noopener">中芯国际联创：中国不需要千百家公司做AI芯片，把华为、寒武纪用好</a> · 华尔街见闻</li>
+<li><a href="https://wallstreetcn.com/articles/3787856" target="_blank" rel="noopener">内塔尼亚胡下台！埃森科特出任以色列总理，他发表讲话：承诺扩大征兵规模，调查2023年10月7日事件，加强与美国联盟关系</a> · 华尔街见闻</li>
+<li><a href="https://wallstreetcn.com/articles/3787852" target="_blank" rel="noopener">狼真的来了！Nscale拉响算力债务危机警报，“资本开支收缩”叙事冲击AI产业链</a> · 华尔街见闻</li>
+<li><a href="https://wallstreetcn.com/articles/3787832" target="_blank" rel="noopener">特朗普对沃什不满升级！批评其不愿与理事会交锋以降低利率，将美股下跌归咎于美联储</a> · 华尔街见闻</li>
+<li><a href="https://wallstreetcn.com/articles/3787894" target="_blank" rel="noopener">油价重挫！内塔尼亚胡下台、美国会施压，伊朗战事降级预期重燃</a> · 华尔街见闻</li>
+<li><a href="https://finance.sina.com.cn/jjxw/2026-12-11/doc-inkctemu6024078.shtml" target="_blank" rel="noopener">重磅，内塔尼亚胡下台！埃森科特出任以色列总理，他发表讲话：承诺扩大征兵规模，调查2023年10月7日事件，加强与美国联盟关系</a> · 新浪财经新闻</li>
+<li><a href="https://finance.sina.com.cn/wm/2026-12-11/doc-inkctqzq5978061.shtml" target="_blank" rel="noopener">校园举报乱象曝光：家长投诉称女儿学号14号不吉利，教师不夸奖学生遭举报，有老师为自证清白写3万字材料</a> · 新浪财经新闻</li>
+</ul>
+<h3>科技商业（15）</h3>
+<ul>
+<li><a href="https://www.36kr.com/p/4107079231751936" target="_blank" rel="noopener">刚刚，Anthropic内部模型Model 7曝光，28年AI或干完人类10万年任务</a> · 36氪24h热榜</li>
+<li><a href="https://www.36kr.com/p/4107078437308163" target="_blank" rel="noopener">8点1氪丨大众汽车员工主动离职奖36万元；李飞飞出任AMD副总裁</a> · 36氪24h热榜</li>
+<li><a href="https://www.36kr.com/p/4107188777092608" target="_blank" rel="noopener">今天，Claude王牌新功能全面开放了，OpenAI反手狙击</a> · 36氪24h热榜</li>
+<li><a href="https://www.36kr.com/p/4106351175604097" target="_blank" rel="noopener">新手机用上“二手内存”，手机厂商被存储涨价潮彻底逼疯了</a> · 36氪24h热榜</li>
+<li><a href="https://www.36kr.com/p/4107046922061314" target="_blank" rel="noopener">《时代》26年年度人物，只给了Claude之父</a> · 36氪24h热榜</li>
+<li><a href="https://www.36kr.com/p/4106621054125826" target="_blank" rel="noopener">谷歌团队发布硬核论文：只要21秒，即可破解比特币和以太坊</a> · 36氪24h热榜</li>
+<li><a href="https://www.36kr.com/p/4107070439671558" target="_blank" rel="noopener">恒大汽车退市，丢下1429个“车市孤儿”</a> · 36氪24h热榜</li>
+<li><a href="https://www.36kr.com/p/4107317807826691" target="_blank" rel="noopener">视频模型杀红眼了</a> · 36氪24h热榜</li>
+<li><a href="https://www.huxiu.com/article/4912140.html" target="_blank" rel="noopener">张一鸣2800亿重仓</a> · 虎嗅网热文</li>
+<li><a href="https://www.huxiu.com/article/4910057.html" target="_blank" rel="noopener">具身最大自我欺骗：假装有商业模式</a> · 虎嗅网热文</li>
+<li><a href="https://www.huxiu.com/article/4912234.html" target="_blank" rel="noopener">大众前CEO：别买中国车，五年后或一文不值</a> · 虎嗅网热文</li>
+<li><a href="https://www.mittrchina.com/news/detail/17370" target="_blank" rel="noopener">补齐虚拟细胞关键拼图，DeepMind 新模型开始推演细胞信号传递，首次跑赢传统湿实验</a> · Readhub</li>
+</ul>
+<h3>AI前沿（15）</h3>
+<ul>
+<li><a href="https://www.qbitai.com/2026/12/516410.html" target="_blank" rel="noopener">21位AI一线大牛在北京分享的年度认知，已被300万人围观</a> · 量子位</li>
+<li><a href="https://www.qbitai.com/2026/12/516403.html" target="_blank" rel="noopener">突发：黄仁勋年薪被降至1美元，奖金停发，新股票激励也没了</a> · 量子位</li>
+<li><a href="https://www.qbitai.com/2026/12/516393.html" target="_blank" rel="noopener">四大榜单登顶！国产触觉灵巧操作模型全栈开源，超越GPT-6 Astra与Fable 5.2</a> · 量子位</li>
+<li><a href="https://www.qbitai.com/2026/12/516330.html" target="_blank" rel="noopener">17 年，IF 依然是创新者的主场：极客公园创新大会 2027 现场高光</a> · 量子位</li>
+<li><a href="https://www.qbitai.com/2026/12/516326.html" target="_blank" rel="noopener">OmAI联汇正式发布VLX-X1 智算模组，完善端侧AI通用大脑底座布局！</a> · 量子位</li>
+<li><a href="https://www.qbitai.com/2026/12/516318.html" target="_blank" rel="noopener">PPIO 闭门沙龙：别让沙箱的不稳定，变成模型后训练的噪声</a> · 量子位</li>
+<li><a href="https://www.qbitai.com/2026/12/516312.html" target="_blank" rel="noopener">昆仑万维天工配音台上线，38种语言一键成片，低至2元/分钟</a> · 量子位</li>
+<li><a href="https://www.qbitai.com/2026/12/516244.html" target="_blank" rel="noopener">考崩一众VLA！斯坦福联合出题难倒机器人，被这家清华系公司拿下第一</a> · 量子位</li>
+<li><a href="https://news.google.com/rss/articles/CBMihgFBVV95cUxOQkxkVmFSU0VfamFtYnRBZjB6Vm9ncUJIamUyeHdMbDVTd1dLS21XOGtISjBrVUtoRUxxYU5qT3dUX1lrN2tqdXk3QVVrVnUzS2dlOUhjQ3BIUTFiTGVSY1JuV2RRTHVOcVFqRmRmeWdmTFo3bzBIbUdmTUs5SU5TS0V3Z0FNZw?oc=5" target="_blank" rel="noopener">AI is about to bestow income inequality we’ve never seen before - The Guardian</a> · GoogleNews·AI</li>
+<li><a href="https://news.google.com/rss/articles/CBMilgFBVV95cUxNMlRlR1RycnZoamhOWUZiOUZpbTR2aVRBT01uWjEyc1V2cGVQMDh2X0QtWGVGbU9pYmRQQnlibkdFTUpMSERSSTI3S0VaNzJmX0t5M1VMdUtZd2RjS3pYMUNlaHJGS0NzMmdzRkd3OVAzcDl1V2RQUENEeVZYX2tjNnJHMmpndTZlRDdfZnZPcHdKZFhnclE?oc=5" target="_blank" rel="noopener">Trump administration turns to AI to screen civil rights complaints - NPR</a> · GoogleNews·AI</li>
+<li><a href="https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdzA2Q2pEX0ZhQVV6Q1hUenV2cDRUd3lmZXhxV0VkY2xMd2luZURqQS10RnhJYWFVUFY3NGtJX3llSVBLMkhTaHRLeDdieldWdjhQbUwyRU5iOXJZV3QxblJINzVIVnh3U3hCT2NhdkQwXzRPRTdGZmdlZmxyTjJ2Y3FJeUpwQm04ZFB1d19kdWFtY2taSXJHTmd3ajg0bUs4eTZ3dllfQjdQQjNWMzFyRzIwd2d5M2hH?oc=5" target="_blank" rel="noopener">Anthropic raises catastrophic AI risk assessment, CEO criticizes tech leaders - Reuters</a> · GoogleNews·AI</li>
+<li><a href="https://news.google.com/rss/articles/CBMid0FVX3lxTFA5TklQYXBMdlZIVUUtMEs3T3hKSjJrVkxFVWo2QUlramtDWU52UmctVDlVQWx6dkF3R3FTMWlyQUhhb1Fwcy1IQ0VqY3pPN2ZPdVFJQVpQX24xWGNTZnJCdmFPSk96VVFVOV81NU9BMWJQZk15UlZF0gF8QVVfeXFMT3lkaVUweHFONVM4SlZoS3NZVVBmLWpPUmo4aHI0VWNxT3Q2dnl5MkhXUGdUdGZISFUwMHFYZmVaUDJGaWhxY016Zno0cDlCWE1lR1dGeDZ5dzlkVkJta0hVRWNRSmJCLUkzTGNRRGRzNmFtSW8wRHFBQ3dyNA?oc=5" target="_blank" rel="noopener">Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates - CNBC</a> · GoogleNews·AI</li>
+</ul>
+<h3>科技数码（15）</h3>
+<ul>
+<li><a href="https://m.ithome.com/html/1040143.htm" target="_blank" rel="noopener">华为发布 Pura X Max 阔折叠手机全球版，EMUI 16 系统</a> · IT之家</li>
+<li><a href="https://m.ithome.com/html/1040185.htm" target="_blank" rel="noopener">在安卓手机 App 里运行苹果 iOS 27 系统：不用刷机、最高 120 帧，开源项目 iDroid 狂揽近 4k Star</a> · IT之家</li>
+<li><a href="https://m.ithome.com/html/1040180.htm" target="_blank" rel="noopener">小米 18 标准版手机首销当晚数据曝光，同比上代同期增长 100%</a> · IT之家</li>
+<li><a href="https://m.ithome.com/html/1040372.htm" target="_blank" rel="noopener">TGA 2026 年度游戏完整获奖名单公布：《GTA 6》大满贯，《影之刃零》摘得最佳动作游戏</a> · IT之家</li>
+<li><a href="https://m.ithome.com/html/1040231.htm" target="_blank" rel="noopener">卢伟冰：小米 18 手机开售 4 小时，销量超过上代同期 28 小时</a> · IT之家</li>
+<li><a href="https://m.ithome.com/html/1040197.htm" target="_blank" rel="noopener">海内外同芯：曝华为 Pura X Max 阔折叠手机全球版搭载麒麟 9030 Pro 芯片</a> · IT之家</li>
+<li><a href="https://m.ithome.com/html/1040259.htm" target="_blank" rel="noopener">国产大作《影之刃零》获 TGA 2026 最佳动作游戏</a> · IT之家</li>
+<li><a href="https://m.ithome.com/html/1040204.htm" target="_blank" rel="noopener">消息称苹果正开发两种版本 iPhone 20 Pro 机型：标准版沿用现有屏幕设计、高端版采用四曲面技术</a> · IT之家</li>
+<li><a href="https://m.ithome.com/html/1040148.htm" target="_blank" rel="noopener">玛莎拉蒂、鸿蒙智行、江淮汽车、引望合作细节公布：中国大陆市场，纯电及增程车型计划采用尊界品牌</a> · IT之家</li>
+<li><a href="https://m.ithome.com/html/1040195.htm" target="_blank" rel="noopener">华为小艺输入法安装量突破 1 亿次，成为首款“破亿”鸿蒙应用</a> · IT之家</li>
+<li><a href="https://m.ithome.com/html/1040414.htm" target="_blank" rel="noopener">Anthropic CEO 阿莫迪百度经历曝光：简历险被筛，与吴恩达产生分歧最终离职</a> · IT之家</li>
+<li><a href="https://sspai.com/post/120420" target="_blank" rel="noopener">本周看什么 \| 最近值得一看的 11 部作品</a> · 少数派RSS</li>
+</ul>
+<h3>技术趋势（15）</h3>
+<ul>
+<li><a href="https://juejin.cn/post/7717548407396532267" target="_blank" rel="noopener">Code Review？还Review个球啊！</a> · 掘金热文</li>
+<li><a href="https://juejin.cn/post/7717485594670432266" target="_blank" rel="noopener">为什么越来越多人用Kong？</a> · 掘金热文</li>
+<li><a href="https://juejin.cn/post/7716471871487901711" target="_blank" rel="noopener">🎯 Prompt 里明明写了 “只输出 JSON” 为什么大模型还是总翻车？</a> · 掘金热文</li>
+<li><a href="https://juejin.cn/post/7716495339984912419" target="_blank" rel="noopener">《黑神话》制作人都玩上头了，GitHub 上这 2 个开源项目有点东西。</a> · 掘金热文</li>
+<li><a href="https://juejin.cn/post/7716808229380997147" target="_blank" rel="noopener">用 agent swarm 调度 20 个 codex 同时运行 rust 重写 sqlite 和 redis</a> · 掘金热文</li>
+<li><a href="https://juejin.cn/post/7716008835848814618" target="_blank" rel="noopener">🤔改了个弹窗层级，却把悬浮球改“飞”了？</a> · 掘金热文</li>
+<li><a href="https://juejin.cn/post/7716453038512652314" target="_blank" rel="noopener">从 0 到 1 教你本地部署 Qwen4 35B-A3B</a> · 掘金热文</li>
+<li><a href="https://juejin.cn/post/7716009341855039498" target="_blank" rel="noopener">被裁、转 AI 这一年：AI 坐上主驾后，普通程序员怎么稳住自己</a> · 掘金热文</li>
+<li><a href="https://juejin.cn/post/7716044056498323471" target="_blank" rel="noopener">Flutter Debug 为什么这么吃内存？这个破问题终于有人看了</a> · 掘金热文</li>
+<li><a href="https://juejin.cn/post/7716008835849158682" target="_blank" rel="noopener">Google 提速：Android 18 Beta 1 来了</a> · 掘金热文</li>
+<li><a href="https://github.com/KKKKhazix/khazix-skills" target="_blank" rel="noopener">KKKKhazix / khazix-skills</a> · GitHub热榜</li>
+<li><a href="https://github.com/MervinPraison/PraisonAI" target="_blank" rel="noopener">MervinPraison / PraisonAI</a> · GitHub热榜</li>
+</ul>
+<h3>产品出海（15）</h3>
+<ul>
+<li><a href="https://www.producthunt.com/products/proton-2" target="_blank" rel="noopener">Lumo Code</a> · Product Hunt</li>
+<li><a href="https://www.producthunt.com/products/pane-3" target="_blank" rel="noopener">Pane</a> · Product Hunt</li>
+<li><a href="https://www.producthunt.com/products/claude-cowork-plugins" target="_blank" rel="noopener">Claude Duet</a> · Product Hunt</li>
+<li><a href="https://www.producthunt.com/products/superintendent-app" target="_blank" rel="noopener">Superintendent</a> · Product Hunt</li>
+<li><a href="https://www.producthunt.com/products/brandfetch" target="_blank" rel="noopener">Brandfetch for ChatGPT</a> · Product Hunt</li>
+<li><a href="https://www.producthunt.com/products/vibe-kids" target="_blank" rel="noopener">Vibe Kids</a> · Product Hunt</li>
+<li><a href="https://www.producthunt.com/products/exa-ai" target="_blank" rel="noopener">Exa 3.1</a> · Product Hunt</li>
+<li><a href="https://www.producthunt.com/products/clarify-6" target="_blank" rel="noopener">Clarify Signals</a> · Product Hunt</li>
+<li><a href="https://www.producthunt.com/products/behavly-2" target="_blank" rel="noopener">Behavly</a> · Product Hunt</li>
+<li><a href="https://www.producthunt.com/products/texthyper" target="_blank" rel="noopener">Texthyper</a> · Product Hunt</li>
+<li><a href="https://www.producthunt.com/products/frugl-3" target="_blank" rel="noopener">frugl</a> · Product Hunt</li>
+<li><a href="https://www.producthunt.com/products/qwen4-max-preview" target="_blank" rel="noopener">Qwen-SVG</a> · Product Hunt</li>
+</ul>
+<h3>国际（10）</h3>
+<ul>
+<li><a href="https://www.bbc.com/zhongwen/articles/cvy0e62kd857o/trad?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">「在街上不要說中文」：東京推人落軌案後，在日華人夾在悲傷與敵意之間</a> · BBC中文</li>
+<li><a href="https://www.bbc.com/zhongwen/articles/c5gm3d0gx9kko/trad?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">哈里、梅根、馬克龍全遭殃 道德黑客曝光護照資料外洩事件</a> · BBC中文</li>
+<li><a href="https://www.bbc.com/zhongwen/articles/cmz7458q9z0qo/trad?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">特朗普稱曾就梁傑財案致電習近平 市長曼達尼就回應遲緩致歉</a> · BBC中文</li>
+<li><a href="https://www.bbc.com/zhongwen/articles/ckdd1lq9953ro/trad?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">中央經濟工作會議定調2027：就業躍升為最大關切</a> · BBC中文</li>
+<li><a href="https://www.bbc.com/zhongwen/articles/cq702yd3896yo/trad?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">Muse登陸台灣香港：AI代理能做什麼？風險怎麼防？</a> · BBC中文</li>
+<li><a href="https://www.bbc.com/zhongwen/articles/cwp83ldeym1xo/trad?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">艾森科特成為以色列新總理 將如何改變這個國家？</a> · BBC中文</li>
+<li><a href="https://www.bbc.com/zhongwen/articles/cmdx1dggpe92o/trad?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">紐約地鐵有多少罪案？</a> · BBC中文</li>
+<li><a href="https://www.bbc.com/zhongwen/articles/cm8682p0xw7vo/trad?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">從所羅門群島條約到針對港人間諜案 當前中澳關係的六大看點</a> · BBC中文</li>
+<li><a href="https://www.bbc.com/zhongwen/articles/c51k9yyzg7yjo/trad?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">奧斯威辛倖存者吉內特·科林卡逝世   終年101歲</a> · BBC中文</li>
+<li><a href="https://www.bbc.com/zhongwen/articles/c6pw4ezx82wwo/trad?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">中國「鐵飯碗」背後：BBC調查央國企招聘陷阱的幕後操盤人</a> · BBC中文</li>
+</ul>
+<h3>学术前沿（10）</h3>
+<ul>
+<li><a href="http://arxiv.org/abs/2612.17347v1" target="_blank" rel="noopener">MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search</a> · arXiv cs.AI</li>
+<li><a href="http://arxiv.org/abs/2612.17336v1" target="_blank" rel="noopener">Agentic Video Motion Editing with Point Tracks</a> · arXiv cs.AI</li>
+<li><a href="http://arxiv.org/abs/2612.17333v1" target="_blank" rel="noopener">Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?</a> · arXiv cs.AI</li>
+<li><a href="http://arxiv.org/abs/2612.17326v1" target="_blank" rel="noopener">Cognitive Zeitgeist: Interactive Framework to map how Tools impact Humans</a> · arXiv cs.AI</li>
+<li><a href="http://arxiv.org/abs/2612.17324v1" target="_blank" rel="noopener">PhysHow: Grounding Procedural Knowledge into Physical Experience</a> · arXiv cs.AI</li>
+<li><a href="http://arxiv.org/abs/2612.17322v1" target="_blank" rel="noopener">Multi-Objective Layout Optimization for Multi-Robot Coordination in Automated Warehouse</a> · arXiv cs.AI</li>
+<li><a href="http://arxiv.org/abs/2612.17319v1" target="_blank" rel="noopener">On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses in Reasoning Models</a> · arXiv cs.AI</li>
+<li><a href="http://arxiv.org/abs/2612.17312v1" target="_blank" rel="noopener">Learning Without Looking Back: Spherical Prototype Routing and Chebyshev Adaptation for Domain-Incremental Learning</a> · arXiv cs.AI</li>
+<li><a href="http://arxiv.org/abs/2612.17306v1" target="_blank" rel="noopener">Smoke on the AI Waters: Benevolent Intentions, Unintended Consequences. A Perspective on AI Alignment through Representational Shifts</a> · arXiv cs.AI</li>
+<li><a href="http://arxiv.org/abs/2612.17285v1" target="_blank" rel="noopener">Do Generators Think in Pixels? Locating Reasoning in Image and Video Generators</a> · arXiv cs.AI</li>
+</ul>
+<h3>科技·海外（15）</h3>
+<ul>
+<li><a href="https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/" target="_blank" rel="noopener">AI agent Instinct rolls out its own app ahead of WhatsApp removal</a> · TechCrunch</li>
+<li><a href="https://techcrunch.com/2026/12/10/ex-special-forces-founders-raise-24-5m-to-bring-military-tactics-to-disasters/" target="_blank" rel="noopener">Ex-special forces founders raise $24.5M to bring military tactics to disasters</a> · TechCrunch</li>
+<li><a href="https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/" target="_blank" rel="noopener">Nvidia’s stock gives back its Huang bump entirely</a> · TechCrunch</li>
+<li><a href="https://techcrunch.com/2026/12/10/it-shouldnt-be-this-easy-to-launch-an-online-smear-campaign/" target="_blank" rel="noopener">It shouldn’t be this easy to launch an online smear campaign</a> · TechCrunch</li>
+<li><a href="https://techcrunch.com/2026/12/10/strictlyvcs-going-to-the-googleplex-join-astro-teller-and-gideon-yu-february-4/" target="_blank" rel="noopener">StrictlyVC’s going to the Googleplex: Join Astro Teller and Gideon Yu February 4</a> · TechCrunch</li>
+<li><a href="https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/" target="_blank" rel="noopener">Runlayer nabs $90M from Iconiq, Satya Nadella, and Mustafa Suleyman</a> · TechCrunch</li>
+<li><a href="https://techcrunch.com/2026/12/10/rocket-money-promised-subscription-savings-now-its-paying-27-5m-to-settle-ftc-claims/" target="_blank" rel="noopener">Rocket Money promised subscription savings — now it’s paying $27.5M to settle FTC claims</a> · TechCrunch</li>
+<li><a href="https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/" target="_blank" rel="noopener">Here is Jensen Huang’s plan to stop Nvidia chip diversion</a> · TechCrunch</li>
+<li><a href="https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/" target="_blank" rel="noopener">Google engineer resigns over ‘reckless pace of AI development’</a> · TechCrunch</li>
+<li><a href="https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/" target="_blank" rel="noopener">AI fintech Rogo hits $3.75B valuation 8 months after its last mega-raise</a> · TechCrunch</li>
+<li><a href="https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/" target="_blank" rel="noopener">FBI data breach exposed personal information of 100,000 people, lawmaker says</a> · TechCrunch</li>
+<li><a href="https://techcrunch.com/2026/12/10/allstates-website-is-down-again-while-agents-complain-of-continued-outages/" target="_blank" rel="noopener">Allstate’s website is down again, while agents complain of continued outages</a> · TechCrunch</li>
+</ul>
+<h3>国际·英文（15）</h3>
+<ul>
+<li><a href="https://www.bbc.co.uk/news/videos/cw1mdy122vk3o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">Watch: Researcher tells BBC why he wanted to expose security flaws in immigration systems</a> · BBC News</li>
+<li><a href="https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">Car bomb kills Ukrainian general in centre of Kyiv</a> · BBC News</li>
+<li><a href="https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">&#x27;No siren, no warning&#x27;: At scene of Kyiv car bomb attack</a> · BBC News</li>
+<li><a href="https://www.bbc.co.uk/news/articles/c8dx1ppy9e0zo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">Worst A&amp;Es for corridor care revealed - is your local hospital one of them?</a> · BBC News</li>
+<li><a href="https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on</a> · BBC News</li>
+<li><a href="https://www.bbc.co.uk/sport/articles/c699e2zm99ryo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">Hundreds of head-injury claims thrown out of landmark rugby case</a> · BBC News</li>
+<li><a href="https://www.bbc.co.uk/news/articles/cx30gy550r0eo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">Scot convicted in Thailand after &#x27;phone theft mistake&#x27; hopes to be home for Christmas</a> · BBC News</li>
+<li><a href="https://www.bbc.co.uk/news/articles/cv5y1xy407x5o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">Fury v Joshua superfight sees all-night trains and extra police as city prepares</a> · BBC News</li>
+<li><a href="https://www.bbc.co.uk/news/articles/cmdx1qyk6073o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">School spent £10k on mentors trained in Apprentice star&#x27;s unproven technique</a> · BBC News</li>
+<li><a href="https://www.bbc.co.uk/news/articles/cm752x02zy57o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">Scientists try to solve mystery of skeletons unearthed at Tower of London</a> · BBC News</li>
+<li><a href="https://www.bbc.co.uk/news/articles/c3y0x4zqzrplo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">Punch, the internet-famous monkey, dies aged one at Japanese zoo</a> · BBC News</li>
+<li><a href="https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">Gadi Eisenkot is Israel&#x27;s new PM – how could it change the country?</a> · BBC News</li>
+</ul>
+<h3>财经·海外（15）</h3>
+<ul>
+<li><a href="https://www.cnbc.com/2026/12/11/bill-gates-cyberattacks-warning.html" target="_blank" rel="noopener">Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates</a> · CNBC Markets</li>
+<li><a href="https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html" target="_blank" rel="noopener">Oil prices fall 4% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation</a> · CNBC Markets</li>
+<li><a href="https://www.cnbc.com/2026/12/11/tis-the-season-for-cord-adding-why-are-tv-viewers-plugging-back-in.html" target="_blank" rel="noopener">‘Tis the season for cord adding. Why are some TV viewers plugging back in now?</a> · CNBC Markets</li>
+<li><a href="https://www.cnbc.com/2026/12/11/the-tech-download-nscale-financing.html" target="_blank" rel="noopener">Nvidia-backed Nscale signed $100 billion in AI deals. Now it’s scrambling for financing</a> · CNBC Markets</li>
+<li><a href="https://www.cnbc.com/2026/12/11/trump-iran-war-hormuz-oil.html" target="_blank" rel="noopener">U.S. House advances resolution to halt Iran war as government shutdown looms</a> · CNBC Markets</li>
+<li><a href="https://www.cnbc.com/2026/12/11/nissan-us-manufacturing-investment.html" target="_blank" rel="noopener">Nissan to invest $1.4 billion in U.S. plants for new hybrid SUVs, trucks</a> · CNBC Markets</li>
+<li><a href="https://www.cnbc.com/2026/12/11/private-credit-refinancing-2027.html" target="_blank" rel="noopener">Default risk: Private credit&#x27;s $107 billion refinancing test looms as interest rates climb</a> · CNBC Markets</li>
+<li><a href="https://www.cnbc.com/2026/12/11/why-retailers-are-turning-to-more-last-mile-delivery-companies.html" target="_blank" rel="noopener">Last-mile delivery companies gain ground as retailers diversify carriers</a> · CNBC Markets</li>
+<li><a href="https://www.cnbc.com/2026/12/11/quantum-computing-digital-security-threat.html" target="_blank" rel="noopener">Quantumania: How quantum computers work and why they could threaten digital security</a> · CNBC Markets</li>
+<li><a href="https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html" target="_blank" rel="noopener">Lawmakers slam Nvidia CEO Jensen Huang after closed-door hearing</a> · CNBC Markets</li>
+<li><a href="https://www.cnbc.com/2026/12/10/costco-ceo-says-panic-buying-amid-tech-outages-boosted-sales-including-of-1300-massage-chairs.html" target="_blank" rel="noopener">Costco CEO says panic buying amid tech outages boosted sales, including of $1,300 massage chairs</a> · CNBC Markets</li>
+<li><a href="https://www.cnbc.com/2026/12/10/time-person-year-dario-amodei-prediction-markets.html" target="_blank" rel="noopener">Prediction markets whiff on Time ‘Person of the Year’ after Dario Amodei revealed as winner</a> · CNBC Markets</li>
+</ul>
+<h2>📌 变化条目</h2>
+<ul>
+<li>[AI前沿] 青年科学家数量创新高！35位新一期“新基石研究员”获资助</li>
+<li>[AI前沿] 从推荐算法优化到AI4S、Pico和大模型，杨震原长文揭秘字节跳动的技术探索</li>
+<li>[AI前沿] 哈工大深圳团队推出Uni-MoE-2.0-Omni：全模态理解、推理及生成新SOTA</li>
+<li>[AI前沿] 特朗普签署创世纪计划——指示科学机构拥抱人工智能</li>
+<li>[AI前沿] Gemini 3，是谢尔盖・布林「骂」出来的？</li>
+<li>[AI前沿] 与Banana Pro过过招，国产Libcom图像合成工作台开启Labubu漫游记</li>
+<li>[AI前沿] 吴恩达发布论文自动审阅器，ICLR上达到接近人类水平</li>
+<li>[AI前沿] AAAI 2026 Oral \| 悉尼科技大学联合港理工打破「一刀切」，联邦推荐如何实现「千人千面」的图文融合？</li>
+<li>[AI前沿] 用 AI 发明下一代巧克力：Barry Callebaut 与 NotCo 的技术联盟，甜品产业的可持续路线悄然改变</li>
+<li>[AI前沿] 刚刚，智能体&amp;编程新王Claude Opus 4.5震撼登场，定价大降2/3</li>
+</ul>
+<hr>
+<p>*本报告由雷达脚本自动生成；如需 LLM 深度解读，在 DSH 中说「用 radar-report skill 解读今日雷达」。*</p>
+<h2>🧭 雷达解读（LLM）</h2>
+<h1>雷达解读 · 2026-12-11</h1>
+<h2>一、被主流叙事盖住的变化</h2>
+<p><strong>算力债务从“担忧”变成“定价事件”</strong>。华尔街见闻多条信号指向同一件事：Nscale 拉响算力债务警报、马斯克称危机“已经来了”、美股AI云板块崩跌。但多数人还在讨论“AI泡沫有没有”，没注意到叙事已从“估值贵”切换到“融资链断裂”——这是信用问题，不是情绪问题。<strong>动作</strong>：盯住数据中心REITs与AI云厂商的债券利差，而非股价。</p>
+<p><strong>中芯国际联创“中国不需要千百家公司做AI芯片”</strong>（华尔街见闻）与人民日报“国产算力撑起下一程”同日出现，一收一放，暗示国产算力路线将向头部集中。<strong>动作</strong>：关注华为、寒武纪产业链，而非泛AI芯片概念。</p>
+<h2>二、与主流叙事相反的信号</h2>
+<p><strong>AI安全“刹车”被当成利好，实际是监管前置</strong>。Readhub 报道美国国会《TRACE法案》要求开源模型下载实名制，叠加 Anthropic 上调灾难性风险、Google 工程师因“AI开发鲁莽”辞职（TechCrunch）。主流把“安全觉醒”读作行业成熟，但实名制+风险评估上调是合规成本上升的前兆。<strong>仅观察</strong>，7天内看是否有中国跟进表态。</p>
+<p><strong>油价重挫4%</strong>（CNBC）与内塔尼亚胡下台同步，市场在交易“伊朗战事降级”。但新总理承诺扩大征兵，方向相反。<strong>仅观察</strong>，地缘缓和叙事可能被证伪。</p>
+<h2>三、未来7天可能发酵</h2>
+<p><strong>AI翻唱版权</strong>：谷建芬起诉抖音（澎湃），AI生成内容版权边界首次进入司法视野，可能带动平台侧合规调整。<strong>动作</strong>：关注短视频平台AI音频审核规则变化。</p>
+<p><strong>存储涨价传导至终端</strong>：36氪“二手内存”报道，手机厂商成本压力已到临界点。<strong>动作</strong>：关注下一轮手机涨价公告。</p>
+<p><strong>DeepSeek IPO估值1.6万亿</strong>（新浪财经）若属实，将重估国产大模型一级市场定价。<strong>仅观察</strong>，单一来源，待交叉验证。</p>
+<hr>
+<p>*数据不足：热度榜以舆情娱乐为主，财经信号集中在华尔街见闻单一来源，交叉验证有限。*</p></main>
+<footer>自动生成 · 数据来自公开信息源 · 仅供个人学习研究，不构成投资建议</footer>
+</body></html>
