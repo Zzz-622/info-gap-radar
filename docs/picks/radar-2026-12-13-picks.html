@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#c96845">
+<link rel="manifest" href="../manifest.json">
+<link rel="icon" href="../icon.svg">
+<title>radar-2026-12-13-picks · 信息差雷达</title>
+<style>
+:root{
+  color-scheme:light;
+  --paper:#f7f4ef;
+  --paper-deep:#eee9e1;
+  --surface:#fffdfa;
+  --surface-soft:#fbf8f3;
+  --ink:#2f2a26;
+  --ink-soft:#766d65;
+  --line:#e6dfd6;
+  --line-strong:#d8cec3;
+  --accent:#c96845;
+  --accent-deep:#a94f32;
+  --accent-soft:#f5e5dc;
+  --shadow:0 18px 50px rgba(72,53,39,.08),0 2px 8px rgba(72,53,39,.04);
+}
+*{box-sizing:border-box}
+html{background:var(--paper);scroll-behavior:smooth}
+body{
+  max-width:1080px;
+  margin:0 auto;
+  padding:28px clamp(18px,4vw,56px) 52px;
+  background:var(--paper);
+  color:var(--ink);
+  font-family:Inter,ui-sans-serif,system-ui,-apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  font-size:16px;
+  line-height:1.78;
+  word-break:break-word;
+  -webkit-font-smoothing:antialiased;
+}
+header{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:20px;
+  margin-bottom:30px;
+}
+header h1{
+  margin:0;
+  color:var(--ink);
+  font-size:1.05rem;
+  font-weight:700;
+  letter-spacing:.01em;
+  line-height:1.3;
+}
+nav{
+  display:flex;
+  flex-wrap:wrap;
+  gap:4px;
+  margin:0;
+  padding:4px;
+  background:rgba(255,253,250,.72);
+  border:1px solid var(--line);
+  border-radius:999px;
+  box-shadow:0 2px 7px rgba(72,53,39,.04);
+}
+nav a{
+  padding:5px 15px;
+  border:1px solid transparent;
+  border-radius:999px;
+  color:var(--ink-soft);
+  font-size:.88rem;
+  font-weight:600;
+  line-height:1.25;
+  text-decoration:none;
+  transition:background .18s ease,color .18s ease,border-color .18s ease;
+}
+nav a:hover{color:var(--accent-deep);background:var(--accent-soft)}
+nav a.on{background:var(--accent);border-color:var(--accent);color:#fffaf6}
+main{
+  min-height:360px;
+  padding:clamp(24px,5vw,58px);
+  background:var(--surface);
+  border:1px solid rgba(216,206,195,.72);
+  border-radius:24px;
+  box-shadow:var(--shadow);
+}
+h1,h2,h3{color:var(--ink);text-wrap:balance}
+main h1{
+  margin:0 0 1.35rem;
+  font-family:Georgia,"Songti SC","Noto Serif CJK SC",serif;
+  font-size:clamp(1.8rem,3vw,2.45rem);
+  font-weight:600;
+  letter-spacing:-.025em;
+  line-height:1.28;
+}
+h2{
+  display:flex;
+  align-items:center;
+  gap:11px;
+  margin:2.35rem 0 .9rem;
+  padding-bottom:.62rem;
+  border-bottom:1px solid var(--line);
+  font-size:1.16rem;
+  font-weight:700;
+  letter-spacing:-.01em;
+  line-height:1.4;
+}
+h2::before{
+  width:5px;
+  height:1.05em;
+  flex:0 0 5px;
+  border-radius:999px;
+  background:var(--accent);
+  content:"";
+}
+h3{
+  margin:1.5rem 0 .45rem;
+  font-size:1rem;
+  font-weight:700;
+  line-height:1.55;
+}
+p{margin:.72rem 0}
+a{color:var(--accent-deep);text-decoration-thickness:1px;text-underline-offset:3px}
+a:hover{color:var(--accent);text-decoration-thickness:2px}
+blockquote{
+  margin:0 0 1.8rem;
+  padding:12px 16px;
+  background:var(--accent-soft);
+  border:1px solid #edcfc1;
+  border-left:4px solid var(--accent);
+  border-radius:0 12px 12px 0;
+  color:#70574c;
+  font-size:.93rem;
+}
+li{margin:7px 0;padding-left:3px}
+li::marker{color:var(--accent);font-weight:700}
+ul,ol{padding-left:24px}
+strong{color:var(--ink);font-weight:750}
+code{
+  padding:.14em .42em;
+  background:var(--paper-deep);
+  border:1px solid var(--line);
+  border-radius:5px;
+  color:var(--accent-deep);
+  font-size:.9em;
+}
+hr{margin:2.2rem 0;border:0;border-top:1px solid var(--line)}
+footer{
+  margin:24px 6px 0;
+  padding-top:16px;
+  color:var(--ink-soft);
+  border-top:1px solid var(--line-strong);
+  font-size:.78rem;
+  letter-spacing:.01em;
+  text-align:center;
+}
+.meta{margin:-.55rem 0 2rem;color:var(--ink-soft);font-size:.85rem}
+.cover{
+  overflow:hidden;
+  margin:0 0 22px;
+  background:var(--surface);
+  border:1px solid rgba(216,206,195,.72);
+  border-radius:24px;
+  box-shadow:var(--shadow);
+}
+.cover img{
+  display:block;
+  width:100%;
+  aspect-ratio:16/9;
+  object-fit:cover;
+}
+@media (max-width:700px){
+  body{padding:18px 12px 32px;font-size:15px}
+  header{align-items:flex-start;flex-direction:column;gap:12px;margin:0 4px 18px}
+  nav{width:100%}
+  nav a{flex:1;text-align:center}
+  .cover{margin-bottom:14px;border-radius:18px}
+  main{padding:24px 20px;border-radius:18px}
+  main h1{font-size:1.8rem}
+  h2{margin-top:2rem}
+}
+</style></head>
+<body>
+<header><h1>📡 信息差雷达</h1><nav><a href="../index.html">今日</a><a href="../archive.html" class=on>归档</a></nav></header>
+
+<main><h1>今日精选 · 2026-12-13</h1>
+<blockquote>私人编辑 · 画像: 职业与工作/学习成长/投资理财 · 模式: LLM 精选 · 数据时间: 2026-12-13T11:14:24</blockquote>
+<h2>🎯 值得你看的 10 条</h2>
+<h3>1. [科技·海外] OpenAI reportedly sees major revenue slowdown</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: OpenAI收入放缓与同日&#x27;AI交易退潮、价值股创2000年来最大领先&#x27;形成交叉信号，直接影响AI相关持仓与职业判断。</li>
+<li><strong>可行动作</strong>: 对照自己AI相关股票/基金仓位，评估是否需降低对算力叙事单一押注</li>
+<li><strong>来源</strong>: TechCrunch · <a href="https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h3>2. [财经] AI交易退潮，资金重回“旧经济”：美股价值股创2000年以来最大领先优势</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: 风格切换是可操作的投资信号，且与OpenAI收入放缓、美银&#x27;Cloud 9做空&#x27;多源共振。</li>
+<li><strong>可行动作</strong>: 检查组合中成长/价值暴露，考虑再平衡；关注价值股ETF</li>
+<li><strong>来源</strong>: 华尔街见闻 · <a href="https://wallstreetcn.com/articles/3787972" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h3>3. [财经] 扳倒黄仁勋只是开始？未来3个月大博弈，目标“封杀”开源模型！微软已点火，Anthropic下场</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: 开源vs闭源监管博弈是未来3个月主线，直接影响开发者技术选型与开源项目风险。</li>
+<li><strong>可行动作</strong>: 评估手上项目对开源模型的依赖度，准备闭源/国产模型备选方案</li>
+<li><strong>来源</strong>: 华尔街见闻 · <a href="https://wallstreetcn.com/articles/3787976" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h3>4. [财经] 中央经济工作会议首提外包治理，用工走向变化</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: 首提&#x27;外包治理&#x27;是少有人注意但影响广泛的用工政策信号，直接关系职业稳定性与外包/派遣岗位。</li>
+<li><strong>可行动作</strong>: 若在外包/派遣体系，关注后续细则；求职时优先看直签岗位</li>
+<li><strong>来源</strong>: 华尔街见闻 · <a href="https://wallstreetcn.com/articles/3787968" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h3>5. [财经] OpenAI，炸场！看完GPT-6.3实测，冯骥用“惨绝人寰”概括其感受，但他劝人别焦虑，靠AI获得竞争力基本是幻觉</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: GPT-6.3实测+对&#x27;靠AI获得竞争力是幻觉&#x27;的反直觉判断，对技能投资方向有纠偏价值。</li>
+<li><strong>可行动作</strong>: 读原文实测细节，判断哪些具体工作流值得接入，而非泛泛学AI</li>
+<li><strong>来源</strong>: 华尔街见闻 · <a href="https://wallstreetcn.com/articles/3787978" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h3>6. [科技商业] 前微软 Windows 总裁与 a16z 名宿深度对谈：科技巨头资本开支超现金流，大模型可能赚不到钱</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: 资本开支超现金流+大模型难赚钱，是AI投资逻辑的核心反方论据，信息差强。</li>
+<li><strong>可行动作</strong>: 作为AI板块看空情景纳入投资笔记，设定观察指标（capex/现金流比）</li>
+<li><strong>来源</strong>: Readhub · <a href="https://www.huxiu.com/article/4913132.html?f=rss" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h3>7. [科技商业] 七家国产大模型加速「跑通」昇腾，真实流量部署仍是下一关</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: 国产算力生态落地进度是芯片/算力投资与开发者选型的关键变量，且指出&#x27;真实流量部署&#x27;这一被忽视的瓶颈。</li>
+<li><strong>可行动作</strong>: 关注昇腾生态适配进展，评估国产芯片替代时间表</li>
+<li><strong>来源</strong>: Readhub · <a href="https://www.yicai.com/news/103479976.html" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h3>8. [科技数码] DeepSeek Harness 0.3.0 首个候选版本发布：支持 QQ、Telegram、飞书等插件，在群聊中收发消息</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: 开源Agent工具直接可上手，命中Agent/工具/开源兴趣，可立即试用。</li>
+<li><strong>可行动作</strong>: 下载RC版，接入飞书群聊做一个小型自动化demo</li>
+<li><strong>来源</strong>: IT之家 · <a href="https://m.ithome.com/html/1041036.htm" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h3>9. [科技商业] 200多名密码学者发联名信，要求OpenAI与Anthropic放开密码研究</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: AI安全研究受限的行业动向，与&#x27;AI冲击像海啸&#x27;访谈交叉，是长期值得跟踪的治理议题。</li>
+<li><strong>可行动作</strong>: 仅观察，加入AI治理学习主题</li>
+<li><strong>来源</strong>: 36氪24h热榜 · <a href="https://www.36kr.com/p/4110345211397635" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h3>10. [国际] 投了500份求職申請仍沒回音：中國頂尖大學優異生的求職之戰</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: 就业市场结构性信号，与&#x27;外包治理&#x27;呼应，对职业规划有参考价值。</li>
+<li><strong>可行动作</strong>: 仅观察，校准求职预期与技能差异化方向</li>
+<li><strong>来源</strong>: BBC中文 · <a href="https://www.bbc.com/zhongwen/articles/cmz6q44729exo/trad?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h2>📉 排除说明</h2>
+<p>排除：G20/公祭日等时政流量、天气暴雪、帆布鞋/电竞酒店等消费八卦、OpenAI数学论文多源重复（仅保留一条相关但非最有用）、Product Hunt与GitHub榜单无上下文的新品罗列。</p>
+<h2>📖 深读摘要</h2>
+<h3>1. OpenAI reportedly sees major revenue slowdown</h3>
+<p>（深读失败: HTTPError, 请点链接阅读）</p>
+<hr>
+<h3>2. AI交易退潮，资金重回“旧经济”：美股价值股创2000年以来最大领先优势</h3>
+<p>（深读失败: HTTPError, 请点链接阅读）</p>
+<hr>
+<h3>3. 扳倒黄仁勋只是开始？未来3个月大博弈，目标“封杀”开源模型！微软已点火，Anthropic下场</h3>
+<p>（深读失败: HTTPError, 请点链接阅读）</p></main>
+<footer>自动生成 · 数据来自公开信息源 · 仅供个人学习研究，不构成投资建议</footer>
+</body></html>
