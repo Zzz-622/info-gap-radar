@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#c96845">
+<link rel="manifest" href="../manifest.json">
+<link rel="icon" href="../icon.svg">
+<title>radar-2026-12-14-picks · 信息差雷达</title>
+<style>
+:root{
+  color-scheme:light;
+  --paper:#f7f4ef;
+  --paper-deep:#eee9e1;
+  --surface:#fffdfa;
+  --surface-soft:#fbf8f3;
+  --ink:#2f2a26;
+  --ink-soft:#766d65;
+  --line:#e6dfd6;
+  --line-strong:#d8cec3;
+  --accent:#c96845;
+  --accent-deep:#a94f32;
+  --accent-soft:#f5e5dc;
+  --shadow:0 18px 50px rgba(72,53,39,.08),0 2px 8px rgba(72,53,39,.04);
+}
+*{box-sizing:border-box}
+html{background:var(--paper);scroll-behavior:smooth}
+body{
+  max-width:1080px;
+  margin:0 auto;
+  padding:28px clamp(18px,4vw,56px) 52px;
+  background:var(--paper);
+  color:var(--ink);
+  font-family:Inter,ui-sans-serif,system-ui,-apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  font-size:16px;
+  line-height:1.78;
+  word-break:break-word;
+  -webkit-font-smoothing:antialiased;
+}
+header{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:20px;
+  margin-bottom:30px;
+}
+header h1{
+  margin:0;
+  color:var(--ink);
+  font-size:1.05rem;
+  font-weight:700;
+  letter-spacing:.01em;
+  line-height:1.3;
+}
+nav{
+  display:flex;
+  flex-wrap:wrap;
+  gap:4px;
+  margin:0;
+  padding:4px;
+  background:rgba(255,253,250,.72);
+  border:1px solid var(--line);
+  border-radius:999px;
+  box-shadow:0 2px 7px rgba(72,53,39,.04);
+}
+nav a{
+  padding:5px 15px;
+  border:1px solid transparent;
+  border-radius:999px;
+  color:var(--ink-soft);
+  font-size:.88rem;
+  font-weight:600;
+  line-height:1.25;
+  text-decoration:none;
+  transition:background .18s ease,color .18s ease,border-color .18s ease;
+}
+nav a:hover{color:var(--accent-deep);background:var(--accent-soft)}
+nav a.on{background:var(--accent);border-color:var(--accent);color:#fffaf6}
+main{
+  min-height:360px;
+  padding:clamp(24px,5vw,58px);
+  background:var(--surface);
+  border:1px solid rgba(216,206,195,.72);
+  border-radius:24px;
+  box-shadow:var(--shadow);
+}
+h1,h2,h3{color:var(--ink);text-wrap:balance}
+main h1{
+  margin:0 0 1.35rem;
+  font-family:Georgia,"Songti SC","Noto Serif CJK SC",serif;
+  font-size:clamp(1.8rem,3vw,2.45rem);
+  font-weight:600;
+  letter-spacing:-.025em;
+  line-height:1.28;
+}
+h2{
+  display:flex;
+  align-items:center;
+  gap:11px;
+  margin:2.35rem 0 .9rem;
+  padding-bottom:.62rem;
+  border-bottom:1px solid var(--line);
+  font-size:1.16rem;
+  font-weight:700;
+  letter-spacing:-.01em;
+  line-height:1.4;
+}
+h2::before{
+  width:5px;
+  height:1.05em;
+  flex:0 0 5px;
+  border-radius:999px;
+  background:var(--accent);
+  content:"";
+}
+h3{
+  margin:1.5rem 0 .45rem;
+  font-size:1rem;
+  font-weight:700;
+  line-height:1.55;
+}
+p{margin:.72rem 0}
+a{color:var(--accent-deep);text-decoration-thickness:1px;text-underline-offset:3px}
+a:hover{color:var(--accent);text-decoration-thickness:2px}
+blockquote{
+  margin:0 0 1.8rem;
+  padding:12px 16px;
+  background:var(--accent-soft);
+  border:1px solid #edcfc1;
+  border-left:4px solid var(--accent);
+  border-radius:0 12px 12px 0;
+  color:#70574c;
+  font-size:.93rem;
+}
+li{margin:7px 0;padding-left:3px}
+li::marker{color:var(--accent);font-weight:700}
+ul,ol{padding-left:24px}
+strong{color:var(--ink);font-weight:750}
+code{
+  padding:.14em .42em;
+  background:var(--paper-deep);
+  border:1px solid var(--line);
+  border-radius:5px;
+  color:var(--accent-deep);
+  font-size:.9em;
+}
+hr{margin:2.2rem 0;border:0;border-top:1px solid var(--line)}
+footer{
+  margin:24px 6px 0;
+  padding-top:16px;
+  color:var(--ink-soft);
+  border-top:1px solid var(--line-strong);
+  font-size:.78rem;
+  letter-spacing:.01em;
+  text-align:center;
+}
+.meta{margin:-.55rem 0 2rem;color:var(--ink-soft);font-size:.85rem}
+.cover{
+  overflow:hidden;
+  margin:0 0 22px;
+  background:var(--surface);
+  border:1px solid rgba(216,206,195,.72);
+  border-radius:24px;
+  box-shadow:var(--shadow);
+}
+.cover img{
+  display:block;
+  width:100%;
+  aspect-ratio:16/9;
+  object-fit:cover;
+}
+@media (max-width:700px){
+  body{padding:18px 12px 32px;font-size:15px}
+  header{align-items:flex-start;flex-direction:column;gap:12px;margin:0 4px 18px}
+  nav{width:100%}
+  nav a{flex:1;text-align:center}
+  .cover{margin-bottom:14px;border-radius:18px}
+  main{padding:24px 20px;border-radius:18px}
+  main h1{font-size:1.8rem}
+  h2{margin-top:2rem}
+}
+</style></head>
+<body>
+<header><h1>📡 信息差雷达</h1><nav><a href="../index.html">今日</a><a href="../archive.html" class=on>归档</a></nav></header>
+
+<main><h1>今日精选 · 2026-12-14</h1>
+<blockquote>私人编辑 · 画像: 职业与工作/学习成长/投资理财 · 模式: LLM 精选 · 数据时间: 2026-12-14T11:58:51</blockquote>
+<h2>🎯 值得你看的 10 条</h2>
+<h3>1. [财经] 本周重磅日程：迈阿密G20峰会、欧日英或加息、甲骨文美光财报</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: 一周内加息、财报、G20三大变量集中，直接决定债券与科技股仓位节奏。</li>
+<li><strong>可行动作</strong>: 把欧日英利率决议与甲骨文/美光财报日期记入日历，提前调整利率敏感仓位</li>
+<li><strong>来源</strong>: 华尔街见闻 · <a href="https://wallstreetcn.com/articles/3787880" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h3>2. [财经] 中国11月新增社融1.6万亿元，新增人民币贷款2200亿元，M2-M1剪刀差扩大</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: 信贷弱、剪刀差扩大是判断国内需求与政策加码时点的硬数据，少有人细读。</li>
+<li><strong>可行动作</strong>: 对照上月社融与M1增速，判断是否加仓利率债/红利资产</li>
+<li><strong>来源</strong>: 华尔街见闻 · <a href="https://wallstreetcn.com/articles/3788046" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h3>3. [财经] 精准预测沃什“言行”，Citadel证券预言：美联储不会对美股“视而不见”，明年3月后停止加息</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: 给出明确的加息终点时点与路径，是当前海外资产定价的关键分歧点。</li>
+<li><strong>可行动作</strong>: 跟踪沃什讲话与3月FOMC，作为美股/美债久期调整的触发条件</li>
+<li><strong>来源</strong>: 华尔街见闻 · <a href="https://wallstreetcn.com/articles/3787995" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h3>4. [财经] 加速“国芯配国模”，昇腾携手DeepSeek、Kimi等迈向“原生共建”</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: 国产算力与国产大模型从“适配”走向“原生共建”，是算力链与AI应用国产化的实质进展。</li>
+<li><strong>可行动作</strong>: 关注昇腾产业链与国产模型生态标的，纳入观察清单</li>
+<li><strong>来源</strong>: 华尔街见闻 · <a href="https://wallstreetcn.com/articles/3788004" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h3>5. [AI前沿] GPT-6.3 Astra发布！打通原生音视频，24小时持续思考，成本碾压Fable 5.2</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: 新模型能力与成本结构变化直接影响开发选型与Agent产品设计。</li>
+<li><strong>可行动作</strong>: 用现有Agent任务做一次Astra与现用模型的成本/效果对比测试</li>
+<li><strong>来源</strong>: 量子位 · <a href="https://www.qbitai.com/2026/12/516739.html" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h3>6. [财经] “绞杀”开源模型？微软总裁呼吁美国新一届国会“加速AI监管立法”</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: 监管风向可能改变开源模型与API成本结构，对开发者选型有长期影响。</li>
+<li><strong>可行动作</strong>: 评估当前项目对开源模型的依赖度，准备可切换的备选方案</li>
+<li><strong>来源</strong>: 华尔街见闻 · <a href="https://wallstreetcn.com/articles/3787999" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h3>7. [科技·海外] Researchers found that video games like Tetris can hinder AI cyberattacks</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: 与知乎热榜同题交叉出现，揭示Agent算力被“拖住”的新攻击面，属少有人注意的安全信号。</li>
+<li><strong>可行动作</strong>: 在自建Agent中加入超时/算力预算与异常任务识别，仅观察研究细节</li>
+<li><strong>来源</strong>: TechCrunch · <a href="https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h3>8. [科技商业] 8点1氪丨OpenAI据悉计划最早于2027年初IPO；奥迪A6L跌至26万；苹果首款产品Apple-1电脑将被拍卖</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: OpenAI IPO时间表是AI一级市场估值与二级市场情绪的重要锚点。</li>
+<li><strong>可行动作</strong>: 关注后续招股与估值披露，作为AI板块情绪观察指标</li>
+<li><strong>来源</strong>: 36氪24h热榜 · <a href="https://www.36kr.com/p/4111312497690112" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h3>9. [科技商业] Anthropic调查全球近50万人：工作、友情和艺术，哪些不想交给AI？</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: 大规模用户态度数据，对判断AI产品边界与职业替代节奏有参考价值。</li>
+<li><strong>可行动作</strong>: 对照自身岗位任务清单，识别可交给AI与需保留人工的部分</li>
+<li><strong>来源</strong>: 36氪24h热榜 · <a href="https://www.36kr.com/p/4111538234344963" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h3>10. [技术趋势] DeepSeek Harness 的这 10 个神级插件，用的真爽！</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: 可直接落地的开发效率工具清单，契合编程与效率用途。</li>
+<li><strong>可行动作</strong>: 挑2-3个插件在本地开发环境试用并记录提效点</li>
+<li><strong>来源</strong>: 掘金热文 · <a href="https://juejin.cn/post/7716614268880535593" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h2>📉 排除说明</h2>
+<p>排除了地震灾情与G20礼仪类时政流量、明星/体育/社会琐事、AI绘画争议与“手搓”类观点口水、雪球投资感悟与个股情绪帖，以及同主题重复的GPT-6.3热搜与产品榜流水。</p>
+<h2>📖 深读摘要</h2>
+<h3>1. 本周重磅日程：迈阿密G20峰会、欧日英或加息、甲骨文美光财报</h3>
+<h3>摘要</h3>
+<p>这是华尔街见闻发布的12月13日至21日一周财经日程前瞻。核心事件包括：迈阿密G20领导人峰会（12月14-15日，中方确认出席）、日本央行预计加息25个基点至1.5%（1995年以来最高）以及欧英央行同周议息、中国11月工业增加值/社零/房地产投资等经济数据发布。此外，海光信息国产高端GPU&quot;深算四号&quot;有望在光合组织AI创新大会亮相，甲骨文（12月14日盘后）和美光（12月17日盘后）将发布财报，美国参议院12月18日休会使MATCH芯片法案表决窗口关闭。</p>
+<h3>为什么重要</h3>
+<p>对投资理财而言，本周是宏观与科技产业双重密集窗口：日欧英央行利率决议直接影响汇率与全球资产定价，甲骨文剩余履约义务和美光高带宽内存指引是判断AI资本开支周期是否延续的关键信号，国产GPU亮相则关乎半导体板块主题催化。对关注科技产业动态的读者，海光深算四号、火山引擎豆包新能力、兆易创新MCU生态大会等提供了国产算力与端侧AI进展的观察窗口。</p>
+<h3>值得记住</h3>
+<p>甲骨文财报的真正看点不是收入（指引增30%-34%），而是剩余履约义务——8月底为6640亿美元，只有继续增加才说明大额AI云合同仍在落地，若环比下降则市场对AI资本开支可持续性的定价会重新调整。</p>
+<hr>
+<h3>2. 中国11月新增社融1.6万亿元，新增人民币贷款2200亿元，M2-M1剪刀差扩大</h3>
+<h3>摘要</h3>
+<p>这篇报道披露了2026年11月中国金融数据：新增社融1.60万亿元、新增人民币贷款2200亿元，均较10月回升并扭转信贷负增长，社融存量同比增7%。货币端M2同比增7.1%、M1增4.2%，M2-M1剪刀差由2.7个百分点扩大至2.9个百分点。结构上，前11月住户存款增加10.13万亿元、住户贷款减少1.8万亿元，居民储蓄意愿仍强；业内专家解释信贷放缓源于房地产、基建等资金密集型行业淡出，以及融资方式向债券、股票等直接融资拓展。</p>
+<h3>为什么重要</h3>
+<p>对关注宏观与投资理财的读者，这组数据是判断信贷需求、居民风险偏好和资金&quot;活化&quot;程度的核心指标——剪刀差扩大与住户存款高增意味着资金仍偏&quot;沉淀&quot;，直接影响对利率、债市和权益资产配置的判断。</p>
+<h3>值得记住</h3>
+<p>前11个月社融增量中债券、股票等直接融资占比近54%，已超过信贷占比——观察金融支持实体经济的力度，需从&quot;单一看贷款&quot;转向&quot;多维看全貌&quot;。</p>
+<hr>
+<h3>3. 精准预测沃什“言行”，Citadel证券预言：美联储不会对美股“视而不见”，明年3月后停止加息</h3>
+<h3>摘要</h3>
+<p>Citadel Securities在美联储12月议息会议前发布的预测几乎全部兑现：加息25个基点、点阵图显示2027年还有两次加息、沃什不作时间指引且语气鹰派。该机构最新判断是，美联储不会因美股初期下跌而改变紧缩路径，当前抛售是紧缩计划的一部分而非政策失误；1月和3月各再加一次、累计100个基点后转入观望。其逻辑是金融条件已收紧约50个基点，若周期股与美债收益率的背离得到修正、经济疲软提前至春季，3月将成为最后一次加息。文章还指出，市场仍相信沃什会在1月加息，但不太相信他能把紧缩做完。</p>
+<h3>为什么重要</h3>
+<p>对投资理财者而言，这篇提供了判断美联储加息终点与美股抛售性质的关键框架：抛售可能是政策有意为之，而非转向信号，直接影响对利率敏感资产和周期股的仓位判断。对关注宏观研究的人来说，Citadel连续命中预测的记录及其“泰勒规则缺口靠连续加息填补”的推演方法，值得作为分析美联储行为的参考样本。</p>
+<h3>值得记住</h3>
+<p>反常识点：美股抛售并非美联储的政策失误，而是紧缩计划的一部分——金融条件收紧反而让美联储更有信心认为累计100个基点加息是合理基线。另一个关键信号是周期股与10年期美债收益率的背离（收益率z分数约+1.5，周期股/防御股约-2），高盛直言“这张图有一边是错的”，若股票定价的放缓成真，疲软期可能提前至春季到来。</p></main>
+<footer>自动生成 · 数据来自公开信息源 · 仅供个人学习研究，不构成投资建议</footer>
+</body></html>
