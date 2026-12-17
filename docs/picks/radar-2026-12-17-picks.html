@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#c96845">
+<link rel="manifest" href="../manifest.json">
+<link rel="icon" href="../icon.svg">
+<title>radar-2026-12-17-picks · 信息差雷达</title>
+<style>
+:root{
+  color-scheme:light;
+  --paper:#f7f4ef;
+  --paper-deep:#eee9e1;
+  --surface:#fffdfa;
+  --surface-soft:#fbf8f3;
+  --ink:#2f2a26;
+  --ink-soft:#766d65;
+  --line:#e6dfd6;
+  --line-strong:#d8cec3;
+  --accent:#c96845;
+  --accent-deep:#a94f32;
+  --accent-soft:#f5e5dc;
+  --shadow:0 18px 50px rgba(72,53,39,.08),0 2px 8px rgba(72,53,39,.04);
+}
+*{box-sizing:border-box}
+html{background:var(--paper);scroll-behavior:smooth}
+body{
+  max-width:1080px;
+  margin:0 auto;
+  padding:28px clamp(18px,4vw,56px) 52px;
+  background:var(--paper);
+  color:var(--ink);
+  font-family:Inter,ui-sans-serif,system-ui,-apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  font-size:16px;
+  line-height:1.78;
+  word-break:break-word;
+  -webkit-font-smoothing:antialiased;
+}
+header{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:20px;
+  margin-bottom:30px;
+}
+header h1{
+  margin:0;
+  color:var(--ink);
+  font-size:1.05rem;
+  font-weight:700;
+  letter-spacing:.01em;
+  line-height:1.3;
+}
+nav{
+  display:flex;
+  flex-wrap:wrap;
+  gap:4px;
+  margin:0;
+  padding:4px;
+  background:rgba(255,253,250,.72);
+  border:1px solid var(--line);
+  border-radius:999px;
+  box-shadow:0 2px 7px rgba(72,53,39,.04);
+}
+nav a{
+  padding:5px 15px;
+  border:1px solid transparent;
+  border-radius:999px;
+  color:var(--ink-soft);
+  font-size:.88rem;
+  font-weight:600;
+  line-height:1.25;
+  text-decoration:none;
+  transition:background .18s ease,color .18s ease,border-color .18s ease;
+}
+nav a:hover{color:var(--accent-deep);background:var(--accent-soft)}
+nav a.on{background:var(--accent);border-color:var(--accent);color:#fffaf6}
+main{
+  min-height:360px;
+  padding:clamp(24px,5vw,58px);
+  background:var(--surface);
+  border:1px solid rgba(216,206,195,.72);
+  border-radius:24px;
+  box-shadow:var(--shadow);
+}
+h1,h2,h3{color:var(--ink);text-wrap:balance}
+main h1{
+  margin:0 0 1.35rem;
+  font-family:Georgia,"Songti SC","Noto Serif CJK SC",serif;
+  font-size:clamp(1.8rem,3vw,2.45rem);
+  font-weight:600;
+  letter-spacing:-.025em;
+  line-height:1.28;
+}
+h2{
+  display:flex;
+  align-items:center;
+  gap:11px;
+  margin:2.35rem 0 .9rem;
+  padding-bottom:.62rem;
+  border-bottom:1px solid var(--line);
+  font-size:1.16rem;
+  font-weight:700;
+  letter-spacing:-.01em;
+  line-height:1.4;
+}
+h2::before{
+  width:5px;
+  height:1.05em;
+  flex:0 0 5px;
+  border-radius:999px;
+  background:var(--accent);
+  content:"";
+}
+h3{
+  margin:1.5rem 0 .45rem;
+  font-size:1rem;
+  font-weight:700;
+  line-height:1.55;
+}
+p{margin:.72rem 0}
+a{color:var(--accent-deep);text-decoration-thickness:1px;text-underline-offset:3px}
+a:hover{color:var(--accent);text-decoration-thickness:2px}
+blockquote{
+  margin:0 0 1.8rem;
+  padding:12px 16px;
+  background:var(--accent-soft);
+  border:1px solid #edcfc1;
+  border-left:4px solid var(--accent);
+  border-radius:0 12px 12px 0;
+  color:#70574c;
+  font-size:.93rem;
+}
+li{margin:7px 0;padding-left:3px}
+li::marker{color:var(--accent);font-weight:700}
+ul,ol{padding-left:24px}
+strong{color:var(--ink);font-weight:750}
+code{
+  padding:.14em .42em;
+  background:var(--paper-deep);
+  border:1px solid var(--line);
+  border-radius:5px;
+  color:var(--accent-deep);
+  font-size:.9em;
+}
+hr{margin:2.2rem 0;border:0;border-top:1px solid var(--line)}
+footer{
+  margin:24px 6px 0;
+  padding-top:16px;
+  color:var(--ink-soft);
+  border-top:1px solid var(--line-strong);
+  font-size:.78rem;
+  letter-spacing:.01em;
+  text-align:center;
+}
+.meta{margin:-.55rem 0 2rem;color:var(--ink-soft);font-size:.85rem}
+.cover{
+  overflow:hidden;
+  margin:0 0 22px;
+  background:var(--surface);
+  border:1px solid rgba(216,206,195,.72);
+  border-radius:24px;
+  box-shadow:var(--shadow);
+}
+.cover img{
+  display:block;
+  width:100%;
+  aspect-ratio:16/9;
+  object-fit:cover;
+}
+@media (max-width:700px){
+  body{padding:18px 12px 32px;font-size:15px}
+  header{align-items:flex-start;flex-direction:column;gap:12px;margin:0 4px 18px}
+  nav{width:100%}
+  nav a{flex:1;text-align:center}
+  .cover{margin-bottom:14px;border-radius:18px}
+  main{padding:24px 20px;border-radius:18px}
+  main h1{font-size:1.8rem}
+  h2{margin-top:2rem}
+}
+</style></head>
+<body>
+<header><h1>📡 信息差雷达</h1><nav><a href="../index.html">今日</a><a href="../archive.html" class=on>归档</a></nav></header>
+
+<main><h1>今日精选 · 2026-12-17</h1>
+<blockquote>私人编辑 · 画像: 职业与工作/学习成长/投资理财 · 模式: LLM 精选 · 数据时间: 2026-12-17T04:18:06</blockquote>
+<h2>🎯 值得你看的 10 条</h2>
+<h3>1. [财经] 美联储“三把手”转鹰后，高盛把本轮最后一次加息预期提前至明年1月</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: 加息路径直接决定债券、股票与基金配置，高盛提前时点意味着市场定价需重估。</li>
+<li><strong>可行动作</strong>: 检查持仓久期与利率敏感资产，关注1月议息会议前的美债收益率变化</li>
+<li><strong>来源</strong>: 华尔街见闻 · <a href="https://wallstreetcn.com/articles/3788245" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h3>2. [财经] 鸽派来了！美联储副主席：紧盯能源跌势与AI基建放缓，明年利率路径或生变</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: 与“三把手转鹰”同日出现，美联储内部分歧加大，利率路径不确定性本身就是交易信号。</li>
+<li><strong>可行动作</strong>: 对照两条美联储表态，判断市场是否过度定价加息，留意利率期货隐含概率</li>
+<li><strong>来源</strong>: 华尔街见闻 · <a href="https://wallstreetcn.com/articles/3788292" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h3>3. [财经] 芯片利好点燃美股，纳指涨1.5%，美元创21个月新高，原油反弹，黄金比特币双挫</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: 美元创21个月新高叠加芯片利好，是跨资产再定价的强信号，影响海外资产与汇率。</li>
+<li><strong>可行动作</strong>: 关注美元走强对QDII、黄金及出口链的影响，评估是否调整海外仓位</li>
+<li><strong>来源</strong>: 华尔街见闻 · <a href="https://wallstreetcn.com/articles/3788231" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h3>4. [科技商业] 国产 AI 芯片需求达 420 万颗，先进制程年产能仅 260 万颗，缺口 160 万颗</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: 量化了国产算力供需缺口，是判断芯片产业链与算力投资逻辑的硬数据。</li>
+<li><strong>可行动作</strong>: 跟踪国产先进制程扩产与相关设备/材料标的，作为算力主题研究底稿</li>
+<li><strong>来源</strong>: Readhub · <a href="https://news.mydrivers.com/1/1174/1174018.htm" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h3>5. [AI前沿] OpenAI 自研芯片推理性能超过英伟达！GPT参与研发</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: 自研芯片性能反超英伟达若属实，将重塑AI算力竞争格局与英伟达估值叙事。</li>
+<li><strong>可行动作</strong>: 仅观察，等待更多第三方基准与量产信息再判断</li>
+<li><strong>来源</strong>: 量子位 · <a href="https://www.qbitai.com/2026/12/517511.html" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h3>6. [财经] 两党罕见联手，四州检察长起诉AI巨头，要求叫停新模型训练开发</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: 监管从立法转向诉讼直接干预模型训练，是AI行业合规风险的新变量。</li>
+<li><strong>可行动作</strong>: 关注诉讼进展与对头部AI公司估值/合规成本的影响，留意AI监管主题</li>
+<li><strong>来源</strong>: 华尔街见闻 · <a href="https://wallstreetcn.com/articles/3788262" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h3>7. [财经] 谷歌发布最强网络安全AI模型，48小时发现逾百个零日漏洞，借力Wiz加速商业化</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: AI安全从概念走向商业化落地，同时提示零日漏洞发现效率跃升带来的安全风险。</li>
+<li><strong>可行动作</strong>: 关注网络安全板块与AI安全工具链，评估自身系统补丁节奏</li>
+<li><strong>来源</strong>: 华尔街见闻 · <a href="https://wallstreetcn.com/articles/3788279" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h3>8. [科技商业] 《自然》发布 2027 年 AI 七大预测：物理学将迎来变革，AI 开始自我进化，模型崩溃风险浮现</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: 权威期刊的年度预测，适合作为长期学习主题与技术趋势判断的框架。</li>
+<li><strong>可行动作</strong>: 收藏作为学习材料，标记“模型崩溃”与“AI自我进化”两个跟踪点</li>
+<li><strong>来源</strong>: Readhub · <a href="https://www.mittrchina.com/news/detail/17397" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h3>9. [技术趋势] jamwithai / production-agentic-rag-course</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: 生产级Agentic RAG课程仓库，直接对应Agent开发技能提升，可动手学习。</li>
+<li><strong>可行动作</strong>: clone仓库，按课程跑通一个RAG Agent项目</li>
+<li><strong>来源</strong>: GitHub热榜 · <a href="https://github.com/jamwithai/production-agentic-rag-course" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h3>10. [财经] Anthropic联创：明年AI节奏是今年十倍，调百名工程师转做安全</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: 头部AI公司资源向安全倾斜，暗示AI安全岗位需求与行业节奏加速。</li>
+<li><strong>可行动作</strong>: 关注AI安全方向招聘与技能要求，评估职业转型/技能补充</li>
+<li><strong>来源</strong>: 华尔街见闻 · <a href="https://wallstreetcn.com/articles/3788209" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h2>📉 排除说明</h2>
+<p>排除了微博/百度娱乐与社会热搜、体育赛事、影视八卦、天气与谣言类内容，以及同主题重复的GPT-6.3/Skydive报道（仅保留信息量最大的芯片与监管条目）。</p>
+<h2>📖 深读摘要</h2>
+<h3>1. 美联储“三把手”转鹰后，高盛把本轮最后一次加息预期提前至明年1月</h3>
+<h3>摘要</h3>
+<p>纽约联储主席威廉姆斯12月15日讲话转鹰，警告通胀上行风险偏高，并首次将AI投资热潮带来的定价压力列为通胀持续上升的驱动因素。高盛据此将本轮美联储最后一次加息的时间预测从3月提前至1月，理由是威廉姆斯不再强调“逐步推进”政策调整，也未暗示隔次会议加息的节奏。市场同步调整预期，芝商所FedWatch显示交易员押注1月加息的概率升至约82%。但华尔街判断仍有分歧，多数机构预计加息持续至3月，摩根士丹利预计至4月。威廉姆斯预计明年通胀降至2.5%，但回到2%目标可能要等到2029年，意味着即使加息结束，高利率仍将维持较长时间。</p>
+<h3>为什么重要</h3>
+<p>对投资理财而言，加息终点提前至1月并不等于宽松周期开启，利率高位停留时间可能更长，需警惕对股债估值和资产配置节奏的影响；对职业与学习成长而言，AI投资热潮被官方点名为新的通胀驱动因素，提示AI产业链的供需失衡可能比预期更持久，值得关注其对相关行业成本与定价的传导。</p>
+<h3>值得记住</h3>
+<p>反常识点：AI投资热潮被美联储官员视为通胀的持续性驱动因素，而非单纯的增长利好；同时“最后一次加息提前”与“高利率维持更久”并存——威廉姆斯预计通胀2029年才回到2%。</p>
+<hr>
+<h3>2. 鸽派来了！美联储副主席：紧盯能源跌势与AI基建放缓，明年利率路径或生变</h3>
+<h3>摘要</h3>
+<p>美联储理事、金融监管副主席鲍曼在耶鲁CEO峰会上表示，若能源价格跌势延续且AI基础设施建设热潮放缓，通胀可能很快回到目标水平，从而改变她对明年利率路径的评估。她同时指出当前通胀黏性犹存，预计11月核心PCE上涨3.4%、整体PCE达3.7%，并强调需观察今秋两次共50个基点加息的滞后传导效果。此外，她警告AI数据中心的循环融资模式与潜在信用紧缩对金融稳定构成实质风险，美联储已启动针对AI崩盘的压力测试，并将防范AI驱动的网络攻击列为监管最高优先级。</p>
+<h3>为什么重要</h3>
+<p>对关注宏观与投资理财的读者而言，这篇讲话释放了美联储政策转向的边际信号——能源与AI资本支出这两大变量将决定明年加息节奏，直接影响利率敏感资产与科技板块的定价逻辑；同时AI融资链条的脆弱性提示了潜在的系统性风险敞口。</p>
+<h3>值得记住</h3>
+<p>鲍曼明确承认美联储正在对&quot;AI领域的崩溃&quot;进行压力测试，并指出AI基础设施高度依赖游离于银行监管之外的私募信贷、结构复杂且具循环特征，而美联储缺乏向非银机构索取数据的法定权力——监管可见度受限本身就是一个反常识的风险点。</p>
+<hr>
+<h3>3. 芯片利好点燃美股，纳指涨1.5%，美元创21个月新高，原油反弹，黄金比特币双挫</h3>
+<h3>摘要</h3>
+<p>这篇报道记录了美股在芯片产业利好消息推动下的单日反弹：美光与苹果达成约85亿美元本土存储芯片供应协议，叠加特朗普表示愿向中国出口更多芯片，费城半导体指数大涨6%，带动纳指涨1.49%、标普500涨1.17%，道指终结五连跌。与此同时，纽约联储主席威廉姆斯重申通胀风险，市场对1月加息的押注升至八成以上，高盛将本轮最后一次加息预期从明年3月提前至1月，美债收益率反弹、美元指数创21个月新高。跨资产表现分化：原油因中东局势和美国库存下降反弹，黄金收跌近3%、比特币一度跌破4.3万美元。文章同时提示，尽管股价反弹，机构资金仍在撤离AI交易，信用利差扩大、纳斯达克期货融资成本走低，反弹持续性存疑。</p>
+<h3>为什么重要</h3>
+<p>对投资理财而言，这是一次典型的&quot;利好驱动反弹但资金面未确认&quot;的案例：股价上涨与信用利差扩大、机构减持并存，提醒不要只看指数涨幅判断趋势。对职业与学习成长而言，它展示了宏观利率预期（加息提前）如何主导美元、黄金、比特币等跨资产定价，是理解&quot;利率—美元—风险资产&quot;传导链条的现成素材。</p>
+<h3>值得记住</h3>
+<p>反常识点：美股大涨当天，投资级债券和大型科技公司信用利差仍在扩大并触及周期高位，股票反弹未获信用市场确认；高盛数据显示截至12月8日的五周内非交易商投资者净卖出131亿美元纳斯达克期货，其中105亿来自多头平仓。</p></main>
+<footer>自动生成 · 数据来自公开信息源 · 仅供个人学习研究，不构成投资建议</footer>
+</body></html>

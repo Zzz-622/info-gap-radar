@@ -1,106 +1,97 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "mode": "LLM 精选",
   "picks": [
     {
-      "title": "纽约联储主席威廉姆斯：指向更多加息，并提及AI的影响",
-      "link": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
-      "source": "CNBC Markets",
-      "domain": "财经·海外",
+      "title": "美联储“三把手”转鹰后，高盛把本轮最后一次加息预期提前至明年1月",
+      "link": "https://wallstreetcn.com/articles/3788245",
+      "source": "华尔街见闻",
+      "domain": "财经",
       "score": 95,
-      "reason": "美联储官员明确指向继续加息且把AI列为通胀/就业变量，直接决定债券、成长股与AI板块的估值锚。",
-      "action": "重估利率敏感仓位，关注12月FOMC点阵图与AI对就业数据的影响"
+      "reason": "加息路径直接决定债券、股票与基金配置，高盛提前时点意味着市场定价需重估。",
+      "action": "检查持仓久期与利率敏感资产，关注1月议息会议前的美债收益率变化"
     },
     {
-      "title": "美联储、英国央行、欧洲央行、日本央行或同月加息，为史上首次",
-      "link": "https://www.zhihu.com/question/2115452654935658742",
-      "source": "知乎热榜",
-      "domain": "舆情热点",
-      "score": 90,
-      "reason": "四大央行同月加息是罕见的全球流动性拐点信号，与威廉姆斯表态交叉印证，属强信号。",
-      "action": "检查组合久期与高估值资产敞口，仅观察后续央行决议"
+      "title": "鸽派来了！美联储副主席：紧盯能源跌势与AI基建放缓，明年利率路径或生变",
+      "link": "https://wallstreetcn.com/articles/3788292",
+      "source": "华尔街见闻",
+      "domain": "财经",
+      "score": 92,
+      "reason": "与“三把手转鹰”同日出现，美联储内部分歧加大，利率路径不确定性本身就是交易信号。",
+      "action": "对照两条美联储表态，判断市场是否过度定价加息，留意利率期货隐含概率"
     },
     {
-      "title": "做多利率债已成“一致预期”！10年期国债收益率跌破1.5%",
-      "link": "https://wallstreetcn.com/articles/3788162",
+      "title": "芯片利好点燃美股，纳指涨1.5%，美元创21个月新高，原油反弹，黄金比特币双挫",
+      "link": "https://wallstreetcn.com/articles/3788231",
       "source": "华尔街见闻",
       "domain": "财经",
       "score": 88,
-      "reason": "一致预期往往是反向指标，1.5%关口对债券基金与红利资产定价有直接含义。",
-      "action": "评估债券仓位拥挤度，警惕利率反转风险"
+      "reason": "美元创21个月新高叠加芯片利好，是跨资产再定价的强信号，影响海外资产与汇率。",
+      "action": "关注美元走强对QDII、黄金及出口链的影响，评估是否调整海外仓位"
     },
     {
-      "title": "高盛下调美国2027年增长预测，衰退概率升至20%",
-      "link": "https://wallstreetcn.com/articles/3788143",
-      "source": "华尔街见闻",
-      "domain": "财经",
+      "title": "国产 AI 芯片需求达 420 万颗，先进制程年产能仅 260 万颗，缺口 160 万颗",
+      "link": "https://news.mydrivers.com/1/1174/1174018.htm",
+      "source": "Readhub",
+      "domain": "科技商业",
+      "score": 86,
+      "reason": "量化了国产算力供需缺口，是判断芯片产业链与算力投资逻辑的硬数据。",
+      "action": "跟踪国产先进制程扩产与相关设备/材料标的，作为算力主题研究底稿"
+    },
+    {
+      "title": "OpenAI 自研芯片推理性能超过英伟达！GPT参与研发",
+      "link": "https://www.qbitai.com/2026/12/517511.html",
+      "source": "量子位",
+      "domain": "AI前沿",
       "score": 85,
-      "reason": "顶级投行下调增长并抬升衰退概率，是资产配置再平衡的量化依据。",
-      "action": "对照自身股债比例，考虑防御性资产与短债配置"
+      "reason": "自研芯片性能反超英伟达若属实，将重塑AI算力竞争格局与英伟达估值叙事。",
+      "action": "仅观察，等待更多第三方基准与量产信息再判断"
     },
     {
-      "title": "不到50天，英伟达腰斩！华尔街：只能耐心，“捏着鼻子持有”",
-      "link": "https://wallstreetcn.com/articles/3788206",
+      "title": "两党罕见联手，四州检察长起诉AI巨头，要求叫停新模型训练开发",
+      "link": "https://wallstreetcn.com/articles/3788262",
       "source": "华尔街见闻",
       "domain": "财经",
-      "score": 84,
-      "reason": "AI算力龙头腰斩叠加黄仁勋风波，直接影响AI产业链估值与从业者预期，多源交叉出现。",
-      "action": "重估AI相关持仓与职业赛道风险，关注财报与监管进展"
+      "score": 83,
+      "reason": "监管从立法转向诉讼直接干预模型训练，是AI行业合规风险的新变量。",
+      "action": "关注诉讼进展与对头部AI公司估值/合规成本的影响，留意AI监管主题"
     },
     {
-      "title": "谈谈当下AI算力的估值悖论",
-      "link": "http://www.xueqiu.com/5332385101/421212859",
-      "source": "雪球热帖",
+      "title": "谷歌发布最强网络安全AI模型，48小时发现逾百个零日漏洞，借力Wiz加速商业化",
+      "link": "https://wallstreetcn.com/articles/3788279",
+      "source": "华尔街见闻",
       "domain": "财经",
-      "score": 80,
-      "reason": "从估值悖论角度拆解算力叙事，与英伟达腰斩形成对照，提供逆向思考框架。",
-      "action": "作为学习主题阅读，建立算力估值判断清单"
+      "score": 81,
+      "reason": "AI安全从概念走向商业化落地，同时提示零日漏洞发现效率跃升带来的安全风险。",
+      "action": "关注网络安全板块与AI安全工具链，评估自身系统补丁节奏"
     },
     {
-      "title": "特朗普告诉习近平美国愿意向中国出口更多芯片",
-      "link": "https://www.cnbc.com/2026/12/16/us-export-more-chips-china.html",
-      "source": "CNBC Markets",
-      "domain": "财经·海外",
-      "score": 78,
-      "reason": "芯片出口政策松动是算力供给与国产替代逻辑的关键变量，影响投资与职业判断。",
-      "action": "跟踪具体品类与执行细则，仅观察"
-    },
-    {
-      "title": "ChatGPT正式上线重大改版，Chat与Work合二为一",
-      "link": "https://www.36kr.com/p/4113327277999622",
-      "source": "36氪24h热榜",
+      "title": "《自然》发布 2027 年 AI 七大预测：物理学将迎来变革，AI 开始自我进化，模型崩溃风险浮现",
+      "link": "https://www.mittrchina.com/news/detail/17397",
+      "source": "Readhub",
       "domain": "科技商业",
-      "score": 76,
-      "reason": "Chat与Work合并意味着Agent工作流入口重构，直接影响工具选型与效率实践。",
-      "action": "试用新版Work模式，评估能否替换现有工作流工具"
+      "score": 79,
+      "reason": "权威期刊的年度预测，适合作为长期学习主题与技术趋势判断的框架。",
+      "action": "收藏作为学习材料，标记“模型崩溃”与“AI自我进化”两个跟踪点"
     },
     {
-      "title": "OpenAI Skydive刚发就被逆向，GitHub光速6.3k星",
-      "link": "https://www.36kr.com/p/4114212328785665",
-      "source": "36氪24h热榜",
-      "domain": "科技商业",
-      "score": 74,
-      "reason": "新工具发布即被开源逆向，是开发者可立即上手的技术信号，信息差强。",
-      "action": "查看GitHub仓库，评估是否纳入个人工具链"
+      "title": "jamwithai / production-agentic-rag-course",
+      "link": "https://github.com/jamwithai/production-agentic-rag-course",
+      "source": "GitHub热榜",
+      "domain": "技术趋势",
+      "score": 77,
+      "reason": "生产级Agentic RAG课程仓库，直接对应Agent开发技能提升，可动手学习。",
+      "action": "clone仓库，按课程跑通一个RAG Agent项目"
     },
     {
-      "title": "A new kind of cyberattack is targeting coding agents",
-      "link": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
-      "source": "TechCrunch",
-      "domain": "科技·海外",
-      "score": 72,
-      "reason": "针对编程Agent的新型攻击直接关系开发者安全，属少有人注意但值得警惕的风险。",
-      "action": "检查所用编码Agent的权限与密钥隔离，仅观察后续披露"
-    },
-    {
-      "title": "曝深圳某网赚游戏业务公司宣布全面转型AI：全员协商解除劳动关系，重新面试、择优聘用",
-      "link": "https://m.ithome.com/html/1042576.htm",
-      "source": "IT之家",
-      "domain": "科技数码",
-      "score": 70,
-      "reason": "AI转型导致全员重新面试的案例，是职业风险与技能升级的直接警示。",
-      "action": "审视自身岗位的AI可替代性，制定技能补强计划"
+      "title": "Anthropic联创：明年AI节奏是今年十倍，调百名工程师转做安全",
+      "link": "https://wallstreetcn.com/articles/3788209",
+      "source": "华尔街见闻",
+      "domain": "财经",
+      "score": 75,
+      "reason": "头部AI公司资源向安全倾斜，暗示AI安全岗位需求与行业节奏加速。",
+      "action": "关注AI安全方向招聘与技能要求，评估职业转型/技能补充"
     }
   ],
-  "noise_note": "排除了中美元首晚宴等时政流量、体育娱乐热搜、AI动画/短视频创作、天气与日常琐事，以及同一主题（GPT-6.3 Astra、英伟达腰斩）的重复报道。"
+  "noise_note": "排除了微博/百度娱乐与社会热搜、体育赛事、影视八卦、天气与谣言类内容，以及同主题重复的GPT-6.3/Skydive报道（仅保留信息量最大的芯片与监管条目）。"
 }
