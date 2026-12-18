@@ -1,97 +1,97 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "mode": "LLM 精选",
   "picks": [
     {
-      "title": "美联储“三把手”转鹰后，高盛把本轮最后一次加息预期提前至明年1月",
-      "link": "https://wallstreetcn.com/articles/3788245",
+      "title": "英伟达变身“AI算力房东”：自持服务器、按时收租，新模式破解客户融资困局",
+      "link": "https://wallstreetcn.com/articles/3788377",
       "source": "华尔街见闻",
       "domain": "财经",
-      "score": 95,
-      "reason": "加息路径直接决定债券、股票与基金配置，高盛提前时点意味着市场定价需重估。",
-      "action": "检查持仓久期与利率敏感资产，关注1月议息会议前的美债收益率变化"
+      "score": 93,
+      "reason": "英伟达从卖芯片转向自持算力出租，直接改变AI基础设施的商业模式与融资结构，对算力产业链和投资判断都是关键变量。",
+      "action": "读原文，梳理该模式对英伟达现金流、客户资本开支及国产算力厂商的对照影响"
     },
     {
-      "title": "鸽派来了！美联储副主席：紧盯能源跌势与AI基建放缓，明年利率路径或生变",
-      "link": "https://wallstreetcn.com/articles/3788292",
+      "title": "美光电话会：部分客户需求退潮，数据中心巨头接力“扫货”，2027财年八成产能已锁定",
+      "link": "https://wallstreetcn.com/articles/3788386",
       "source": "华尔街见闻",
       "domain": "财经",
-      "score": 92,
-      "reason": "与“三把手转鹰”同日出现，美联储内部分歧加大，利率路径不确定性本身就是交易信号。",
-      "action": "对照两条美联储表态，判断市场是否过度定价加息，留意利率期货隐含概率"
+      "score": 90,
+      "reason": "营收飙升366%却盘后跳水，需求结构从消费端切向数据中心，是判断存储周期与AI资本开支真实性的高信息量信号。",
+      "action": "对照财报与电话会，记录“八成产能锁定”对2027年存储价格与相关标的的指引"
     },
     {
-      "title": "芯片利好点燃美股，纳指涨1.5%，美元创21个月新高，原油反弹，黄金比特币双挫",
-      "link": "https://wallstreetcn.com/articles/3788231",
-      "source": "华尔街见闻",
-      "domain": "财经",
-      "score": 88,
-      "reason": "美元创21个月新高叠加芯片利好，是跨资产再定价的强信号，影响海外资产与汇率。",
-      "action": "关注美元走强对QDII、黄金及出口链的影响，评估是否调整海外仓位"
-    },
-    {
-      "title": "国产 AI 芯片需求达 420 万颗，先进制程年产能仅 260 万颗，缺口 160 万颗",
-      "link": "https://news.mydrivers.com/1/1174/1174018.htm",
-      "source": "Readhub",
-      "domain": "科技商业",
-      "score": 86,
-      "reason": "量化了国产算力供需缺口，是判断芯片产业链与算力投资逻辑的硬数据。",
-      "action": "跟踪国产先进制程扩产与相关设备/材料标的，作为算力主题研究底稿"
-    },
-    {
-      "title": "OpenAI 自研芯片推理性能超过英伟达！GPT参与研发",
-      "link": "https://www.qbitai.com/2026/12/517511.html",
+      "title": "DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产芯片",
+      "link": "https://www.qbitai.com/2026/12/517805.html",
       "source": "量子位",
       "domain": "AI前沿",
-      "score": 85,
-      "reason": "自研芯片性能反超英伟达若属实，将重塑AI算力竞争格局与英伟达估值叙事。",
-      "action": "仅观察，等待更多第三方基准与量产信息再判断"
+      "score": 88,
+      "reason": "国产模型与国产芯片的软硬协同进入反向优化阶段，是技术路线与职业技能都值得跟踪的长期主题。",
+      "action": "读原文并收藏代码仓库，评估是否值得本地复现"
     },
     {
-      "title": "两党罕见联手，四州检察长起诉AI巨头，要求叫停新模型训练开发",
-      "link": "https://wallstreetcn.com/articles/3788262",
+      "title": "LangGraph 动态扇出与扇入：从并行拆分到结果汇合",
+      "link": "https://juejin.cn/post/7719517009505009674",
+      "source": "掘金热文",
+      "domain": "技术趋势",
+      "score": 86,
+      "reason": "Agent编排的并行扇出/扇入是工程落地的高频难点，属可直接上手的开发技能。",
+      "action": "按文中模式改造一个现有Agent工作流，验证并行拆分与结果汇合"
+    },
+    {
+      "title": "48GB 的 Mac 能跑多大的模型？我实测了 5 种 Qwen4 本地部署方案",
+      "link": "https://juejin.cn/post/7719373532501753896",
+      "source": "掘金热文",
+      "domain": "技术趋势",
+      "score": 84,
+      "reason": "本地部署实测直接对应个人算力预算与工具选型，可省去大量试错成本。",
+      "action": "按实测结论选定一套本地部署方案并跑通"
+    },
+    {
+      "title": "美联储鹰派再放话：降低通胀是首要任务，明年还需再加息几次",
+      "link": "https://wallstreetcn.com/articles/3788352",
       "source": "华尔街见闻",
       "domain": "财经",
-      "score": 83,
-      "reason": "监管从立法转向诉讼直接干预模型训练，是AI行业合规风险的新变量。",
-      "action": "关注诉讼进展与对头部AI公司估值/合规成本的影响，留意AI监管主题"
+      "score": 82,
+      "reason": "加息路径预期直接决定债券、成长股与汇率配置，且与日本加息形成多源交叉信号。",
+      "action": "更新利率情景假设，检查持仓中久期与成长股敞口"
     },
     {
-      "title": "谷歌发布最强网络安全AI模型，48小时发现逾百个零日漏洞，借力Wiz加速商业化",
-      "link": "https://wallstreetcn.com/articles/3788279",
+      "title": "日本央行加息至31年新高，核心通胀升至一年最高",
+      "link": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
+      "source": "CNBC Markets",
+      "domain": "财经·海外",
+      "score": 80,
+      "reason": "日元套息交易与全球流动性拐点的重要变量，与美联储鹰派表态同日出现构成强信号。",
+      "action": "关注日元汇率与套息平仓对风险资产的传导，仅观察为主"
+    },
+    {
+      "title": "美国众议院第3次否决《国防授权法案》（NDAA），市场聚焦芯片出口管制新规（MATCH）走向",
+      "link": "https://wallstreetcn.com/articles/3788323",
       "source": "华尔街见闻",
       "domain": "财经",
-      "score": 81,
-      "reason": "AI安全从概念走向商业化落地，同时提示零日漏洞发现效率跃升带来的安全风险。",
-      "action": "关注网络安全板块与AI安全工具链，评估自身系统补丁节奏"
+      "score": 78,
+      "reason": "芯片出口管制新规的立法走向直接影响算力供给与国产替代节奏，属高信息差政策信号。",
+      "action": "跟踪MATCH新规文本与表决时间表，评估对芯片链的影响"
     },
     {
-      "title": "《自然》发布 2027 年 AI 七大预测：物理学将迎来变革，AI 开始自我进化，模型崩溃风险浮现",
-      "link": "https://www.mittrchina.com/news/detail/17397",
+      "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+      "link": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
       "source": "Readhub",
       "domain": "科技商业",
-      "score": 79,
-      "reason": "权威期刊的年度预测，适合作为长期学习主题与技术趋势判断的框架。",
-      "action": "收藏作为学习材料，标记“模型崩溃”与“AI自我进化”两个跟踪点"
-    },
-    {
-      "title": "jamwithai / production-agentic-rag-course",
-      "link": "https://github.com/jamwithai/production-agentic-rag-course",
-      "source": "GitHub热榜",
-      "domain": "技术趋势",
-      "score": 77,
-      "reason": "生产级Agentic RAG课程仓库，直接对应Agent开发技能提升，可动手学习。",
-      "action": "clone仓库，按课程跑通一个RAG Agent项目"
-    },
-    {
-      "title": "Anthropic联创：明年AI节奏是今年十倍，调百名工程师转做安全",
-      "link": "https://wallstreetcn.com/articles/3788209",
-      "source": "华尔街见闻",
-      "domain": "财经",
       "score": 75,
-      "reason": "头部AI公司资源向安全倾斜，暗示AI安全岗位需求与行业节奏加速。",
-      "action": "关注AI安全方向招聘与技能要求，评估职业转型/技能补充"
+      "reason": "Agent间模型交接（handoff）的微调实践，是Agent工程化中少有人讲但很实用的一环。",
+      "action": "读博客，评估是否将handoff决策模型接入自己的Agent链路"
+    },
+    {
+      "title": "苹果收紧 Apple 账户限制：中国大陆需绑定 +86 手机号、新增 90 天换区等待期",
+      "link": "https://m.ithome.com/html/1043734.htm",
+      "source": "IT之家",
+      "domain": "科技数码",
+      "score": 72,
+      "reason": "直接影响开发者与出海用户的账号、App Store与工具链可用性，属可立即规避的操作风险。",
+      "action": "检查现有Apple账号绑定与换区计划，提前调整"
     }
   ],
-  "noise_note": "排除了微博/百度娱乐与社会热搜、体育赛事、影视八卦、天气与谣言类内容，以及同主题重复的GPT-6.3/Skydive报道（仅保留信息量最大的芯片与监管条目）。"
+  "noise_note": "排除了微博/百度热搜中的娱乐八卦、天气与彩票类流量话题，以及爱泼斯坦案、特朗普否决权等与用户用途无关的政治口水，并对英伟达暴涨、美股反弹等同一事件的多源重复报道只保留信息量最大的一条。"
 }
