@@ -1,97 +1,97 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "mode": "LLM 精选",
   "picks": [
     {
-      "title": "谷歌推出Gemini Helium AI模型，可降低编程成本",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkeqqiz1200285.shtml",
-      "source": "新浪财经新闻",
-      "domain": "财经",
-      "score": 92,
-      "reason": "AI编程工具价格战开打，直接关系开发者的工具选型与成本，且与'AI竞赛转向价格竞争'多源交叉。",
-      "action": "评估Gemini Helium与现有编程助手/API的成本对比，考虑迁移或双轨使用"
+      "title": "程序员就业市场出现分化，掌握 AI 智能体技能可获显著薪资溢价",
+      "link": "https://www.ithome.com/1/044/675.htm",
+      "source": "Readhub",
+      "domain": "科技商业",
+      "score": 95,
+      "reason": "直接命中职业、薪资、技能、Agent 四个兴趣词，给出可量化的技能溢价信号，对职业规划与学习方向最有行动价值。",
+      "action": "查原文薪资溢价幅度，把 Agent 开发列入本季度学习清单并更新简历关键词"
     },
     {
-      "title": "十大关键词看懂AI科技的2026年：存储涨价影响每个人，智能体应用革命才刚开始",
-      "link": "https://www.36kr.com/p/4117475843298949",
+      "title": "Anthropic 开源全新编程语言 Rattle，专为 AI Coding 而生，边写代码边自证",
+      "link": "https://www.mittrchina.com/news/detail/17411",
+      "source": "Readhub",
+      "domain": "科技商业",
+      "score": 92,
+      "reason": "开源+编程+AI Coding 三重命中，且 36氪同题交叉出现（称目标比 Rust 快10倍），属多源强信号，可能影响未来 AI 写代码的工程范式。",
+      "action": "读原文与 GitHub 仓库，评估是否值得在个人项目里做小规模试验"
+    },
+    {
+      "title": "DeepSeek 更新自研分布式文件系统 3FS，首次公开系统论文",
+      "link": "https://m.ithome.com/html/1044502.htm",
+      "source": "IT之家",
+      "domain": "科技数码",
+      "score": 88,
+      "reason": "开源+算力基础设施+首次公开论文，是少有人注意但长期价值高的技术资料，适合作为学习主题沉淀。",
+      "action": "下载论文精读，关注其对训练/推理存储成本的影响"
+    },
+    {
+      "title": "被大模型折腾了一年，Linux“二号人物”坦言：AI翻出几十年的旧账，接下来18个月会很难熬",
+      "link": "https://www.36kr.com/p/4118775429271555",
       "source": "36氪24h热榜",
       "domain": "科技商业",
-      "score": 88,
-      "reason": "存储涨价+Agent应用两条主线同时命中投资与职业兴趣，是年度复盘型高信息密度内容。",
-      "action": "收藏为学习主题；关注存储涨价对硬件/消费电子成本与相关标的的影响"
-    },
-    {
-      "title": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
-      "link": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html",
-      "source": "CNBC Markets",
-      "domain": "财经·海外",
       "score": 86,
-      "reason": "AI头部公司市值里程碑+即将纳入纳指100，对持仓与AI板块估值判断有直接参考价值。",
-      "action": "关注纳指100纳入后的被动资金流入节奏，评估AI板块仓位"
+      "reason": "来自顶级开源维护者的一线判断，揭示 AI 生成代码给开源项目带来的真实维护成本，对开发者职业判断有信息差价值。",
+      "action": "读原文，思考自己团队/项目的代码审查与 AI 贡献治理策略"
     },
     {
-      "title": "那条准确预测美国最近十次衰退的曲线，可能又要倒挂了",
-      "link": "https://wallstreetcn.com/articles/3788458",
+      "title": "国际问题专家杨希雨：AI投资和美债危机正在形成恶性循环，还有一个“黑天鹅”被华尔街普遍忽视｜Alpha峰会",
+      "link": "https://wallstreetcn.com/articles/3788443",
       "source": "华尔街见闻",
       "domain": "财经",
       "score": 84,
-      "reason": "经典衰退领先指标再度预警，是少有人注意但影响债券与股票配置的宏观信号。",
-      "action": "跟踪该利差走势，作为债券久期与风险资产仓位的观察指标"
+      "reason": "把 AI 资本开支与美债利率风险串成一条主线，同时命中 AI 与投资，是理解当前市场定价的关键框架。",
+      "action": "读原文，检查自己持仓中 AI 相关资产的利率敏感度"
     },
     {
-      "title": "日央行行长：'包括下次'的每次会议都将评估是否调整利率，汇率是重要考量",
-      "link": "https://wallstreetcn.com/articles/3788419",
+      "title": "美债市场惊现巨额押注：10年期收益率1月跌破4%？",
+      "link": "https://wallstreetcn.com/articles/3788500",
       "source": "华尔街见闻",
       "domain": "财经",
       "score": 82,
-      "reason": "日本连续加息路径明确化，直接影响日元套息交易与全球资金流向，与'日银三次加息仍救不了日元'形成交叉信号。",
-      "action": "关注日元汇率与套息交易平仓风险，评估对港股/A股外资流向的传导"
+      "reason": "具体可跟踪的利率押注信号，直接关联降息/债券/基金配置，信息差强于泛泛的市场评论。",
+      "action": "跟踪10年期美债收益率与相关债券基金，设定观察阈值"
     },
     {
-      "title": "猎头今年赚翻了",
-      "link": "https://www.36kr.com/p/4117040353020163",
-      "source": "36氪24h热榜",
-      "domain": "科技商业",
-      "score": 80,
-      "reason": "招聘市场景气度是职业与薪资判断的一手信号，命中'职业/招聘/薪资'兴趣。",
-      "action": "阅读了解哪些行业岗位需求最旺，对照自身技能与跳槽窗口"
-    },
-    {
-      "title": "今天起，Claude要把电脑上的输入法送走了",
-      "link": "https://www.36kr.com/p/4117518123471104",
-      "source": "36氪24h热榜",
-      "domain": "科技商业",
-      "score": 78,
-      "reason": "Agent直接接管桌面输入层，是效率工具形态变化的早期信号，可立即试用。",
-      "action": "试用Claude桌面端新能力，评估能否替代现有输入/写作工作流"
-    },
-    {
-      "title": "伯恩斯坦帮英伟达算了一笔账：'包租公'比'卖铲人'更赚钱，但也将背上重资产风险",
-      "link": "https://wallstreetcn.com/articles/3788399",
+      "title": "抄底时机到了？美银：全球股市广度触发逆向买入信号，牛熊指标降至中性水平",
+      "link": "https://wallstreetcn.com/articles/3788489",
       "source": "华尔街见闻",
       "domain": "财经",
-      "score": 76,
-      "reason": "对算力租赁商业模式的量化拆解，兼顾投资视角与算力产业理解。",
-      "action": "仅观察；若持有算力/云相关标的，据此重估重资产风险"
+      "score": 80,
+      "reason": "给出可验证的量化逆向信号（市场广度+牛熊指标），对定投与仓位决策有直接参考。",
+      "action": "对照自身仓位与定投计划，判断是否调整加仓节奏"
     },
     {
-      "title": "a16z对2027年的46个预测：AI反过来'雇佣'人类、硬件迎来'万物降本'、企业安全即壁垒",
-      "link": "https://www.36kr.com/p/4116999019972871",
-      "source": "36氪24h热榜",
+      "title": "刚刚，谷歌发布新一代Gemini：为并行开发而生",
+      "link": "https://www.qbitai.com/2026/12/517989.html",
+      "source": "量子位",
+      "domain": "AI前沿",
+      "score": 78,
+      "reason": "大厂新模型明确面向并行开发场景，与编程/效率/工具兴趣高度相关，可能改变日常开发工作流。",
+      "action": "试用并对比现有编码助手，记录在真实任务上的差异"
+    },
+    {
+      "title": "万字盘点 AI 安全赛道：为什么说 2027 年最大的机会，藏在权限和认证里",
+      "link": "https://www.huxiu.com/article/4915005.html?f=rss",
+      "source": "Readhub",
       "domain": "科技商业",
-      "score": 74,
-      "reason": "顶级VC的年度预测，覆盖Agent、硬件降本、安全三条与职业和投资都相关的长期主线。",
-      "action": "挑3-5条与自身职业方向相关的预测，纳入年度学习/投资主题清单"
+      "score": 76,
+      "reason": "少有人注意的细分赛道判断，兼具投资视角与技能方向，长期价值高。",
+      "action": "读原文，把“AI 权限与认证”加入行业观察清单"
     },
     {
-      "title": "美国国会通过法案禁售中国汽车至2042年",
-      "link": "https://www.bbc.com/zhongwen/articles/cm2kllw0702eo/trad?at_medium=RSS&at_campaign=rss",
-      "source": "BBC中文",
-      "domain": "国际",
-      "score": 70,
-      "reason": "长周期政策锁定，影响中国车企出海与供应链估值，属少有人细读但长期重要的信息差。",
-      "action": "仅观察；关注出海车企与相关供应链的应对策略"
+      "title": "特朗普：不把芯片卖给生产它的地方很荒唐，美中关系有史以来最好",
+      "link": "https://wallstreetcn.com/articles/3788518",
+      "source": "华尔街见闻",
+      "domain": "财经",
+      "score": 74,
+      "reason": "芯片出口政策口径变化直接影响算力与半导体板块预期，属可交易的政策信号。",
+      "action": "仅观察，跟踪后续具体出口管制细则"
     }
   ],
-  "noise_note": "排除了尊界V800召回/江淮道歉等刷屏舆情（与画像无关且同主题重复）、明星八卦与天气类热搜、纯标题党（如'AI卷到了床上'）、以及Product Hunt/arXiv单条论文等低可行动性内容。"
+  "noise_note": "排除了微博/百度/抖音的娱乐八卦与日常琐事、尊界召回等单一事件的多源重复报道、以及节日礼物指南和体育赛事等与职业/学习/投资无关的流量内容。"
 }
