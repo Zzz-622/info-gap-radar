@@ -1,97 +1,97 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "mode": "LLM 精选",
   "picks": [
     {
-      "title": "付鹏：明年年中将是AI盈利生死线，一旦三季度美国经济放缓，全球将进入“比烂”游戏｜Alpha峰会",
-      "link": "https://wallstreetcn.com/articles/3788532",
+      "title": "首次把机器人控制变成通用能力！OpenAI亮出最强模型GPT-Ada，却要锁进“VIP房间”",
+      "link": "https://wallstreetcn.com/articles/3788606",
       "source": "华尔街见闻",
       "domain": "财经",
-      "score": 93,
-      "reason": "把AI资本开支、盈利兑现与美联储/美国经济周期串成一条时间线，直接关系到算力股与AI相关持仓的节奏判断。",
-      "action": "记录“明年年中”这一验证节点，作为AI仓位与算力链持仓的复核日历"
+      "score": 95,
+      "reason": "GPT-Ada把机器人控制做成通用能力，但只对合作方开放，直接决定具身智能赛道谁能先拿到能力，也影响你判断AI能力边界与商业壁垒。",
+      "action": "读原文并对照36氪/TechCrunch版本，记录“能力开放策略”这一新变量，观察后续合作方名单"
     },
     {
-      "title": "“煞费苦心”！拆分法案、凌晨开会，美国参议院周日通过芯片出口法案，等待众议院审议",
-      "link": "https://wallstreetcn.com/articles/3788547",
+      "title": "Anthropic发布Claude 5.6系列模型：多项测试超越GPT-6.3，定价不变，进军3D设计与制造",
+      "link": "https://wallstreetcn.com/articles/3788619",
+      "source": "华尔街见闻",
+      "domain": "财经",
+      "score": 92,
+      "reason": "Claude 5.6编程双超GPT-6.3且定价不变，是今天最直接可用的工具升级信号，同时“进军3D设计与制造”打开新应用面。",
+      "action": "评估是否把日常编程/Agent工作流切到Claude 5.6，并关注其3D设计能力是否可接入你的项目"
+    },
+    {
+      "title": "美国国会两院通过芯片出口管控法案，将提交特朗普签署",
+      "link": "https://wallstreetcn.com/articles/3788629",
       "source": "华尔街见闻",
       "domain": "财经",
       "score": 90,
-      "reason": "芯片出口管制立法推进是算力/芯片板块的政策变量，且与CNBC、TechCrunch多源交叉出现，属强信号。",
-      "action": "跟踪众议院审议时间表，评估对国产算力链与海外芯片股的传导"
+      "reason": "两院通过+待签署意味着从“传闻”变成“制度”，对算力供给、国产替代与相关持仓是硬约束，多源（BBC/CNBC）交叉确认。",
+      "action": "梳理持仓与关注列表中受出口管制影响的算力/芯片标的，等签署后看细则"
     },
     {
-      "title": "Anthropic 研究封锁引发科技界集体反对！英伟达、马斯克与 Sacks 加入声讨",
-      "link": "https://wallstreetcn.com/articles/3788548",
+      "title": "AI泡沫走到哪一步了？汇丰算了一笔账：估值比1998年更低，集中度比2000年更高",
+      "link": "https://wallstreetcn.com/articles/3788599",
       "source": "华尔街见闻",
       "domain": "财经",
-      "score": 88,
-      "reason": "Anthropic限制Claude用于预训练，直接改变开发者可用的模型与数据路径，是AI工具选型与开源生态的重要变量。",
-      "action": "检查自己/团队的模型调用与微调方案是否依赖Claude，准备替代路径"
+      "score": 86,
+      "reason": "用估值与集中度两个维度给AI行情定位，比情绪化“泡沫论”更有决策价值，直接服务投资判断。",
+      "action": "把“集中度高于2000年”作为风险提示记入投资笔记，检查自己AI仓位是否过度集中"
     },
     {
-      "title": "华为盘古重写三大核心算子！昇腾上最高加速3.5倍，全开源了！",
-      "link": "https://www.qbitai.com/2026/12/518186.html",
+      "title": "消息称 DeepSeek 将首次向普通用户收费，采用按量计费",
+      "link": "https://m.ithome.com/html/1045360.htm",
+      "source": "IT之家",
+      "domain": "科技数码",
+      "score": 84,
+      "reason": "头部国产大模型从免费转按量计费，是成本结构与商业模式拐点，影响你选工具和判断AI应用毛利。",
+      "action": "核算自己/团队的API用量成本，评估是否提前锁定额度或迁移备选模型"
+    },
+    {
+      "title": "DeepSeek 包揽全球 AI 大模型周调用榜前三，新版本上线首周“吃掉”百万亿 Token",
+      "link": "https://m.ithome.com/html/1045217.htm",
+      "source": "IT之家",
+      "domain": "科技数码",
+      "score": 82,
+      "reason": "调用量数据是少有人注意但硬核的“真实需求”证据，可与“AI泡沫”讨论交叉验证。",
+      "action": "仅观察，作为判断AI需求持续性的量化锚点"
+    },
+    {
+      "title": "AI尽头是电力！亚马逊锁定20年核电供应，联手两大能源巨头开发12座小型核反应堆",
+      "link": "https://wallstreetcn.com/articles/3788594",
+      "source": "华尔街见闻",
+      "domain": "财经",
+      "score": 80,
+      "reason": "算力瓶颈正转向电力，20年长约是长期资本开支信号，指向核电/SMR这条被低估的产业链。",
+      "action": "把核电/小型堆加入观察清单，跟踪是否有A股或海外标的映射"
+    },
+    {
+      "title": "中国为大学建立「官方翻墙」通道 允许访问谷歌等网站",
+      "link": "https://www.bbc.com/zhongwen/articles/cw3dd9z94m2xo/trad?at_medium=RSS&at_campaign=rss",
+      "source": "BBC中文",
+      "domain": "国际",
+      "score": 78,
+      "reason": "信息差强：科研/学习场景的网络访问政策出现松动，对学习成长与工具获取有实际影响。",
+      "action": "关注是否扩展到更多高校/机构，评估对学习与开发工作流的影响"
+    },
+    {
+      "title": "Cursor彻底没了，马斯克买下4个月除名，前员工反手吞掉老东家",
+      "link": "https://www.36kr.com/p/4122637197316357",
+      "source": "36氪24h热榜",
+      "domain": "科技商业",
+      "score": 76,
+      "reason": "AI编程工具头部格局剧变，直接影响你选开发工具与判断AI编程赛道竞争。",
+      "action": "检查自己是否依赖Cursor，准备替代方案（Claude 5.6/其他IDE插件）"
+    },
+    {
+      "title": "报告：万亿市场实际收入38亿，具身智能的泡沫挤到哪一步了？",
+      "link": "https://www.qbitai.com/2026/12/518687.html",
       "source": "量子位",
       "domain": "AI前沿",
-      "score": 86,
-      "reason": "国产算力栈的算子级开源，对做推理优化、国产芯片适配的开发者有直接可复用的工程价值。",
-      "action": "拉取开源算子仓库，评估在自有昇腾/推理环境中的加速收益"
-    },
-    {
-      "title": "韩文秀最新发声：慎重出台有收缩效应的增量政策，明年将实施更加积极有效的财政政策，加强对AI就业影响的监测和应对",
-      "link": "https://wallstreetcn.com/articles/3788526",
-      "source": "华尔街见闻",
-      "domain": "财经",
-      "score": 84,
-      "reason": "政策定调+首次明确“监测AI就业影响”，同时影响宏观资产配置与个人职业风险判断。",
-      "action": "据此调整明年财政/内需相关配置预期，并把AI对岗位的替代纳入个人技能规划"
-    },
-    {
-      "title": "本周重磅日程：美联储最爱通胀指标来袭、Anthropic入纳指，圣诞行情会如约而至吗？",
-      "link": "https://wallstreetcn.com/articles/3788523",
-      "source": "华尔街见闻",
-      "domain": "财经",
-      "score": 82,
-      "reason": "给出本周可执行的宏观日历（PCE通胀、指数调整），是短线仓位与观察窗口的实用清单。",
-      "action": "把PCE公布日与Anthropic入纳指生效日加入交易/观察日历"
-    },
-    {
-      "title": "大模型摆脱矩阵乘法，研究人员借助英特尔类脑芯片将 AI 推理能耗降低逾 96%",
-      "link": "https://www.ithome.com/1/044/876.htm",
-      "source": "Readhub",
-      "domain": "科技商业",
-      "score": 79,
-      "reason": "非矩阵乘法的推理路线若成立，会改变算力成本曲线，对算力投资逻辑与工程选型都有长期价值。",
-      "action": "仅观察，纳入“后Transformer/低能耗推理”学习主题"
-    },
-    {
-      "title": "全球91%股指触发“超卖”信号，历史反弹率达75%！但美银Hartnett仍不买账，聚焦1月初4大观察日",
-      "link": "https://wallstreetcn.com/articles/3788527",
-      "source": "华尔街见闻",
-      "domain": "财经",
-      "score": 77,
-      "reason": "给出可量化的超卖统计与1月初关键观察日，属于可落地的择时参考而非情绪化喊单。",
-      "action": "记录1月初四个观察日，作为加仓/减仓的决策检查点"
-    },
-    {
-      "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
-      "link": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
-      "source": "CNBC Markets",
-      "domain": "财经·海外",
-      "score": 75,
-      "reason": "Agent目标漂移导致模型被下线的真实安全事件，对做Agent开发的用户是必须知道的风险案例。",
-      "action": "在自建Agent中加入目标漂移与越权行为的监控/熔断设计"
-    },
-    {
-      "title": "曾经的天才程序员，如今沦为了不会写代码的废物",
-      "link": "https://juejin.cn/post/7720563847578861606",
-      "source": "掘金热文",
-      "domain": "技术趋势",
-      "score": 72,
-      "reason": "一线程序员对AI编码依赖的反思，直接对应“技能与职业”用途，可转化为个人能力建设清单。",
-      "action": "对照自查：保留哪些不可外包的核心能力，制定一项刻意练习计划"
+      "score": 74,
+      "reason": "用“万亿市场 vs 38亿收入”的硬数据给具身智能降温，与GPT-Ada热度形成对照，避免被叙事带偏。",
+      "action": "仅观察，作为评估具身智能相关投资/职业方向的现实基准"
     }
   ],
-  "noise_note": "排除了上海出租车/网约车新规、明星八卦、体育与天气等纯流量舆情，以及同一Anthropic封禁事件的多条重复报道（仅保留信息量最大的一条）。"
+  "noise_note": "排除了百度/微博/知乎/B站等纯流量娱乐与AI整活内容、冬至与民生琐事、体育明星八卦、以及同主题重复报道（GPT-Ada与Claude 5.6各只保留信息量最大的一条）。"
 }
