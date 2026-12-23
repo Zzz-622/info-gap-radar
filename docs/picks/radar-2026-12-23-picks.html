@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#c96845">
+<link rel="manifest" href="../manifest.json">
+<link rel="icon" href="../icon.svg">
+<title>radar-2026-12-23-picks · 信息差雷达</title>
+<style>
+:root{
+  color-scheme:light;
+  --paper:#f7f4ef;
+  --paper-deep:#eee9e1;
+  --surface:#fffdfa;
+  --surface-soft:#fbf8f3;
+  --ink:#2f2a26;
+  --ink-soft:#766d65;
+  --line:#e6dfd6;
+  --line-strong:#d8cec3;
+  --accent:#c96845;
+  --accent-deep:#a94f32;
+  --accent-soft:#f5e5dc;
+  --shadow:0 18px 50px rgba(72,53,39,.08),0 2px 8px rgba(72,53,39,.04);
+}
+*{box-sizing:border-box}
+html{background:var(--paper);scroll-behavior:smooth}
+body{
+  max-width:1080px;
+  margin:0 auto;
+  padding:28px clamp(18px,4vw,56px) 52px;
+  background:var(--paper);
+  color:var(--ink);
+  font-family:Inter,ui-sans-serif,system-ui,-apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  font-size:16px;
+  line-height:1.78;
+  word-break:break-word;
+  -webkit-font-smoothing:antialiased;
+}
+header{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:20px;
+  margin-bottom:30px;
+}
+header h1{
+  margin:0;
+  color:var(--ink);
+  font-size:1.05rem;
+  font-weight:700;
+  letter-spacing:.01em;
+  line-height:1.3;
+}
+nav{
+  display:flex;
+  flex-wrap:wrap;
+  gap:4px;
+  margin:0;
+  padding:4px;
+  background:rgba(255,253,250,.72);
+  border:1px solid var(--line);
+  border-radius:999px;
+  box-shadow:0 2px 7px rgba(72,53,39,.04);
+}
+nav a{
+  padding:5px 15px;
+  border:1px solid transparent;
+  border-radius:999px;
+  color:var(--ink-soft);
+  font-size:.88rem;
+  font-weight:600;
+  line-height:1.25;
+  text-decoration:none;
+  transition:background .18s ease,color .18s ease,border-color .18s ease;
+}
+nav a:hover{color:var(--accent-deep);background:var(--accent-soft)}
+nav a.on{background:var(--accent);border-color:var(--accent);color:#fffaf6}
+main{
+  min-height:360px;
+  padding:clamp(24px,5vw,58px);
+  background:var(--surface);
+  border:1px solid rgba(216,206,195,.72);
+  border-radius:24px;
+  box-shadow:var(--shadow);
+}
+h1,h2,h3{color:var(--ink);text-wrap:balance}
+main h1{
+  margin:0 0 1.35rem;
+  font-family:Georgia,"Songti SC","Noto Serif CJK SC",serif;
+  font-size:clamp(1.8rem,3vw,2.45rem);
+  font-weight:600;
+  letter-spacing:-.025em;
+  line-height:1.28;
+}
+h2{
+  display:flex;
+  align-items:center;
+  gap:11px;
+  margin:2.35rem 0 .9rem;
+  padding-bottom:.62rem;
+  border-bottom:1px solid var(--line);
+  font-size:1.16rem;
+  font-weight:700;
+  letter-spacing:-.01em;
+  line-height:1.4;
+}
+h2::before{
+  width:5px;
+  height:1.05em;
+  flex:0 0 5px;
+  border-radius:999px;
+  background:var(--accent);
+  content:"";
+}
+h3{
+  margin:1.5rem 0 .45rem;
+  font-size:1rem;
+  font-weight:700;
+  line-height:1.55;
+}
+p{margin:.72rem 0}
+a{color:var(--accent-deep);text-decoration-thickness:1px;text-underline-offset:3px}
+a:hover{color:var(--accent);text-decoration-thickness:2px}
+blockquote{
+  margin:0 0 1.8rem;
+  padding:12px 16px;
+  background:var(--accent-soft);
+  border:1px solid #edcfc1;
+  border-left:4px solid var(--accent);
+  border-radius:0 12px 12px 0;
+  color:#70574c;
+  font-size:.93rem;
+}
+li{margin:7px 0;padding-left:3px}
+li::marker{color:var(--accent);font-weight:700}
+ul,ol{padding-left:24px}
+strong{color:var(--ink);font-weight:750}
+code{
+  padding:.14em .42em;
+  background:var(--paper-deep);
+  border:1px solid var(--line);
+  border-radius:5px;
+  color:var(--accent-deep);
+  font-size:.9em;
+}
+hr{margin:2.2rem 0;border:0;border-top:1px solid var(--line)}
+footer{
+  margin:24px 6px 0;
+  padding-top:16px;
+  color:var(--ink-soft);
+  border-top:1px solid var(--line-strong);
+  font-size:.78rem;
+  letter-spacing:.01em;
+  text-align:center;
+}
+.meta{margin:-.55rem 0 2rem;color:var(--ink-soft);font-size:.85rem}
+.cover{
+  overflow:hidden;
+  margin:0 0 22px;
+  background:var(--surface);
+  border:1px solid rgba(216,206,195,.72);
+  border-radius:24px;
+  box-shadow:var(--shadow);
+}
+.cover img{
+  display:block;
+  width:100%;
+  aspect-ratio:16/9;
+  object-fit:cover;
+}
+@media (max-width:700px){
+  body{padding:18px 12px 32px;font-size:15px}
+  header{align-items:flex-start;flex-direction:column;gap:12px;margin:0 4px 18px}
+  nav{width:100%}
+  nav a{flex:1;text-align:center}
+  .cover{margin-bottom:14px;border-radius:18px}
+  main{padding:24px 20px;border-radius:18px}
+  main h1{font-size:1.8rem}
+  h2{margin-top:2rem}
+}
+</style></head>
+<body>
+<header><h1>📡 信息差雷达</h1><nav><a href="../index.html">今日</a><a href="../archive.html" class=on>归档</a></nav></header>
+
+<main><h1>今日精选 · 2026-12-23</h1>
+<blockquote>私人编辑 · 画像: 职业与工作/学习成长/投资理财 · 模式: LLM 精选 · 数据时间: 2026-12-23T04:27:26</blockquote>
+<h2>🎯 值得你看的 10 条</h2>
+<h3>1. [财经] 美国会审议通过《2026年出口管制现代化法案》，中方回应：如美方一意孤行，中方必将坚决采取措施予以反制</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: 出口管制立法落地叠加中方反制表态，直接决定半导体、AI算力产业链的风险溢价，是今日多源交叉的最强信号（新浪、CNBC、雪球MATCH法案分析同步出现）。</li>
+<li><strong>可行动作</strong>: 梳理持仓中半导体设备、算力相关标的的敞口，关注后续反制清单与国产替代受益方向</li>
+<li><strong>来源</strong>: 华尔街见闻 · <a href="https://wallstreetcn.com/articles/3788651" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h3>2. [财经] 美国拟阻止中国公司远程使用美国AI算力？芯片管制是否影响贸易“休战”协议？外交部回应</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: 若远程调用美国算力被纳入管制，将直接冲击国内AI应用与Agent开发者的成本结构，是少有人提前定价的信息差。</li>
+<li><strong>可行动作</strong>: 评估自身或所在团队对海外API/算力的依赖度，准备国产模型与本地部署的备选方案</li>
+<li><strong>来源</strong>: 华尔街见闻 · <a href="https://wallstreetcn.com/articles/3788665" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h3>3. [财经] AI资本开支已“传染”全市场！高盛警告：“卖铲子”交易正左右铜价、美元甚至美国通胀</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: 把AI资本开支与铜价、美元、通胀串成一条宏观传导链，对投资组合的跨资产配置有直接指导意义。</li>
+<li><strong>可行动作</strong>: 将铜、电力设备等AI基建上游纳入观察清单，作为AI主题的间接敞口</li>
+<li><strong>来源</strong>: 华尔街见闻 · <a href="https://wallstreetcn.com/articles/3788694" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h3>4. [财经] 顶尖模型开启“邀请制”！OpenAI、Anthropic希望“垄断收高价”，客户感觉被“勒索”</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: 头部模型转向邀请制与高价，意味着AI应用层的成本曲线和竞争格局将重排，对开发者选型与创业方向有实质影响。</li>
+<li><strong>可行动作</strong>: 重新评估模型选型策略，关注开源/国产替代与多模型路由的成本优化</li>
+<li><strong>来源</strong>: 华尔街见闻 · <a href="https://wallstreetcn.com/articles/3788650" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h3>5. [科技商业] DeepSeek 即将收费，小白一个月顶多花几块钱</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: 国内主力开源模型开始收费，是AI工具成本结构变化的标志性事件，与上条海外模型涨价形成交叉信号。</li>
+<li><strong>可行动作</strong>: 盘点个人/团队正在使用的免费AI工具，提前测算付费后的月度成本</li>
+<li><strong>来源</strong>: 36氪24h热榜 · <a href="https://www.36kr.com/p/4122867336025728" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h3>6. [技术趋势] Claude Code 连发两大工程升级：Skills over MCP 正式版与 /eval-builder 评测闭环拆解</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: Agent编程工具链的正式版能力升级，直接关系到开发效率与技能栈更新，属于可立即上手的职业增值信息。</li>
+<li><strong>可行动作</strong>: 本周内试用Skills over MCP与/eval-builder，把评测闭环接入现有项目</li>
+<li><strong>来源</strong>: 掘金热文 · <a href="https://juejin.cn/post/7720948298132504614" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h3>7. [财经] 大摩2027机器人年鉴（一）：25万亿美元硬件盛宴开启，减速器暴增323倍、稀土磁材增502倍、电池翻千倍，谁最受益？</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: 给出机器人产业链的量化增速与受益环节，是少见的可落到具体标的的研究框架。</li>
+<li><strong>可行动作</strong>: 按减速器、稀土磁材、电池三条线建立观察清单，仅观察不追高</li>
+<li><strong>来源</strong>: 华尔街见闻 · <a href="https://wallstreetcn.com/articles/3788693" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h3>8. [财经] 芯片股拖累美股下挫，纳指跌超1%终结四连涨，原油涨超3%，黄金三连跌</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: 芯片法案引发的科技股抛售是今日市场主线，与出口管制新闻互为因果，需作为组合风险事件跟踪。</li>
+<li><strong>可行动作</strong>: 检查科技股仓位与止损位，关注后续法案签署进展</li>
+<li><strong>来源</strong>: 华尔街见闻 · <a href="https://wallstreetcn.com/articles/3788662" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h3>9. [科技商业] 西湖大学用阿里达摩院 AI 研发帕金森新药 获 FDA 人体试验许可</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: AI制药从论文走向FDA临床许可的实质性里程碑，对AI应用落地判断和医药投资主题都有参考价值。</li>
+<li><strong>可行动作</strong>: 仅观察，可作为AI+生物医药主题的长期跟踪案例</li>
+<li><strong>来源</strong>: Readhub · <a href="https://www.yicai.com/news/103502943.html" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h3>10. [科技商业] 具身公司的下一轮融资悬了</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: 具身智能融资环境转冷，对关注AI赛道就业与投资的人来说是重要的周期信号，与机器人硬件乐观叙事形成对冲。</li>
+<li><strong>可行动作</strong>: 若考虑进入具身智能行业，优先评估公司现金流与融资节奏而非估值故事</li>
+<li><strong>来源</strong>: 虎嗅网热文 · <a href="https://www.huxiu.com/article/4912800.html" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h2>📉 排除说明</h2>
+<p>排除了百度/微博娱乐与社会热点（马拉多纳案、明星八卦、车祸视频）、B站AI二创与游戏视频、知乎AI论文造假口水战、手机新品发布与国补促销，以及同主题重复的追觅注资报道（仅保留信息量最大的财经版）。</p>
+<h2>📖 深读摘要</h2>
+<h3>1. 美国会审议通过《2026年出口管制现代化法案》，中方回应：如美方一意孤行，中方必将坚决采取措施予以反制</h3>
+<h3>摘要</h3>
+<p>原文正文抓取失败（页面显示“Failed to fetch”），仅剩标题与网站导航、页脚等模板内容，无法获取报道正文。从标题可知，美国国会审议通过了《2026年出口管制现代化法案》，中方回应称若美方一意孤行将坚决采取措施反制。但法案具体条款、审议进程、中方回应的完整表述及涉及领域均无从核实。</p>
+<h3>为什么重要</h3>
+<p>对关注宏观政策与投资理财的读者而言，出口管制立法动向直接影响半导体、稀土、关键矿产等产业链及中美贸易预期；但本文正文缺失，无法据此判断实际影响范围与力度。</p>
+<h3>值得记住</h3>
+<p>无特别值得记的（原文正文未抓取到，禁止编造具体数据或机制）。</p>
+<hr>
+<h3>2. 美国拟阻止中国公司远程使用美国AI算力？芯片管制是否影响贸易“休战”协议？外交部回应</h3>
+<h3>摘要</h3>
+<p>原文只抓到了华尔街见闻网站的导航栏、页脚和备案信息，正文内容完全缺失，无法确认报道的具体内容。标题提到美国拟阻止中国公司远程使用美国AI算力、芯片管制是否影响贸易“休战”协议，以及外交部回应，但原文中没有可核实的正文细节。</p>
+<h3>为什么重要</h3>
+<p>无法判断。由于正文缺失，不能评估该政策动向对职业、学习成长或投资理财的实际影响。</p>
+<h3>值得记住</h3>
+<p>无特别值得记的（原文正文缺失，禁止编造）。</p>
+<hr>
+<h3>3. AI资本开支已“传染”全市场！高盛警告：“卖铲子”交易正左右铜价、美元甚至美国通胀</h3>
+<h3>摘要</h3>
+<p>原文正文抓取失败（页面显示“Failed to fetch”），仅返回华尔街见闻的网站导航、页脚与备案信息，没有任何文章内容。因此无法基于原文撰写摘要，标题中提到的“AI资本开支传染全市场”“高盛警告卖铲子交易影响铜价、美元与通胀”等说法均无法核实或展开。</p>
+<h3>为什么重要</h3>
+<p>无法判断。原文缺失，不能确认其论证、数据或对投资决策的实际参考价值。</p>
+<h3>值得记住</h3>
+<p>无特别值得记的（原文正文缺失，禁止编造）。</p>
+<blockquote>说明：如需摘要，请提供可访问的正文文本或完整转载内容。</blockquote></main>
+<footer>自动生成 · 数据来自公开信息源 · 仅供个人学习研究，不构成投资建议</footer>
+</body></html>
