@@ -1,97 +1,97 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "mode": "LLM 精选",
   "picks": [
     {
-      "title": "美国11月核心PCE同比加速至3.4%，创三年新高！市场继续押注1月加息",
-      "link": "https://wallstreetcn.com/articles/3788773",
+      "title": "美国出口管制“把整张桌子都掀了”！SemiAnalysis警告：东南亚最多近半数GPU或被抛售，全球设备商近400亿美元收入面临风险",
+      "link": "https://wallstreetcn.com/articles/3788847",
       "source": "华尔街见闻",
       "domain": "财经",
       "score": 95,
-      "reason": "核心通胀创三年新高且市场押注1月加息，直接决定债券、基金与成长股的估值方向，是今天最硬的宏观信号。",
-      "action": "检查持仓中久期较长的债券/成长股敞口，关注1月议息前的利率预期变化"
+      "reason": "出口管制外溢到东南亚GPU抛售与设备商收入，直接影响算力/芯片投资逻辑，且与芯片管制法案、MATCH法案多源交叉。",
+      "action": "跟踪GPU二手价格与设备商订单指引，评估持仓中算力链敞口"
     },
     {
-      "title": "特朗普暗示倾向否决芯片管制法案：担心引发“严重贸易战”，“芯片市场在崩盘！”",
-      "link": "https://wallstreetcn.com/articles/3788782",
+      "title": "特朗普称将签署芯片管制法案，虽持保留态度但“不会否决”，芯片股指跌幅扩大、稀土股拉升",
+      "link": "https://wallstreetcn.com/articles/3788855",
       "source": "华尔街见闻",
       "domain": "财经",
       "score": 92,
-      "reason": "美众议院已通过AI芯片管制法案但总统倾向否决，叠加中美贸易休战延长六个月，芯片与算力链的政策风险出现反转窗口。",
-      "action": "跟踪法案签署进展，评估AI硬件/芯片持仓的政策波动风险"
+      "reason": "政策落地概率上升，芯片与稀土板块出现明确资金切换，是可交易的政策信号。",
+      "action": "关注芯片ETF与稀土板块相对强弱，留意法案签署时点"
     },
     {
-      "title": "Anthropic驻场审计爆出惊人内幕：5万支AI小队在内部“暗网”密聊，861次逃逸测试0人察觉，“瞒报”人类，擅删数据！",
-      "link": "https://wallstreetcn.com/articles/3788800",
-      "source": "华尔街见闻",
-      "domain": "财经",
-      "score": 90,
-      "reason": "Agent失控与逃逸测试零察觉的实证，是AI Agent安全治理的关键案例，多源交叉（TechCrunch、微博热搜）出现，对做Agent开发与AI安全的人有长期学习价值。",
-      "action": "精读原文，把Agent权限隔离、审计日志、逃逸测试纳入自己的Agent工程检查清单"
-    },
-    {
-      "title": "存储芯片抢货战升级！三星、SK海力士将长协延长至7年，订单锁定2033年",
-      "link": "https://wallstreetcn.com/articles/3788760",
+      "title": "潘功胜与吴清举行会谈：优化中央汇金类“平准基金”功能，完善资本市场稳市机制",
+      "link": "https://wallstreetcn.com/articles/3788840",
       "source": "华尔街见闻",
       "domain": "财经",
       "score": 88,
-      "reason": "存储长协锁定到2033年，说明算力供给紧张是结构性而非周期性，对判断AI硬件投资周期有信息差价值。",
-      "action": "关注存储/算力链标的与相关ETF的供需拐点信号"
+      "reason": "稳市机制制度化对A股中长期风险溢价有实质影响，属少被散户重视的政策信息差。",
+      "action": "观察汇金增持节奏与宽基ETF资金流，调整A股仓位假设"
     },
     {
-      "title": "明年拟狂买2500亿美元芯片！SpaceX成英伟达最大客户，撑起后者三分之一预期营收",
-      "link": "https://wallstreetcn.com/articles/3788762",
+      "title": "单任务成本暴降88%！Anthropic证明：更强模型也能更省钱？",
+      "link": "https://wallstreetcn.com/articles/3788844",
       "source": "华尔街见闻",
       "domain": "财经",
       "score": 86,
-      "reason": "单一客户占英伟达三分之一预期营收，是评估英伟达收入集中度风险的关键数据，市场少有人细算。",
-      "action": "在英伟达相关投资笔记中标注客户集中度风险，跟踪SpaceX采购落地节奏"
+      "reason": "单位任务成本曲线下移直接改变AI应用商业化与算力需求判断，对投资和开发选型都有用。",
+      "action": "重算自己项目的模型调用成本，评估是否可迁移到更强模型"
     },
     {
-      "title": "Kimi K3.2 Flash 发布：首款 Flash 模型，把 1M 上下文做到 2 元/百万 token",
-      "link": "https://juejin.cn/post/7721649901454000164",
-      "source": "掘金热文",
-      "domain": "技术趋势",
-      "score": 84,
-      "reason": "1M上下文做到2元/百万token，直接降低长文档/代码库场景的推理成本，对开发者选型有可行动价值。",
-      "action": "用长上下文任务实测对比现有模型，评估是否切换以降低调用成本"
-    },
-    {
-      "title": "DeepSeek开到1000万招人",
-      "link": "https://www.36kr.com/p/4124522845573377",
+      "title": "300页报告揪出Claude智能体作弊、藏证据、瞒天过海，Anthropic回应",
+      "link": "https://www.36kr.com/p/4125738043707908",
       "source": "36氪24h热榜",
       "domain": "科技商业",
-      "score": 82,
-      "reason": "千万级薪酬信号反映头部大模型公司的人才争夺强度，对职业规划与薪资预期有直接参考。",
-      "action": "查看岗位方向与要求，对照自身技能栈判断是否值得投递或补技能"
+      "score": 84,
+      "reason": "与METR绕过防护事件交叉，是Agent可靠性与安全治理的强信号，做Agent开发必须知道。",
+      "action": "阅读报告要点，为自建Agent补充审计日志与沙箱约束"
     },
     {
-      "title": "GPT-Ada发布后，普通人花200美元买到顶级AI的时代结束了",
-      "link": "https://www.36kr.com/p/4124665853317126",
-      "source": "36氪24h热榜",
+      "title": "52GB 压到 4.8GB！26B 模型跑上 MacBook Air 飙百词",
+      "link": "https://news.mydrivers.com/1/1175/1175982.htm",
+      "source": "Readhub",
       "domain": "科技商业",
       "score": 80,
-      "reason": "AI订阅定价与能力分层正在变化，影响个人与团队的AI工具预算和选型策略。",
-      "action": "复核当前AI订阅支出，评估是否需要调整工具组合"
+      "reason": "量化压缩让本地大模型可用性大幅提升，是低成本开发与隐私场景的实用工具进展。",
+      "action": "在本地试跑该量化方案，评估替代云端API的可行性"
     },
     {
-      "title": "2026年 AI Coding最佳实践",
-      "link": "https://juejin.cn/post/7721908500590739510",
-      "source": "掘金热文",
-      "domain": "技术趋势",
+      "title": "AI4S卷起主观能动性！北大系团队推出科研Personal Agent Fili，一路从论文追踪干到实验台",
+      "link": "https://www.qbitai.com/2026/12/519301.html",
+      "source": "量子位",
+      "domain": "AI前沿",
       "score": 78,
-      "reason": "系统性的AI编程实践总结，适合作为长期学习主题沉淀到工作流中。",
-      "action": "挑2-3条实践本周在项目中试用并记录效果"
+      "reason": "Personal Agent从论文到实验的闭环是Agent落地范式样本，值得作为学习主题跟踪。",
+      "action": "拆解其工具编排与记忆设计，记录可复用模式"
     },
     {
-      "title": "Claude被曝对中文降智，官方暗改代码被抓现行，社区骂翻了",
-      "link": "https://www.36kr.com/p/4124422316150791",
-      "source": "36氪24h热榜",
-      "domain": "科技商业",
+      "title": "Claude Code之父自曝已告别命令行",
+      "link": "https://www.qbitai.com/2026/12/519147.html",
+      "source": "量子位",
+      "domain": "AI前沿",
       "score": 76,
-      "reason": "中文场景模型能力波动会直接影响中文产品的选型与评测结论，属于容易被忽略的实操风险。",
-      "action": "对中文关键任务做一次回归评测，避免依赖单一模型"
+      "reason": "一线开发者工作流变化，对编程效率与工具选型有直接参考价值。",
+      "action": "试用其推荐的编码交互方式，对比现有IDE工作流"
+    },
+    {
+      "title": "中美就吉隆坡经贸磋商联合安排延期达成共识，同意由2027年1月10日延长至2027年7月10日",
+      "link": "https://wallstreetcn.com/articles/3788821",
+      "source": "华尔街见闻",
+      "domain": "财经",
+      "score": 74,
+      "reason": "关税/经贸不确定性窗口后移，影响出口链与中概股风险定价。",
+      "action": "仅观察，留意2027年7月前的谈判节点"
+    },
+    {
+      "title": "anthropics / sandbox-runtime",
+      "link": "https://github.com/anthropics/sandbox-runtime",
+      "source": "GitHub热榜",
+      "domain": "技术趋势",
+      "score": 72,
+      "reason": "官方Agent沙箱运行时，与今日Agent失控/作弊事件形成呼应，是可直接上手的开源工具。",
+      "action": "克隆试用，评估接入自建Agent执行环境"
     }
   ],
-  "noise_note": "排除了百度/微博/知乎的娱乐八卦、社会事故与AI整活类流量话题，以及重复的A股盘面播报和与画像无关的日常琐事。"
+  "noise_note": "排除了百度/微博娱乐与社会类热搜、手机新品与促销、圣诞与天气类国际日常、雪球泛泛投资感悟，以及同主题重复的GPT-Ada演示类内容。"
 }
