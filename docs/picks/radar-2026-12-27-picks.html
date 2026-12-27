@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#c96845">
+<link rel="manifest" href="../manifest.json">
+<link rel="icon" href="../icon.svg">
+<title>radar-2026-12-27-picks · 信息差雷达</title>
+<style>
+:root{
+  color-scheme:light;
+  --paper:#f7f4ef;
+  --paper-deep:#eee9e1;
+  --surface:#fffdfa;
+  --surface-soft:#fbf8f3;
+  --ink:#2f2a26;
+  --ink-soft:#766d65;
+  --line:#e6dfd6;
+  --line-strong:#d8cec3;
+  --accent:#c96845;
+  --accent-deep:#a94f32;
+  --accent-soft:#f5e5dc;
+  --shadow:0 18px 50px rgba(72,53,39,.08),0 2px 8px rgba(72,53,39,.04);
+}
+*{box-sizing:border-box}
+html{background:var(--paper);scroll-behavior:smooth}
+body{
+  max-width:1080px;
+  margin:0 auto;
+  padding:28px clamp(18px,4vw,56px) 52px;
+  background:var(--paper);
+  color:var(--ink);
+  font-family:Inter,ui-sans-serif,system-ui,-apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  font-size:16px;
+  line-height:1.78;
+  word-break:break-word;
+  -webkit-font-smoothing:antialiased;
+}
+header{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:20px;
+  margin-bottom:30px;
+}
+header h1{
+  margin:0;
+  color:var(--ink);
+  font-size:1.05rem;
+  font-weight:700;
+  letter-spacing:.01em;
+  line-height:1.3;
+}
+nav{
+  display:flex;
+  flex-wrap:wrap;
+  gap:4px;
+  margin:0;
+  padding:4px;
+  background:rgba(255,253,250,.72);
+  border:1px solid var(--line);
+  border-radius:999px;
+  box-shadow:0 2px 7px rgba(72,53,39,.04);
+}
+nav a{
+  padding:5px 15px;
+  border:1px solid transparent;
+  border-radius:999px;
+  color:var(--ink-soft);
+  font-size:.88rem;
+  font-weight:600;
+  line-height:1.25;
+  text-decoration:none;
+  transition:background .18s ease,color .18s ease,border-color .18s ease;
+}
+nav a:hover{color:var(--accent-deep);background:var(--accent-soft)}
+nav a.on{background:var(--accent);border-color:var(--accent);color:#fffaf6}
+main{
+  min-height:360px;
+  padding:clamp(24px,5vw,58px);
+  background:var(--surface);
+  border:1px solid rgba(216,206,195,.72);
+  border-radius:24px;
+  box-shadow:var(--shadow);
+}
+h1,h2,h3{color:var(--ink);text-wrap:balance}
+main h1{
+  margin:0 0 1.35rem;
+  font-family:Georgia,"Songti SC","Noto Serif CJK SC",serif;
+  font-size:clamp(1.8rem,3vw,2.45rem);
+  font-weight:600;
+  letter-spacing:-.025em;
+  line-height:1.28;
+}
+h2{
+  display:flex;
+  align-items:center;
+  gap:11px;
+  margin:2.35rem 0 .9rem;
+  padding-bottom:.62rem;
+  border-bottom:1px solid var(--line);
+  font-size:1.16rem;
+  font-weight:700;
+  letter-spacing:-.01em;
+  line-height:1.4;
+}
+h2::before{
+  width:5px;
+  height:1.05em;
+  flex:0 0 5px;
+  border-radius:999px;
+  background:var(--accent);
+  content:"";
+}
+h3{
+  margin:1.5rem 0 .45rem;
+  font-size:1rem;
+  font-weight:700;
+  line-height:1.55;
+}
+p{margin:.72rem 0}
+a{color:var(--accent-deep);text-decoration-thickness:1px;text-underline-offset:3px}
+a:hover{color:var(--accent);text-decoration-thickness:2px}
+blockquote{
+  margin:0 0 1.8rem;
+  padding:12px 16px;
+  background:var(--accent-soft);
+  border:1px solid #edcfc1;
+  border-left:4px solid var(--accent);
+  border-radius:0 12px 12px 0;
+  color:#70574c;
+  font-size:.93rem;
+}
+li{margin:7px 0;padding-left:3px}
+li::marker{color:var(--accent);font-weight:700}
+ul,ol{padding-left:24px}
+strong{color:var(--ink);font-weight:750}
+code{
+  padding:.14em .42em;
+  background:var(--paper-deep);
+  border:1px solid var(--line);
+  border-radius:5px;
+  color:var(--accent-deep);
+  font-size:.9em;
+}
+hr{margin:2.2rem 0;border:0;border-top:1px solid var(--line)}
+footer{
+  margin:24px 6px 0;
+  padding-top:16px;
+  color:var(--ink-soft);
+  border-top:1px solid var(--line-strong);
+  font-size:.78rem;
+  letter-spacing:.01em;
+  text-align:center;
+}
+.meta{margin:-.55rem 0 2rem;color:var(--ink-soft);font-size:.85rem}
+.cover{
+  overflow:hidden;
+  margin:0 0 22px;
+  background:var(--surface);
+  border:1px solid rgba(216,206,195,.72);
+  border-radius:24px;
+  box-shadow:var(--shadow);
+}
+.cover img{
+  display:block;
+  width:100%;
+  aspect-ratio:16/9;
+  object-fit:cover;
+}
+@media (max-width:700px){
+  body{padding:18px 12px 32px;font-size:15px}
+  header{align-items:flex-start;flex-direction:column;gap:12px;margin:0 4px 18px}
+  nav{width:100%}
+  nav a{flex:1;text-align:center}
+  .cover{margin-bottom:14px;border-radius:18px}
+  main{padding:24px 20px;border-radius:18px}
+  main h1{font-size:1.8rem}
+  h2{margin-top:2rem}
+}
+</style></head>
+<body>
+<header><h1>📡 信息差雷达</h1><nav><a href="../index.html">今日</a><a href="../archive.html" class=on>归档</a></nav></header>
+
+<main><h1>今日精选 · 2026-12-27</h1>
+<blockquote>私人编辑 · 画像: 职业与工作/学习成长/投资理财 · 模式: LLM 精选 · 数据时间: 2026-12-27T03:53:10</blockquote>
+<h2>🎯 值得你看的 10 条</h2>
+<h3>1. [财经] 首个中国金融系统案例！50多家第三方支付遭黑客AI入侵，高盛此前警告“AI网安税”</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: AI攻击首次大规模落地中国金融系统，多源交叉（微博/知乎/百度/华尔街见闻），直接指向企业安全与AI风险定价，对职业与投资均有参考。</li>
+<li><strong>可行动作</strong>: 关注支付/金融科技板块安全合规风险，企业IT可评估银企直联账户的AI社工攻击防护</li>
+<li><strong>来源</strong>: 华尔街见闻 · <a href="https://wallstreetcn.com/articles/3788979" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h3>2. [财经] AI一旦“熄火”美国经济会怎样？德银推演：GDP骤降，美联储或被迫降息100-150基点！</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: 给出AI资本开支与美联储利率路径的量化情景，是当前最核心的宏观交易假设，直接影响债券/股票配置。</li>
+<li><strong>可行动作</strong>: 把“AI资本开支见顶”作为利率与成长股的关键观察变量，跟踪美银调查中巨头砍预算信号</li>
+<li><strong>来源</strong>: 华尔街见闻 · <a href="https://wallstreetcn.com/articles/3788972" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h3>3. [财经] 谁会先砍AI预算？美银调查：56%的基金经理押注半年内有巨头出手</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: 与德银推演形成交叉信号：机构已在押注AI预算收缩，是判断算力链与科技股拐点的前瞻指标。</li>
+<li><strong>可行动作</strong>: 关注超大规模厂商下季度capex指引，作为减仓算力链的触发条件</li>
+<li><strong>来源</strong>: 华尔街见闻 · <a href="https://wallstreetcn.com/articles/3788970" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h3>4. [财经] 存储寒冬预警！法巴：NAND疲软蔓延，未来4-6季或跌60%-70%，美光、闪迪仍有下行风险</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: 与新浪“存储芯片暴涨300%”形成明显矛盾信号，提示存储板块预期分歧极大，对持仓决策价值高。</li>
+<li><strong>可行动作</strong>: 核对自身存储/半导体持仓，警惕涨价叙事与机构看空预测的背离</li>
+<li><strong>来源</strong>: 华尔街见闻 · <a href="https://wallstreetcn.com/articles/3788975" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h3>5. [AI前沿] 千次才5元！DeepSeek开放图片搜索API</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: 极低价的视觉检索API直接降低开发成本，对做Agent/工具的开发者和产品选型有即时可用性。</li>
+<li><strong>可行动作</strong>: 评估用该API替换现有图片搜索/多模态检索方案的成本收益</li>
+<li><strong>来源</strong>: 量子位 · <a href="https://www.qbitai.com/2026/12/519626.html" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h3>6. [技术趋势] 国产编程语言 MoonBit 融资 7000 万，AI 时代为什么还需要新的编程语言？</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: 融资+技术路线讨论，涉及AI时代编程语言与工具链机会，对技能方向与开源生态判断有用。</li>
+<li><strong>可行动作</strong>: 了解MoonBit定位，纳入技术学习观察清单</li>
+<li><strong>来源</strong>: 掘金热文 · <a href="https://juejin.cn/post/7722423112956592137" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h3>7. [技术趋势] 团队用上 AI 半年，加班时长没降反升！</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: 反直觉的AI提效实证，对个人效率与团队管理有直接借鉴，避免盲目相信AI提效叙事。</li>
+<li><strong>可行动作</strong>: 复盘自己团队的AI工具使用流程，检查是否只是把省下的时间转成了更多任务</li>
+<li><strong>来源</strong>: 掘金热文 · <a href="https://juejin.cn/post/7722742431653740570" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h3>8. [财经·海外] Tech CEO’s top interview tip: Be ready to explain how you caught AI mistakes</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: 招聘方明确把“识别AI错误”作为面试考察点，直接对应求职与技能提升方向。</li>
+<li><strong>可行动作</strong>: 准备1-2个自己发现并纠正AI输出错误的案例，写进简历与面试话术</li>
+<li><strong>来源</strong>: CNBC Markets · <a href="https://www.cnbc.com/2026/12/24/job-interview-ai-skills-2027.html" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h3>9. [财经] 央行点名债市：密切关注投资者非理性交易</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: 监管对债市过热的直接表态，是债券/理财配置的风险提示信号。</li>
+<li><strong>可行动作</strong>: 检查债券基金与理财久期，警惕追高长债的监管与回撤风险</li>
+<li><strong>来源</strong>: 华尔街见闻 · <a href="https://wallstreetcn.com/articles/3788973" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h3>10. [科技数码] 多家中国企业反制 Anthropic：声湃、蚂蚁 inclusionAI、原点星辉接连出手，限制 Claude 爬取或使用相关资源</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: AI数据/资源边界之争开始实质化，对做模型训练、数据合规与开源策略的从业者有长期影响。</li>
+<li><strong>可行动作</strong>: 关注自身项目的数据来源与授权合规，评估对海外模型API的依赖风险</li>
+<li><strong>来源</strong>: IT之家 · <a href="https://m.ithome.com/html/1047928.htm" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h2>📉 排除说明</h2>
+<p>排除了健康养生、天气、娱乐明星、社会琐事类热搜，以及同主题重复的AI黑客入侵报道（仅保留信息量最大的华尔街见闻版）和纯情绪化股评帖。</p>
+<h2>📖 深读摘要</h2>
+<h3>1. 首个中国金融系统案例！50多家第三方支付遭黑客AI入侵，高盛此前警告“AI网安税”</h3>
+<p>（深读失败: HTTPError, 请点链接阅读）</p>
+<hr>
+<h3>2. AI一旦“熄火”美国经济会怎样？德银推演：GDP骤降，美联储或被迫降息100-150基点！</h3>
+<p>（深读失败: HTTPError, 请点链接阅读）</p>
+<hr>
+<h3>3. 谁会先砍AI预算？美银调查：56%的基金经理押注半年内有巨头出手</h3>
+<p>（深读失败: HTTPError, 请点链接阅读）</p></main>
+<footer>自动生成 · 数据来自公开信息源 · 仅供个人学习研究，不构成投资建议</footer>
+</body></html>
