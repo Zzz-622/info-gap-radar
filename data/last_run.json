@@ -1,21 +1,21 @@
 {
-  "run_ts": 1798343577,
-  "time": "2026-12-27T03:53:10",
+  "run_ts": 1798431535,
+  "time": "2026-12-28T04:19:06",
   "per_source": [
     {
       "id": "weibo-hot",
-      "fetched": 28,
-      "new": 28
+      "fetched": 30,
+      "new": 29
     },
     {
       "id": "zhihu-hot",
       "fetched": 28,
-      "new": 27
+      "new": 28
     },
     {
       "id": "baidu-hot",
-      "fetched": 27,
-      "new": 27
+      "fetched": 30,
+      "new": 30
     },
     {
       "id": "douyin-hot",
@@ -29,8 +29,8 @@
     },
     {
       "id": "pengpai-hot",
-      "fetched": 20,
-      "new": 20
+      "fetched": 19,
+      "new": 19
     },
     {
       "id": "wallstreetcn",
@@ -40,27 +40,27 @@
     {
       "id": "sina-finance",
       "fetched": 10,
-      "new": 10
+      "new": 5
     },
     {
       "id": "xueqiu",
       "fetched": 20,
-      "new": 8
+      "new": 6
     },
     {
       "id": "36kr-hot",
-      "fetched": 8,
-      "new": 8
+      "fetched": 7,
+      "new": 7
     },
     {
       "id": "huxiu",
       "fetched": 15,
-      "new": 2
+      "new": 4
     },
     {
       "id": "readhub",
-      "fetched": 10,
-      "new": 10
+      "fetched": 9,
+      "new": 9
     },
     {
       "id": "jiqizhixin",
@@ -70,32 +70,32 @@
     {
       "id": "liangziwei",
       "fetched": 10,
-      "new": 3
+      "new": 8
     },
     {
       "id": "ithome-hot",
-      "fetched": 11,
-      "new": 11
+      "fetched": 12,
+      "new": 12
     },
     {
       "id": "sspai-rss",
       "fetched": 10,
-      "new": 1
+      "new": 2
     },
     {
       "id": "juejin",
       "fetched": 19,
-      "new": 4
+      "new": 8
     },
     {
       "id": "github-top",
-      "fetched": 15,
-      "new": 7
+      "fetched": 13,
+      "new": 6
     },
     {
       "id": "github-trending",
-      "fetched": 15,
-      "new": 7
+      "fetched": 13,
+      "new": 6
     },
     {
       "id": "hn-ai",
@@ -105,7 +105,7 @@
     {
       "id": "producthunt",
       "fetched": 30,
-      "new": 7
+      "new": 10
     },
     {
       "id": "freebuf",
@@ -115,7 +115,7 @@
     {
       "id": "bbc-zh",
       "fetched": 30,
-      "new": 6
+      "new": 7
     },
     {
       "id": "arxiv-cs-ai",
@@ -135,7 +135,7 @@
     {
       "id": "lobsters",
       "fetched": 25,
-      "new": 16
+      "new": 17
     },
     {
       "id": "devto-ai",
@@ -145,7 +145,7 @@
     {
       "id": "techcrunch",
       "fetched": 20,
-      "new": 5
+      "new": 8
     },
     {
       "id": "verge",
@@ -160,7 +160,7 @@
     {
       "id": "wired",
       "fetched": 30,
-      "new": 9
+      "new": 8
     },
     {
       "id": "mit-tr",
@@ -170,29 +170,29 @@
     {
       "id": "bbc-en",
       "fetched": 30,
-      "new": 25
+      "new": 26
     },
     {
       "id": "guardian-world",
       "fetched": 30,
-      "new": 18
+      "new": 16
     },
     {
       "id": "nyt-home",
-      "fetched": 12,
-      "new": 12
+      "fetched": 16,
+      "new": 15
     },
     {
       "id": "cnbc-markets",
       "fetched": 30,
-      "new": 5
+      "new": 9
     },
     {
       "id": "google-news-ai",
       "fetched": 30,
-      "new": 25
+      "new": 26
     }
   ],
   "errors": [],
-  "db_items": 21302
+  "db_items": 21193
 }

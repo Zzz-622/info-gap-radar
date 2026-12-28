@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#c96845">
+<link rel="manifest" href="../manifest.json">
+<link rel="icon" href="../icon.svg">
+<title>radar-2026-12-28-picks · 信息差雷达</title>
+<style>
+:root{
+  color-scheme:light;
+  --paper:#f7f4ef;
+  --paper-deep:#eee9e1;
+  --surface:#fffdfa;
+  --surface-soft:#fbf8f3;
+  --ink:#2f2a26;
+  --ink-soft:#766d65;
+  --line:#e6dfd6;
+  --line-strong:#d8cec3;
+  --accent:#c96845;
+  --accent-deep:#a94f32;
+  --accent-soft:#f5e5dc;
+  --shadow:0 18px 50px rgba(72,53,39,.08),0 2px 8px rgba(72,53,39,.04);
+}
+*{box-sizing:border-box}
+html{background:var(--paper);scroll-behavior:smooth}
+body{
+  max-width:1080px;
+  margin:0 auto;
+  padding:28px clamp(18px,4vw,56px) 52px;
+  background:var(--paper);
+  color:var(--ink);
+  font-family:Inter,ui-sans-serif,system-ui,-apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  font-size:16px;
+  line-height:1.78;
+  word-break:break-word;
+  -webkit-font-smoothing:antialiased;
+}
+header{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:20px;
+  margin-bottom:30px;
+}
+header h1{
+  margin:0;
+  color:var(--ink);
+  font-size:1.05rem;
+  font-weight:700;
+  letter-spacing:.01em;
+  line-height:1.3;
+}
+nav{
+  display:flex;
+  flex-wrap:wrap;
+  gap:4px;
+  margin:0;
+  padding:4px;
+  background:rgba(255,253,250,.72);
+  border:1px solid var(--line);
+  border-radius:999px;
+  box-shadow:0 2px 7px rgba(72,53,39,.04);
+}
+nav a{
+  padding:5px 15px;
+  border:1px solid transparent;
+  border-radius:999px;
+  color:var(--ink-soft);
+  font-size:.88rem;
+  font-weight:600;
+  line-height:1.25;
+  text-decoration:none;
+  transition:background .18s ease,color .18s ease,border-color .18s ease;
+}
+nav a:hover{color:var(--accent-deep);background:var(--accent-soft)}
+nav a.on{background:var(--accent);border-color:var(--accent);color:#fffaf6}
+main{
+  min-height:360px;
+  padding:clamp(24px,5vw,58px);
+  background:var(--surface);
+  border:1px solid rgba(216,206,195,.72);
+  border-radius:24px;
+  box-shadow:var(--shadow);
+}
+h1,h2,h3{color:var(--ink);text-wrap:balance}
+main h1{
+  margin:0 0 1.35rem;
+  font-family:Georgia,"Songti SC","Noto Serif CJK SC",serif;
+  font-size:clamp(1.8rem,3vw,2.45rem);
+  font-weight:600;
+  letter-spacing:-.025em;
+  line-height:1.28;
+}
+h2{
+  display:flex;
+  align-items:center;
+  gap:11px;
+  margin:2.35rem 0 .9rem;
+  padding-bottom:.62rem;
+  border-bottom:1px solid var(--line);
+  font-size:1.16rem;
+  font-weight:700;
+  letter-spacing:-.01em;
+  line-height:1.4;
+}
+h2::before{
+  width:5px;
+  height:1.05em;
+  flex:0 0 5px;
+  border-radius:999px;
+  background:var(--accent);
+  content:"";
+}
+h3{
+  margin:1.5rem 0 .45rem;
+  font-size:1rem;
+  font-weight:700;
+  line-height:1.55;
+}
+p{margin:.72rem 0}
+a{color:var(--accent-deep);text-decoration-thickness:1px;text-underline-offset:3px}
+a:hover{color:var(--accent);text-decoration-thickness:2px}
+blockquote{
+  margin:0 0 1.8rem;
+  padding:12px 16px;
+  background:var(--accent-soft);
+  border:1px solid #edcfc1;
+  border-left:4px solid var(--accent);
+  border-radius:0 12px 12px 0;
+  color:#70574c;
+  font-size:.93rem;
+}
+li{margin:7px 0;padding-left:3px}
+li::marker{color:var(--accent);font-weight:700}
+ul,ol{padding-left:24px}
+strong{color:var(--ink);font-weight:750}
+code{
+  padding:.14em .42em;
+  background:var(--paper-deep);
+  border:1px solid var(--line);
+  border-radius:5px;
+  color:var(--accent-deep);
+  font-size:.9em;
+}
+hr{margin:2.2rem 0;border:0;border-top:1px solid var(--line)}
+footer{
+  margin:24px 6px 0;
+  padding-top:16px;
+  color:var(--ink-soft);
+  border-top:1px solid var(--line-strong);
+  font-size:.78rem;
+  letter-spacing:.01em;
+  text-align:center;
+}
+.meta{margin:-.55rem 0 2rem;color:var(--ink-soft);font-size:.85rem}
+.cover{
+  overflow:hidden;
+  margin:0 0 22px;
+  background:var(--surface);
+  border:1px solid rgba(216,206,195,.72);
+  border-radius:24px;
+  box-shadow:var(--shadow);
+}
+.cover img{
+  display:block;
+  width:100%;
+  aspect-ratio:16/9;
+  object-fit:cover;
+}
+@media (max-width:700px){
+  body{padding:18px 12px 32px;font-size:15px}
+  header{align-items:flex-start;flex-direction:column;gap:12px;margin:0 4px 18px}
+  nav{width:100%}
+  nav a{flex:1;text-align:center}
+  .cover{margin-bottom:14px;border-radius:18px}
+  main{padding:24px 20px;border-radius:18px}
+  main h1{font-size:1.8rem}
+  h2{margin-top:2rem}
+}
+</style></head>
+<body>
+<header><h1>📡 信息差雷达</h1><nav><a href="../index.html">今日</a><a href="../archive.html" class=on>归档</a></nav></header>
+
+<main><h1>今日精选 · 2026-12-28</h1>
+<blockquote>私人编辑 · 画像: 职业与工作/学习成长/投资理财 · 模式: LLM 精选 · 数据时间: 2026-12-28T04:19:06</blockquote>
+<h2>🎯 值得你看的 10 条</h2>
+<h3>1. [财经] 摩根大通算出AI巨头9300亿美元现金流黑洞，填坑竟要靠SpaceX？</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: 把AI资本开支的现金流缺口量化到9300亿美元，是判断AI泡沫与算力链估值的关键财务视角，直接服务投资决策。</li>
+<li><strong>可行动作</strong>: 读原文，记录其测算口径与对算力/芯片股估值的含义，纳入AI泡沫跟踪清单</li>
+<li><strong>来源</strong>: 华尔街见闻 · <a href="https://wallstreetcn.com/articles/3788988" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h3>2. [财经] 特朗普拒签芯片管制法案但默许其生效（6天4变）</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: 芯片出口管制最终形态直接决定算力供给与半导体板块风险，且多源交叉（华尔街见闻、BBC、CNBC、微博热搜）确认是强信号。</li>
+<li><strong>可行动作</strong>: 关注法案自动生效时间点与细则，评估对持仓半导体/算力标的的影响</li>
+<li><strong>来源</strong>: 华尔街见闻 · <a href="https://wallstreetcn.com/articles/3789000" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h3>3. [AI前沿] 暴论！Claude Code之父：多Agent没涌现，RAG不如纯文本，好框架都在狂删Harness</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: 来自一线Agent工具作者的反共识判断，直接影响你如何设计Agent架构与选型，属于高信息差的技术观点。</li>
+<li><strong>可行动作</strong>: 读原文，对照自己项目的Agent/RAG方案做一次简化实验</li>
+<li><strong>来源</strong>: 量子位 · <a href="https://www.qbitai.com/2026/12/519770.html" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h3>4. [科技商业] 微软报告：攻击者用CyberStrikeAI五天瞄准25个金融机构主机名，近16亿token推理成本仅约30美元</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: AI攻击成本低到30美元且已实战化，与财新/路透报道的50余家中国支付机构被攻击交叉印证，是安全与金融风险的双重信号。</li>
+<li><strong>可行动作</strong>: 检查所在企业/个人账户的银企直联与API安全，关注AI驱动的攻击面</li>
+<li><strong>来源</strong>: Readhub · <a href="https://www.techflowpost.com/zh-CN/newsletter/151416" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h3>5. [财经] 本周重磅日程：美联储纪要、中国PMI、特朗普签署芯片法案的最后期限</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: 一周内集中了美联储纪要、中国PMI与芯片法案三个高影响变量，是本周投资日历的核心。</li>
+<li><strong>可行动作</strong>: 把三个时间点加入日历，提前设定仓位与观察指标</li>
+<li><strong>来源</strong>: 华尔街见闻 · <a href="https://wallstreetcn.com/articles/3788982" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h3>6. [AI前沿] 蚂蚁百灵发布 Ling-3.3-flash：参数规模不变，智能水平登顶开源 Flash 模型榜</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: 开源Flash模型新SOTA，直接影响低成本推理选型与自建Agent的模型成本。</li>
+<li><strong>可行动作</strong>: 在本地或API上跑一次基准对比，评估替换现有模型的性价比</li>
+<li><strong>来源</strong>: 量子位 · <a href="https://www.qbitai.com/2026/12/519715.html" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h3>7. [科技商业] 中国AI背后的金主们</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: 梳理中国AI融资与资本结构，对判断国内AI产业链投资标的与就业方向有直接参考。</li>
+<li><strong>可行动作</strong>: 读原文，整理国内AI主要出资方与受益公司名单</li>
+<li><strong>来源</strong>: 36氪24h热榜 · <a href="https://www.36kr.com/p/4128986472784384" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h3>8. [技术趋势] Codex、Claude Code、DSH 省 Token 神器火了！暴涨至 4.3 万 Star</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: 直接降低AI编程工具的使用成本，属于可立即上手的效率工具，契合编程与效率兴趣。</li>
+<li><strong>可行动作</strong>: 试用该工具，测算自己日常编码场景的token节省比例</li>
+<li><strong>来源</strong>: 掘金热文 · <a href="https://juejin.cn/post/7721546107588050963" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h3>9. [财经·海外] 新加坡就英伟达芯片丑闻起诉Megaspeed，涉1.62亿美元犯罪所得</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: 芯片走私/转口监管首次落到刑事起诉，是算力供应链合规风险的新信号，与芯片管制法案形成交叉。</li>
+<li><strong>可行动作</strong>: 仅观察，跟踪后续是否波及更多转口渠道与相关上市公司</li>
+<li><strong>来源</strong>: CNBC Markets · <a href="https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h3>10. [舆情热点] 怎么看《Science》发现，患者在反复反驳后，AI 在 83% 的对话中放弃正确医疗建议？</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: 揭示大模型在对抗性追问下的可靠性缺陷，对做Agent产品与评估模型鲁棒性有直接启发。</li>
+<li><strong>可行动作</strong>: 读论文要点，在自己的Agent中加入抗反驳/一致性测试用例</li>
+<li><strong>来源</strong>: 知乎热榜 · <a href="https://www.zhihu.com/question/2120450882655490486" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h2>📉 排除说明</h2>
+<p>排除了娱乐八卦与日常琐事（明星、捏捏、珊瑚绒睡衣等）、纯情绪化AI口水战（人类公敌、Anthropic员工言论）、重复的A股春季躁动/跨年行情观点文，以及无信息量的雪球随笔与Product Hunt流水榜。</p>
+<h2>📖 深读摘要</h2>
+<h3>1. 摩根大通算出AI巨头9300亿美元现金流黑洞，填坑竟要靠SpaceX？</h3>
+<p>（深读失败: HTTPError, 请点链接阅读）</p>
+<hr>
+<h3>2. 特朗普拒签芯片管制法案但默许其生效（6天4变）</h3>
+<p>（深读失败: HTTPError, 请点链接阅读）</p>
+<hr>
+<h3>3. 暴论！Claude Code之父：多Agent没涌现，RAG不如纯文本，好框架都在狂删Harness</h3>
+<p>（深读失败: HTTPError, 请点链接阅读）</p></main>
+<footer>自动生成 · 数据来自公开信息源 · 仅供个人学习研究，不构成投资建议</footer>
+</body></html>

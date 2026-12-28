@@ -1,97 +1,97 @@
 {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "mode": "LLM 精选",
   "picks": [
     {
-      "title": "首个中国金融系统案例！50多家第三方支付遭黑客AI入侵，高盛此前警告“AI网安税”",
-      "link": "https://wallstreetcn.com/articles/3788979",
+      "title": "摩根大通算出AI巨头9300亿美元现金流黑洞，填坑竟要靠SpaceX？",
+      "link": "https://wallstreetcn.com/articles/3788988",
       "source": "华尔街见闻",
       "domain": "财经",
-      "score": 95,
-      "reason": "AI攻击首次大规模落地中国金融系统，多源交叉（微博/知乎/百度/华尔街见闻），直接指向企业安全与AI风险定价，对职业与投资均有参考。",
-      "action": "关注支付/金融科技板块安全合规风险，企业IT可评估银企直联账户的AI社工攻击防护"
+      "score": 93,
+      "reason": "把AI资本开支的现金流缺口量化到9300亿美元，是判断AI泡沫与算力链估值的关键财务视角，直接服务投资决策。",
+      "action": "读原文，记录其测算口径与对算力/芯片股估值的含义，纳入AI泡沫跟踪清单"
     },
     {
-      "title": "AI一旦“熄火”美国经济会怎样？德银推演：GDP骤降，美联储或被迫降息100-150基点！",
-      "link": "https://wallstreetcn.com/articles/3788972",
+      "title": "特朗普拒签芯片管制法案但默许其生效（6天4变）",
+      "link": "https://wallstreetcn.com/articles/3789000",
       "source": "华尔街见闻",
       "domain": "财经",
       "score": 90,
-      "reason": "给出AI资本开支与美联储利率路径的量化情景，是当前最核心的宏观交易假设，直接影响债券/股票配置。",
-      "action": "把“AI资本开支见顶”作为利率与成长股的关键观察变量，跟踪美银调查中巨头砍预算信号"
+      "reason": "芯片出口管制最终形态直接决定算力供给与半导体板块风险，且多源交叉（华尔街见闻、BBC、CNBC、微博热搜）确认是强信号。",
+      "action": "关注法案自动生效时间点与细则，评估对持仓半导体/算力标的的影响"
     },
     {
-      "title": "谁会先砍AI预算？美银调查：56%的基金经理押注半年内有巨头出手",
-      "link": "https://wallstreetcn.com/articles/3788970",
-      "source": "华尔街见闻",
-      "domain": "财经",
+      "title": "暴论！Claude Code之父：多Agent没涌现，RAG不如纯文本，好框架都在狂删Harness",
+      "link": "https://www.qbitai.com/2026/12/519770.html",
+      "source": "量子位",
+      "domain": "AI前沿",
+      "score": 88,
+      "reason": "来自一线Agent工具作者的反共识判断，直接影响你如何设计Agent架构与选型，属于高信息差的技术观点。",
+      "action": "读原文，对照自己项目的Agent/RAG方案做一次简化实验"
+    },
+    {
+      "title": "微软报告：攻击者用CyberStrikeAI五天瞄准25个金融机构主机名，近16亿token推理成本仅约30美元",
+      "link": "https://www.techflowpost.com/zh-CN/newsletter/151416",
+      "source": "Readhub",
+      "domain": "科技商业",
       "score": 86,
-      "reason": "与德银推演形成交叉信号：机构已在押注AI预算收缩，是判断算力链与科技股拐点的前瞻指标。",
-      "action": "关注超大规模厂商下季度capex指引，作为减仓算力链的触发条件"
+      "reason": "AI攻击成本低到30美元且已实战化，与财新/路透报道的50余家中国支付机构被攻击交叉印证，是安全与金融风险的双重信号。",
+      "action": "检查所在企业/个人账户的银企直联与API安全，关注AI驱动的攻击面"
     },
     {
-      "title": "存储寒冬预警！法巴：NAND疲软蔓延，未来4-6季或跌60%-70%，美光、闪迪仍有下行风险",
-      "link": "https://wallstreetcn.com/articles/3788975",
+      "title": "本周重磅日程：美联储纪要、中国PMI、特朗普签署芯片法案的最后期限",
+      "link": "https://wallstreetcn.com/articles/3788982",
       "source": "华尔街见闻",
       "domain": "财经",
       "score": 84,
-      "reason": "与新浪“存储芯片暴涨300%”形成明显矛盾信号，提示存储板块预期分歧极大，对持仓决策价值高。",
-      "action": "核对自身存储/半导体持仓，警惕涨价叙事与机构看空预测的背离"
+      "reason": "一周内集中了美联储纪要、中国PMI与芯片法案三个高影响变量，是本周投资日历的核心。",
+      "action": "把三个时间点加入日历，提前设定仓位与观察指标"
     },
     {
-      "title": "千次才5元！DeepSeek开放图片搜索API",
-      "link": "https://www.qbitai.com/2026/12/519626.html",
+      "title": "蚂蚁百灵发布 Ling-3.3-flash：参数规模不变，智能水平登顶开源 Flash 模型榜",
+      "link": "https://www.qbitai.com/2026/12/519715.html",
       "source": "量子位",
       "domain": "AI前沿",
-      "score": 82,
-      "reason": "极低价的视觉检索API直接降低开发成本，对做Agent/工具的开发者和产品选型有即时可用性。",
-      "action": "评估用该API替换现有图片搜索/多模态检索方案的成本收益"
+      "score": 80,
+      "reason": "开源Flash模型新SOTA，直接影响低成本推理选型与自建Agent的模型成本。",
+      "action": "在本地或API上跑一次基准对比，评估替换现有模型的性价比"
     },
     {
-      "title": "国产编程语言 MoonBit 融资 7000 万，AI 时代为什么还需要新的编程语言？",
-      "link": "https://juejin.cn/post/7722423112956592137",
-      "source": "掘金热文",
-      "domain": "技术趋势",
+      "title": "中国AI背后的金主们",
+      "link": "https://www.36kr.com/p/4128986472784384",
+      "source": "36氪24h热榜",
+      "domain": "科技商业",
       "score": 78,
-      "reason": "融资+技术路线讨论，涉及AI时代编程语言与工具链机会，对技能方向与开源生态判断有用。",
-      "action": "了解MoonBit定位，纳入技术学习观察清单"
+      "reason": "梳理中国AI融资与资本结构，对判断国内AI产业链投资标的与就业方向有直接参考。",
+      "action": "读原文，整理国内AI主要出资方与受益公司名单"
     },
     {
-      "title": "团队用上 AI 半年，加班时长没降反升！",
-      "link": "https://juejin.cn/post/7722742431653740570",
+      "title": "Codex、Claude Code、DSH 省 Token 神器火了！暴涨至 4.3 万 Star",
+      "link": "https://juejin.cn/post/7721546107588050963",
       "source": "掘金热文",
       "domain": "技术趋势",
       "score": 76,
-      "reason": "反直觉的AI提效实证，对个人效率与团队管理有直接借鉴，避免盲目相信AI提效叙事。",
-      "action": "复盘自己团队的AI工具使用流程，检查是否只是把省下的时间转成了更多任务"
+      "reason": "直接降低AI编程工具的使用成本，属于可立即上手的效率工具，契合编程与效率兴趣。",
+      "action": "试用该工具，测算自己日常编码场景的token节省比例"
     },
     {
-      "title": "Tech CEO’s top interview tip: Be ready to explain how you caught AI mistakes",
-      "link": "https://www.cnbc.com/2026/12/24/job-interview-ai-skills-2027.html",
+      "title": "新加坡就英伟达芯片丑闻起诉Megaspeed，涉1.62亿美元犯罪所得",
+      "link": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
       "source": "CNBC Markets",
       "domain": "财经·海外",
       "score": 74,
-      "reason": "招聘方明确把“识别AI错误”作为面试考察点，直接对应求职与技能提升方向。",
-      "action": "准备1-2个自己发现并纠正AI输出错误的案例，写进简历与面试话术"
+      "reason": "芯片走私/转口监管首次落到刑事起诉，是算力供应链合规风险的新信号，与芯片管制法案形成交叉。",
+      "action": "仅观察，跟踪后续是否波及更多转口渠道与相关上市公司"
     },
     {
-      "title": "央行点名债市：密切关注投资者非理性交易",
-      "link": "https://wallstreetcn.com/articles/3788973",
-      "source": "华尔街见闻",
-      "domain": "财经",
-      "score": 72,
-      "reason": "监管对债市过热的直接表态，是债券/理财配置的风险提示信号。",
-      "action": "检查债券基金与理财久期，警惕追高长债的监管与回撤风险"
-    },
-    {
-      "title": "多家中国企业反制 Anthropic：声湃、蚂蚁 inclusionAI、原点星辉接连出手，限制 Claude 爬取或使用相关资源",
-      "link": "https://m.ithome.com/html/1047928.htm",
-      "source": "IT之家",
-      "domain": "科技数码",
+      "title": "怎么看《Science》发现，患者在反复反驳后，AI 在 83% 的对话中放弃正确医疗建议？",
+      "link": "https://www.zhihu.com/question/2120450882655490486",
+      "source": "知乎热榜",
+      "domain": "舆情热点",
       "score": 70,
-      "reason": "AI数据/资源边界之争开始实质化，对做模型训练、数据合规与开源策略的从业者有长期影响。",
-      "action": "关注自身项目的数据来源与授权合规，评估对海外模型API的依赖风险"
+      "reason": "揭示大模型在对抗性追问下的可靠性缺陷，对做Agent产品与评估模型鲁棒性有直接启发。",
+      "action": "读论文要点，在自己的Agent中加入抗反驳/一致性测试用例"
     }
   ],
-  "noise_note": "排除了健康养生、天气、娱乐明星、社会琐事类热搜，以及同主题重复的AI黑客入侵报道（仅保留信息量最大的华尔街见闻版）和纯情绪化股评帖。"
+  "noise_note": "排除了娱乐八卦与日常琐事（明星、捏捏、珊瑚绒睡衣等）、纯情绪化AI口水战（人类公敌、Anthropic员工言论）、重复的A股春季躁动/跨年行情观点文，以及无信息量的雪球随笔与Product Hunt流水榜。"
 }
