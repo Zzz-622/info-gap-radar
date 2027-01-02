@@ -1,97 +1,97 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "mode": "LLM 精选",
   "picks": [
     {
-      "title": "美联储纪要全线放鹰，高盛却唱反调：1月再加息25基点后见顶，11月迎首次降息",
-      "link": "https://wallstreetcn.com/articles/3789329",
+      "title": "马斯克Grok 5发布，2.9万个智能体重建曼哈顿，科技投资人：Grok已跻身\"AI四强\"",
+      "link": "https://wallstreetcn.com/articles/3789368",
       "source": "华尔街见闻",
       "domain": "财经",
       "score": 95,
-      "reason": "利率路径出现明显分歧，直接影响债券、基金与美股仓位判断，是今日投资决策的核心变量。",
-      "action": "对照纪要原文与高盛观点，检查自己组合对1月加息与11月降息的敏感度"
+      "reason": "Grok 5 用 2.9 万个 Agent 重建曼哈顿，是 Agent 规模化落地的重要信号，直接关系 AI 竞争格局与相关投资标的。",
+      "action": "读原文，重点看 Agent 编排架构与算力消耗数据，评估对算力/芯片链的拉动"
     },
     {
-      "title": "2026年，以铜开始，以铜结束——完全超预期的铜关税",
-      "link": "https://wallstreetcn.com/articles/3789297",
-      "source": "华尔街见闻",
-      "domain": "财经",
+      "title": "OpenAI一夜狂甩55篇论文，打破爱因斯坦宇宙！霍金竟赌输了？",
+      "link": "https://www.36kr.com/p/4137097086166792",
+      "source": "36氪24h热榜",
+      "domain": "科技商业",
       "score": 90,
-      "reason": "铜关税超预期叠加铜价暴涨，是跨市场（商品、制造、电力设备）的强信号，且多源交叉出现。",
-      "action": "关注铜相关ETF/个股与关税细则落地节奏，仅观察为主"
+      "reason": "OpenAI 集中发布 55 篇论文是少见的科研产出信号，值得作为学习主题跟踪其研究方向。",
+      "action": "挑 2-3 篇与 Agent/推理相关的论文精读，其余存为学习清单"
     },
     {
-      "title": "华为昇腾 Atlas 650E 推理提速：DeepSeek-V4.1-Flash 单卡解码突破 5000 tokens/s，吞吐最高提升 81.4%",
-      "link": "https://m.ithome.com/html/1050668.htm",
-      "source": "IT之家",
-      "domain": "科技数码",
-      "score": 88,
-      "reason": "国产算力推理效率大幅提升，直接关系到模型部署成本与国产芯片替代进度，对技术选型有参考价值。",
-      "action": "评估自建/云上推理成本，关注昇腾生态适配文档"
-    },
-    {
-      "title": "DeepSeek研究员：今年来了很多华为卡，“大睡”无异于慢性自杀",
-      "link": "https://www.huxiu.com/article/4917812.html",
-      "source": "虎嗅网热文",
-      "domain": "科技商业",
-      "score": 86,
-      "reason": "一线研究员视角揭示国产算力真实进展与行业焦虑，与昇腾提速新闻形成交叉验证。",
-      "action": "阅读原文，记录国产算力可用性判断"
-    },
-    {
-      "title": "2026年，大厂明星智能体产品“集体阵亡”，一个时代结束了",
-      "link": "https://www.36kr.com/p/4136016843056647",
-      "source": "36氪24h热榜",
-      "domain": "科技商业",
-      "score": 84,
-      "reason": "Agent产品集体退场是对“Agent热”的反向信号，对职业方向与产品判断有直接纠偏价值。",
-      "action": "复盘文中失败案例，调整对Agent赛道的预期"
-    },
-    {
-      "title": "连 DeepSeek 研究员都要转业，我们该怎么办？",
-      "link": "https://www.36kr.com/p/4135446539626243",
-      "source": "36氪24h热榜",
-      "domain": "科技商业",
-      "score": 82,
-      "reason": "AI从业者的职业路径讨论，直接命中职业与技能焦虑，可转化为个人能力规划。",
-      "action": "对照文中技能清单，列出自己3个月内要补的能力项"
-    },
-    {
-      "title": "A股年度图鉴：天量成交、上半年AI狂飙、下半年红利逆袭，“股王”21次易主、茅台笑到最后",
-      "link": "https://wallstreetcn.com/articles/3789337",
-      "source": "华尔街见闻",
-      "domain": "财经",
-      "score": 80,
-      "reason": "年度风格切换复盘（AI→红利）对2027年配置思路有直接借鉴意义。",
-      "action": "结合自身持仓检查是否过度集中在单一风格"
-    },
-    {
-      "title": "券商1月金股出炉 11只金股获至少2家券商推荐",
-      "link": "https://finance.sina.com.cn/jjxw/2027-01-01/doc-inkhawas0586213.shtml",
+      "title": "AI网络攻击席卷美国政府系统！已有五州宣布进入紧急状态",
+      "link": "https://finance.sina.com.cn/stock/t/2027-01-02/doc-inkhekcy0197782.shtml",
       "source": "新浪财经新闻",
       "domain": "财经",
+      "score": 88,
+      "reason": "AI 驱动的网络攻击已触发州级紧急状态，与抖音热榜'黑客用AI攻击银行系统'交叉出现，是强信号，影响金融安全与 AI 安全赛道。",
+      "action": "检查个人与企业账户安全设置（2FA、支付限额），并关注 AI 安全相关标的"
+    },
+    {
+      "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+      "link": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+      "source": "CNBC Markets",
+      "domain": "财经·海外",
+      "score": 86,
+      "reason": "纽约 RAISE 法案 1 月 1 日生效，AI 安全事件强制上报，是合规成本与行业门槛变化的实质节点。",
+      "action": "若从事 AI 产品开发，梳理事件上报义务；投资者关注合规服务商机会"
+    },
+    {
+      "title": "科技巨头将与美国会对峙最明确信号！民主党候任众议长呼吁暂停先进AI模型开发",
+      "link": "https://wallstreetcn.com/articles/3789381",
+      "source": "华尔街见闻",
+      "domain": "财经",
+      "score": 84,
+      "reason": "与 FT、Guardian 报道交叉出现，美国立法层面对前沿模型施压，可能改变 AI 资本开支节奏。",
+      "action": "仅观察，跟踪后续立法进展与巨头回应"
+    },
+    {
+      "title": "2026年，金银史诗级暴跌",
+      "link": "https://wallstreetcn.com/articles/3789370",
+      "source": "华尔街见闻",
+      "domain": "财经",
+      "score": 82,
+      "reason": "金银大幅回撤叠加中东战事升级，是资产配置层面的直接冲击，影响避险资产判断。",
+      "action": "复盘自身贵金属/避险仓位，评估是否需要对冲油价与地缘风险"
+    },
+    {
+      "title": "刚刚，美伊战事升级！国际油价大幅飙升",
+      "link": "https://finance.sina.com.cn/stock/2027-01-02/doc-inkheyzn3769189.shtml",
+      "source": "新浪财经新闻",
+      "domain": "财经",
+      "score": 80,
+      "reason": "多源交叉（华尔街见闻、新浪、BBC、CNBC）确认美以空袭伊朗、油价飙升，是当日最强宏观信号，直接影响能源与航运板块。",
+      "action": "关注油气、油运相关标的与通胀预期变化，避免追高"
+    },
+    {
+      "title": "HBM，新博弈",
+      "link": "https://www.36kr.com/p/4136948707239430",
+      "source": "36氪24h热榜",
+      "domain": "科技商业",
+      "score": 78,
+      "reason": "HBM 是算力瓶颈核心环节，竞争格局变化对芯片产业链投资与从业判断都有长期价值。",
+      "action": "读原文，记录主要厂商产能与客户结构变化"
+    },
+    {
+      "title": "Anthropic says it 'unintentionally' sent chat and location data to a third party",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "source": "The Verge",
+      "domain": "科技·海外",
       "score": 76,
-      "reason": "年初机构共识名单，可作为观察资金关注方向的低成本线索。",
-      "action": "仅观察，不构成买入依据"
+      "reason": "与 36氪'OpenAI、Anthropic隐私暴雷'交叉出现，AI 工具数据合规风险是开发者选型时必须考虑的实际问题。",
+      "action": "若在用 Claude/OpenAI 处理敏感数据，复核数据流向与隐私条款"
     },
     {
-      "title": "马化腾刘炽平发布新年内部信：让所有核心业务站在AI革命最前线，开启新一轮创业",
-      "link": "https://www.thepaper.cn/newsDetail_forward_34823011",
-      "source": "澎湃热榜",
-      "domain": "新闻时政",
-      "score": 74,
-      "reason": "头部大厂组织与战略定调，与腾讯全员信“减少管理层级”形成交叉信号，反映AI时代组织重构趋势。",
-      "action": "关注后续招聘与组织调整动向"
-    },
-    {
-      "title": "耗时一年，我的AI编程实战指南开源了！",
-      "link": "https://juejin.cn/post/7724174976529809448",
+      "title": "用 GPT-6.3 Astra 指挥 Mira 搭建 Agent 工厂，太顶了（保姆级教程，建议收藏）",
+      "link": "https://juejin.cn/post/7724495753477816346",
       "source": "掘金热文",
       "domain": "技术趋势",
-      "score": 72,
-      "reason": "开源AI编程实战指南，可直接用于学习成长与效率提升。",
-      "action": "收藏并挑一章本周实践"
+      "score": 74,
+      "reason": "可直接上手的 Agent 工厂搭建教程，契合编程/效率/工具用途，学习成本低。",
+      "action": "按教程动手搭一个最小 Agent 流水线，验证工作流自动化收益"
     }
   ],
-  "noise_note": "排除了跨年晚会/升旗/新年贺词等仪式性流量话题、车厘子与羽绒服等消费琐事、AI MV等娱乐内容，以及同一铜价/美股收官主题的重复报道。"
+  "noise_note": "排除了跨年晚会/明星八卦/文旅消费等纯流量话题、南大碎尸案等社会猎奇、以及美伊战事中大量重复的快讯（仅保留油价与市场影响一条），雪球新年问候与投资感悟类无信息量帖子也已剔除。"
 }

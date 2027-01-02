@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#c96845">
+<link rel="manifest" href="../manifest.json">
+<link rel="icon" href="../icon.svg">
+<title>radar-2027-01-02-picks · 信息差雷达</title>
+<style>
+:root{
+  color-scheme:light;
+  --paper:#f7f4ef;
+  --paper-deep:#eee9e1;
+  --surface:#fffdfa;
+  --surface-soft:#fbf8f3;
+  --ink:#2f2a26;
+  --ink-soft:#766d65;
+  --line:#e6dfd6;
+  --line-strong:#d8cec3;
+  --accent:#c96845;
+  --accent-deep:#a94f32;
+  --accent-soft:#f5e5dc;
+  --shadow:0 18px 50px rgba(72,53,39,.08),0 2px 8px rgba(72,53,39,.04);
+}
+*{box-sizing:border-box}
+html{background:var(--paper);scroll-behavior:smooth}
+body{
+  max-width:1080px;
+  margin:0 auto;
+  padding:28px clamp(18px,4vw,56px) 52px;
+  background:var(--paper);
+  color:var(--ink);
+  font-family:Inter,ui-sans-serif,system-ui,-apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  font-size:16px;
+  line-height:1.78;
+  word-break:break-word;
+  -webkit-font-smoothing:antialiased;
+}
+header{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:20px;
+  margin-bottom:30px;
+}
+header h1{
+  margin:0;
+  color:var(--ink);
+  font-size:1.05rem;
+  font-weight:700;
+  letter-spacing:.01em;
+  line-height:1.3;
+}
+nav{
+  display:flex;
+  flex-wrap:wrap;
+  gap:4px;
+  margin:0;
+  padding:4px;
+  background:rgba(255,253,250,.72);
+  border:1px solid var(--line);
+  border-radius:999px;
+  box-shadow:0 2px 7px rgba(72,53,39,.04);
+}
+nav a{
+  padding:5px 15px;
+  border:1px solid transparent;
+  border-radius:999px;
+  color:var(--ink-soft);
+  font-size:.88rem;
+  font-weight:600;
+  line-height:1.25;
+  text-decoration:none;
+  transition:background .18s ease,color .18s ease,border-color .18s ease;
+}
+nav a:hover{color:var(--accent-deep);background:var(--accent-soft)}
+nav a.on{background:var(--accent);border-color:var(--accent);color:#fffaf6}
+main{
+  min-height:360px;
+  padding:clamp(24px,5vw,58px);
+  background:var(--surface);
+  border:1px solid rgba(216,206,195,.72);
+  border-radius:24px;
+  box-shadow:var(--shadow);
+}
+h1,h2,h3{color:var(--ink);text-wrap:balance}
+main h1{
+  margin:0 0 1.35rem;
+  font-family:Georgia,"Songti SC","Noto Serif CJK SC",serif;
+  font-size:clamp(1.8rem,3vw,2.45rem);
+  font-weight:600;
+  letter-spacing:-.025em;
+  line-height:1.28;
+}
+h2{
+  display:flex;
+  align-items:center;
+  gap:11px;
+  margin:2.35rem 0 .9rem;
+  padding-bottom:.62rem;
+  border-bottom:1px solid var(--line);
+  font-size:1.16rem;
+  font-weight:700;
+  letter-spacing:-.01em;
+  line-height:1.4;
+}
+h2::before{
+  width:5px;
+  height:1.05em;
+  flex:0 0 5px;
+  border-radius:999px;
+  background:var(--accent);
+  content:"";
+}
+h3{
+  margin:1.5rem 0 .45rem;
+  font-size:1rem;
+  font-weight:700;
+  line-height:1.55;
+}
+p{margin:.72rem 0}
+a{color:var(--accent-deep);text-decoration-thickness:1px;text-underline-offset:3px}
+a:hover{color:var(--accent);text-decoration-thickness:2px}
+blockquote{
+  margin:0 0 1.8rem;
+  padding:12px 16px;
+  background:var(--accent-soft);
+  border:1px solid #edcfc1;
+  border-left:4px solid var(--accent);
+  border-radius:0 12px 12px 0;
+  color:#70574c;
+  font-size:.93rem;
+}
+li{margin:7px 0;padding-left:3px}
+li::marker{color:var(--accent);font-weight:700}
+ul,ol{padding-left:24px}
+strong{color:var(--ink);font-weight:750}
+code{
+  padding:.14em .42em;
+  background:var(--paper-deep);
+  border:1px solid var(--line);
+  border-radius:5px;
+  color:var(--accent-deep);
+  font-size:.9em;
+}
+hr{margin:2.2rem 0;border:0;border-top:1px solid var(--line)}
+footer{
+  margin:24px 6px 0;
+  padding-top:16px;
+  color:var(--ink-soft);
+  border-top:1px solid var(--line-strong);
+  font-size:.78rem;
+  letter-spacing:.01em;
+  text-align:center;
+}
+.meta{margin:-.55rem 0 2rem;color:var(--ink-soft);font-size:.85rem}
+.cover{
+  overflow:hidden;
+  margin:0 0 22px;
+  background:var(--surface);
+  border:1px solid rgba(216,206,195,.72);
+  border-radius:24px;
+  box-shadow:var(--shadow);
+}
+.cover img{
+  display:block;
+  width:100%;
+  aspect-ratio:16/9;
+  object-fit:cover;
+}
+@media (max-width:700px){
+  body{padding:18px 12px 32px;font-size:15px}
+  header{align-items:flex-start;flex-direction:column;gap:12px;margin:0 4px 18px}
+  nav{width:100%}
+  nav a{flex:1;text-align:center}
+  .cover{margin-bottom:14px;border-radius:18px}
+  main{padding:24px 20px;border-radius:18px}
+  main h1{font-size:1.8rem}
+  h2{margin-top:2rem}
+}
+</style></head>
+<body>
+<header><h1>📡 信息差雷达</h1><nav><a href="../index.html">今日</a><a href="../archive.html" class=on>归档</a></nav></header>
+
+<main><h1>今日精选 · 2027-01-02</h1>
+<blockquote>私人编辑 · 画像: 职业与工作/学习成长/投资理财 · 模式: LLM 精选 · 数据时间: 2027-01-02T04:31:29</blockquote>
+<h2>🎯 值得你看的 10 条</h2>
+<h3>1. [财经] 马斯克Grok 5发布，2.9万个智能体重建曼哈顿，科技投资人：Grok已跻身&quot;AI四强&quot;</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: Grok 5 用 2.9 万个 Agent 重建曼哈顿，是 Agent 规模化落地的重要信号，直接关系 AI 竞争格局与相关投资标的。</li>
+<li><strong>可行动作</strong>: 读原文，重点看 Agent 编排架构与算力消耗数据，评估对算力/芯片链的拉动</li>
+<li><strong>来源</strong>: 华尔街见闻 · <a href="https://wallstreetcn.com/articles/3789368" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h3>2. [科技商业] OpenAI一夜狂甩55篇论文，打破爱因斯坦宇宙！霍金竟赌输了？</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: OpenAI 集中发布 55 篇论文是少见的科研产出信号，值得作为学习主题跟踪其研究方向。</li>
+<li><strong>可行动作</strong>: 挑 2-3 篇与 Agent/推理相关的论文精读，其余存为学习清单</li>
+<li><strong>来源</strong>: 36氪24h热榜 · <a href="https://www.36kr.com/p/4137097086166792" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h3>3. [财经] AI网络攻击席卷美国政府系统！已有五州宣布进入紧急状态</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: AI 驱动的网络攻击已触发州级紧急状态，与抖音热榜&#x27;黑客用AI攻击银行系统&#x27;交叉出现，是强信号，影响金融安全与 AI 安全赛道。</li>
+<li><strong>可行动作</strong>: 检查个人与企业账户安全设置（2FA、支付限额），并关注 AI 安全相关标的</li>
+<li><strong>来源</strong>: 新浪财经新闻 · <a href="https://finance.sina.com.cn/stock/t/2027-01-02/doc-inkhekcy0197782.shtml" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h3>4. [财经·海外] OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York&#x27;s RAISE Act, which goes into effect Jan. 1</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: 纽约 RAISE 法案 1 月 1 日生效，AI 安全事件强制上报，是合规成本与行业门槛变化的实质节点。</li>
+<li><strong>可行动作</strong>: 若从事 AI 产品开发，梳理事件上报义务；投资者关注合规服务商机会</li>
+<li><strong>来源</strong>: CNBC Markets · <a href="https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h3>5. [财经] 科技巨头将与美国会对峙最明确信号！民主党候任众议长呼吁暂停先进AI模型开发</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: 与 FT、Guardian 报道交叉出现，美国立法层面对前沿模型施压，可能改变 AI 资本开支节奏。</li>
+<li><strong>可行动作</strong>: 仅观察，跟踪后续立法进展与巨头回应</li>
+<li><strong>来源</strong>: 华尔街见闻 · <a href="https://wallstreetcn.com/articles/3789381" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h3>6. [财经] 2026年，金银史诗级暴跌</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: 金银大幅回撤叠加中东战事升级，是资产配置层面的直接冲击，影响避险资产判断。</li>
+<li><strong>可行动作</strong>: 复盘自身贵金属/避险仓位，评估是否需要对冲油价与地缘风险</li>
+<li><strong>来源</strong>: 华尔街见闻 · <a href="https://wallstreetcn.com/articles/3789370" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h3>7. [财经] 刚刚，美伊战事升级！国际油价大幅飙升</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: 多源交叉（华尔街见闻、新浪、BBC、CNBC）确认美以空袭伊朗、油价飙升，是当日最强宏观信号，直接影响能源与航运板块。</li>
+<li><strong>可行动作</strong>: 关注油气、油运相关标的与通胀预期变化，避免追高</li>
+<li><strong>来源</strong>: 新浪财经新闻 · <a href="https://finance.sina.com.cn/stock/2027-01-02/doc-inkheyzn3769189.shtml" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h3>8. [科技商业] HBM，新博弈</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: HBM 是算力瓶颈核心环节，竞争格局变化对芯片产业链投资与从业判断都有长期价值。</li>
+<li><strong>可行动作</strong>: 读原文，记录主要厂商产能与客户结构变化</li>
+<li><strong>来源</strong>: 36氪24h热榜 · <a href="https://www.36kr.com/p/4136948707239430" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h3>9. [科技·海外] Anthropic says it &#x27;unintentionally&#x27; sent chat and location data to a third party</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: 与 36氪&#x27;OpenAI、Anthropic隐私暴雷&#x27;交叉出现，AI 工具数据合规风险是开发者选型时必须考虑的实际问题。</li>
+<li><strong>可行动作</strong>: 若在用 Claude/OpenAI 处理敏感数据，复核数据流向与隐私条款</li>
+<li><strong>来源</strong>: The Verge · <a href="https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h3>10. [技术趋势] 用 GPT-6.3 Astra 指挥 Mira 搭建 Agent 工厂，太顶了（保姆级教程，建议收藏）</h3>
+<ul>
+<li><strong>为什么对你有用</strong>: 可直接上手的 Agent 工厂搭建教程，契合编程/效率/工具用途，学习成本低。</li>
+<li><strong>可行动作</strong>: 按教程动手搭一个最小 Agent 流水线，验证工作流自动化收益</li>
+<li><strong>来源</strong>: 掘金热文 · <a href="https://juejin.cn/post/7724495753477816346" target="_blank" rel="noopener">阅读原文</a></li>
+</ul>
+<h2>📉 排除说明</h2>
+<p>排除了跨年晚会/明星八卦/文旅消费等纯流量话题、南大碎尸案等社会猎奇、以及美伊战事中大量重复的快讯（仅保留油价与市场影响一条），雪球新年问候与投资感悟类无信息量帖子也已剔除。</p>
+<h2>📖 深读摘要</h2>
+<h3>1. 马斯克Grok 5发布，2.9万个智能体重建曼哈顿，科技投资人：Grok已跻身&quot;AI四强&quot;</h3>
+<p>（深读失败: HTTPError, 请点链接阅读）</p>
+<hr>
+<h3>2. OpenAI一夜狂甩55篇论文，打破爱因斯坦宇宙！霍金竟赌输了？</h3>
+<p>（深读失败: HTTPError, 请点链接阅读）</p>
+<hr>
+<h3>3. AI网络攻击席卷美国政府系统！已有五州宣布进入紧急状态</h3>
+<p>（深读失败: HTTPError, 请点链接阅读）</p></main>
+<footer>自动生成 · 数据来自公开信息源 · 仅供个人学习研究，不构成投资建议</footer>
+</body></html>
